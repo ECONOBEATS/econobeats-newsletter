@@ -100,6 +100,14 @@ Apoi: „Păstrează în fiecare newsletter grafic serie de timp cu sp500 și ev
 | după grafic, explicația scăderii | trei paragrafe sub grafic: noiembrie, decembrie, lectura noastră | 4. Analiza, 5. Redactarea | aplicat, R21; textul e propunerea mea, de confirmat |
 | graficul cu Broadcom, Micron, Oracle e inutil | scos; cifrele companiilor au trecut în al treilea argument | 3. Prelucrarea datelor | aplicat, R21 |
 
+Apoi: „nu trebuie să pui lunile, nu trebuie să pui "our reading", găsește o metodă mai interesantă de a afișa investor sentiment (propun să facem un indicator proprietar econobeats”.
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| fără luni | etichetele „Noiembrie.” / „Decembrie.” din fața paragrafelor de sub grafic au ieșit; lunile de sub grafic (axa timpului) au rămas | 5. Redactarea | aplicat, R22; interpretarea mea a cuvântului „lunile” |
+| fără „our reading” | eticheta „Lectura noastră.” a ieșit; legătura dintre cele două scăderi e o propoziție la finalul explicației | 5. Redactarea | aplicat, R22 |
+| o metodă mai interesantă de a arăta sentimentul; indicator proprietar EconoBeats | Indicele de sentiment EconoBeats (versiunea 1): scor 0–100 din cinci măsuri de piață, cu scară, stare, citirea de acum o săptămână și cele cinci măsuri | 3. Prelucrarea datelor, 7. Producția | aplicat, R22; metoda și numele sunt propunerea mea, de auditat de editor |
+
 ### Cititori
 
 Niciun feedback: ediția nu a fost încă trimisă.
@@ -125,6 +133,10 @@ Nu există: ediția nu a fost încă trimisă.
 - Cifrele Oracle și Micron vin din copii ale comunicatelor de presă, nu direct de pe site-urile companiilor. De verificat la sursă la ediția următoare care le folosește.
 - Explicația de sub grafic spune o singură cauză pentru noiembrie (cheltuielile AI și împrumuturile scumpe), deși relatările zilei dau și altele (alegerile din SUA, plecarea lui Jensen Huang de la Nvidia; 24/7 Wall St: „nicio cauză unică”). E cauza din titlurile AP și NPR și se leagă de tema ediției; riscul e că pagina face povestea mai curată decât a fost. Celelalte cauze sunt în `sources.md`.
 - Avertismentul Nvidia („au avut și pot avea în continuare întârzieri”) e citat după TechCrunch, nu din raportul companiei; pe pagină, „neocloud” a devenit „parteneri care construiesc centre de date”.
+- Indicele de sentiment (versiunea 1) arată 5 din 100. E o citire extremă, dar vine din metodă: fiecare măsură se compară cu ultimii trei ani, care au fost ani de creștere, așa că o scădere de 10% apare ca aproape cel mai jos punct al ferestrei. Indicele Fear & Greed al CNN, cu altă metodă, era 29 pe 10 dec. (din presă), când al nostru era 5,4: aceeași direcție, altă scară. De hotărât cu editorul: fereastra (trei ani sau mai mult) și dacă pragurile stărilor rămân 25 / 50 / 75.
+- Indicele nu are un istoric publicat: e calculat acum, pe date trecute. Minimul din 20 noiembrie și maximul din august sunt recalculări, nu citiri publicate la vremea lor.
+- Cele cinci nume de pe pagină („Trend”, „VIX”, „Sectoare”, „Refugiu”, „Credit”) se înțeleg doar cu legenda de dedesubt. De urmărit dacă editorul sau cititorii întreabă ce înseamnă.
+- „Aceeași teamă, a doua oară: banii pentru construcția AI” e interpretarea noastră, acum fără etichetă pe pagină (cererea editorului); e notată ca interpretare în `sources.md`.
 
 ### De comparat după 18 decembrie
 

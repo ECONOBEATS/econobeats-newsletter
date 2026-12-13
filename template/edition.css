@@ -84,7 +84,7 @@ figcaption { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
 .why .sec { margin-bottom: 2.8mm; }
 .why b { color: var(--acc); }
 
-/* investor sentiment: the same slot every week; one bar split in three, the shares written above it */
+/* investor sentiment: the same slot every week; the EconoBeats Sentiment Index (.si), or a survey bar split in three (.meter) */
 .sent .meter { margin-top: 2.6mm; display: flex; gap: .6mm; }
 .sent .meter > div { min-width: 0; }
 .sent .meter span { display: block; white-space: nowrap; line-height: 1.25; }
@@ -95,6 +95,8 @@ figcaption { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
 .sent .meter .a { background: var(--blue); }
 .sent .meter .b { background: #C9CDD3; }
 .sent .meter .c { background: var(--black); }
+.sent figure.si { margin-top: 2.6mm; }
+.sent .si svg { display: block; width: 100%; height: auto; }
 .sent .cap { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
 .sent p { margin-top: 2.2mm; }
 .explain p + p { margin-top: 2.2mm; }   /* the explanation built under the index chart */

@@ -19,18 +19,8 @@
  "pulse": {
   "title": "Every sector fell on Thursday. The S&amp;P 500 is {spx_dd_abs} below its October high.",
   "explain": [
-   [
-    "November.",
-    "AI stocks were sold heavily, on fears that too much is being spent and that costly borrowing will slow data-centre building. On 20 November the index was {spx_trough_abs} below its high."
-   ],
-   [
-    "December.",
-    "The Fed and inflation held no surprise; on Wednesday stocks stood still. On Thursday, after the news from Nscale, the S&amp;P 500 lost {spx_thu_abs}."
-   ],
-   [
-    "Our reading.",
-    "Twice, the same reason: money for building AI. In November, its price; now, its absence."
-   ]
+   "After the October high, AI stocks were sold heavily, on fears that too much is being spent and that costly borrowing will slow data-centre building. On 20 November the index was {spx_trough_abs} below its high.",
+   "The recovery stopped on Thursday. The Fed and inflation held no surprise, and on Wednesday stocks stood still; after the news from Nscale, the S&amp;P 500 lost {spx_thu_abs} in a day. The same fear, a second time: money for building AI."
   ]
  },
  "chart": {
@@ -76,22 +66,30 @@
   "note": "Prices to Friday 11 December 2026. Sources: Federal Reserve, BLS, US Treasury, Yahoo Finance, Bloomberg, Reuters, company reports. Not investment advice."
  },
  "layout": {
-  "chart_height": 290
+  "chart_height": 240
  },
  "sentiment": {
   "title": "Investor sentiment",
-  "labels": [
-   "Bullish",
-   "Neutral",
-   "Bearish"
-  ],
-  "caption": "AAII survey of US individual investors, week ending Wednesday 9 December 2026.",
-  "lead": "Optimism just before the fall.",
-  "text": "The survey closed on Wednesday: bulls were above their {sent_bull_avg} long-run average, and bears had fallen from {sent_bear_4w0} to {sent_bear0} in four weeks. On Thursday the VIX, the cost of protection against falls, rose from {vix_wed} to {vix_thu}.",
-  "shares": [
-   "{sent_bull}",
-   "{sent_neutral}",
-   "{sent_bear}"
-  ]
+  "caption": "EconoBeats Sentiment Index, 11 Dec 2026: the average of five measures, each against its own last three years: the S&amp;P 500's trend, the VIX, sectors on the rise, stocks against government bonds (havens), high-yield against government bonds (credit). Own calculation, Yahoo Finance data. Not a forecast.",
+  "lead": "What they do, not what they say.",
+  "text": "Our index fell from {si_week} to {si} in a week. In Wednesday's AAII survey, bulls were still above average: {sent_bull} against {sent_bull_avg}.",
+  "index": {
+   "label": "EconoBeats Sentiment Index",
+   "of": "out of 100",
+   "week_ago": "a week ago",
+   "states": {
+    "fear": "Fear",
+    "caution": "Caution",
+    "optimism": "Optimism",
+    "euphoria": "Euphoria"
+   },
+   "measures": [
+    "Trend",
+    "VIX",
+    "Sectors",
+    "Havens",
+    "Credit"
+   ]
+  }
  }
 }

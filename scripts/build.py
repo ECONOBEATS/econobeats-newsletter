@@ -4,7 +4,8 @@
     python3 scripts/build.py editions/2026-12-14            # every content.<lang>.json found
     python3 scripts/build.py editions/2026-12-14 ro
 
-Reads   <edition>/content.<lang>.json, <edition>/data/numbers.json, <edition>/data/sentiment.json
+Reads   <edition>/content.<lang>.json, <edition>/data/numbers.json, <edition>/data/sentiment.json,
+        <edition>/data/sentiment_index.json (scripts/sentiment_index.py)
 Writes  <edition>/build/market-outlook-<date>-<lang>.html
         <edition>/market-outlook-<date>-<lang>.pdf   (through scripts/render.mjs, Chromium)
 
@@ -80,6 +81,11 @@ def figures(numbers, lang, series=()):
             f["sent_" + k + "_avg"] = fmt(s["historical_average"][k], 1, lang) + "%"
         f["sent_bear0"] = fmt(s["bear"], 0, lang) + "%"
         f["sent_bear_4w0"] = fmt(s["four_weeks_ago"]["bear"], 0, lang) + "%"
+    si = numbers.get("sentiment_index")
+    if si:                                                # the EconoBeats Sentiment Index (data/sentiment_index.json)
+        f["si"] = fmt(si["score"], 0, lang)
+        f["si_week"] = fmt(si["week_ago"]["score"], 0, lang)
+        f["si_low"] = fmt(si["low_6m"]["score"], 0, lang)
     for sym in ("NBIS", "CRWV", "VRT", "MU", "ORCL", "NVDA", "CAT", "AVGO", "META"):
         if sym in a:
             f[sym.lower() + "_w"] = pct(a[sym]["week_pct"])
@@ -222,6 +228,64 @@ def line_svg(dates, closes, week_from, lang, caption, width_mm, height, theme, h
     return "\n".join(o)
 
 
+def sentiment_svg(idx, t, lang, width_mm, theme):
+    """The EconoBeats Sentiment Index (data/sentiment_index.json): the score, its state, a scale from fear to
+    euphoria with this week's reading (orange) and last week's (ring), and the five measures it averages,
+    each a dot on its own scale. `t` holds the words: of, states, week_ago, measures."""
+    W = 660
+    mm = W / width_mm
+    fs = round(9.6 * mm * 25.4 / 72, 1)                   # --sm, as in the index chart
+    big, mid = round(22.6 * mm * 25.4 / 72, 1), round(12.6 * mm * 25.4 / 72, 1)
+    ink, ink2 = theme["ink"], theme["ink2"]
+    zones = [("fear", 0, 25, "#16181C"), ("caution", 25, 50, "#A3A8B0"), ("optimism", 50, 75, "#8DB6EC"), ("euphoria", 75, 100, theme["bar"])]
+    score, week = idx["score"], idx["week_ago"]["score"]
+    x = lambda v: v / 100 * W
+    o = []
+    # the score and its state
+    y0 = big * .78
+    num = fmt(score, 0, lang)
+    nx = len(num) * big * .6 + 8                          # where the big number ends
+    o.append(f'<text x="0" y="{y0:.1f}" font-size="{big}" font-weight="600" fill="{ink}">{num}</text>')
+    o.append(f'<text x="{nx:.1f}" y="{y0:.1f}" font-size="{fs}" fill="{ink2}">{t["of"]}</text>')
+    rx = nx + len(t["of"]) * fs * .52 + 44                # last week's reading: the ring of the scale, then the words
+    o.append(f'<circle cx="{rx:.1f}" cy="{y0 - fs * .33:.1f}" r="8" fill="#fff" stroke="{ink}" stroke-width="3.5"/>')
+    o.append(f'<text x="{rx + 16:.1f}" y="{y0:.1f}" font-size="{fs}" fill="{ink2}">'
+             f'<tspan font-weight="600" fill="{ink}">{fmt(week, 0, lang)}</tspan> {t["week_ago"]}</text>')
+    tag = t["states"][idx["state"]]
+    tw = len(tag) * mid * .6 + 40
+    th = mid * 1.55
+    o.append(f'<path d="M{W - tw + th / 2:.1f},{y0 - th + 6:.1f} h{tw - th / 2 - 8:.1f} a8,8 0 0 1 8,8 v{th - 16:.1f} a8,8 0 0 1 -8,8 h-{tw - th / 2 - 8:.1f} '
+             f'l-{th / 2:.1f},-{th / 2:.1f} z" fill="{zones[[z[0] for z in zones].index(idx["state"])][3]}"/>')
+    o.append(f'<text x="{W - tw / 2 + th / 4:.1f}" y="{y0 - th / 2 + 6 + mid * .35:.1f}" text-anchor="middle" font-size="{mid}" font-weight="600" fill="#fff">{tag}</text>')
+    # the scale: four zones, a 3-unit gap between them, rounded outer ends
+    sy, sh = y0 + 26, 22
+    o.append(f'<clipPath id="si-clip"><rect x="0" y="{sy:.1f}" width="{W}" height="{sh}" rx="{sh / 2}"/></clipPath>')
+    for name, a, b, col in zones:
+        o.append(f'<rect x="{x(a) + (1.5 if a else 0):.1f}" y="{sy:.1f}" width="{x(b) - x(a) - (1.5 if a else 0) - (1.5 if b < 100 else 0):.1f}" height="{sh}" fill="{col}" clip-path="url(#si-clip)"/>')
+        o.append(f'<text x="{(x(a) + x(b)) / 2:.1f}" y="{sy + sh + fs * 1.15:.1f}" text-anchor="middle" font-size="{fs}" '
+                 f'font-weight="{600 if name == idx["state"] else 400}" fill="{ink if name == idx["state"] else ink2}">{t["states"][name]}</text>')
+    wx = x(week)                                          # last week: a ring on the scale, named above it
+    o.append(f'<circle cx="{wx:.1f}" cy="{sy + sh / 2:.1f}" r="9" fill="#fff" stroke="{ink}" stroke-width="3.5"/>')
+    cx = min(max(x(score), 15), W - 15)                   # this week: the orange dot
+    o.append(f'<circle cx="{cx:.1f}" cy="{sy + sh / 2:.1f}" r="13" fill="{ACC}" stroke="#fff" stroke-width="4"/>')
+    # the five measures: a name and a dot on a track, all on the same 0-100 scale
+    my = sy + sh + fs * 1.15 + fs * 1.1
+    names = t["measures"]
+    gap = 18
+    cw = (W - gap * (len(names) - 1)) / len(names)
+    for i, (key, name) in enumerate(zip(["trend", "protection", "breadth", "haven", "credit"], names)):
+        x0 = i * (cw + gap)
+        o.append(f'<text x="{x0:.1f}" y="{my + fs * .8:.1f}" font-size="{fs}" fill="{ink2}">{name}</text>')
+        ty = my + fs * .8 + 16
+        o.append(f'<rect x="{x0:.1f}" y="{ty:.1f}" width="{cw:.1f}" height="8" rx="4" fill="#E3E6EA"/>')
+        dx = x0 + min(max(idx["measures"][key] / 100 * cw, 8), cw - 8)
+        o.append(f'<circle cx="{dx:.1f}" cy="{ty + 4:.1f}" r="8" fill="{ACC}" stroke="#fff" stroke-width="3"/>')
+    H = round(my + fs * .8 + 16 + 8 + 10)
+    label = f'{t["label"]}: {num} {t["of"]}, {tag}'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{label}" '
+            f'font-family="Geist, Arial, sans-serif">' + "\n".join(o) + "</svg>")
+
+
 def index_series(edition_dir, numbers, months=6):
     """The S&P 500's daily closes over the last `months` months, up to the close the edition's prices run to."""
     end = dt.date.fromisoformat(numbers["week_end_close"])
@@ -268,6 +332,8 @@ def build(edition_dir, lang):
     numbers = json.load(open(os.path.join(edition_dir, "data", "numbers.json")))
     sent_path = os.path.join(edition_dir, "data", "sentiment.json")
     numbers["sentiment"] = json.load(open(sent_path)) if os.path.exists(sent_path) else None
+    si_path = os.path.join(edition_dir, "data", "sentiment_index.json")
+    numbers["sentiment_index"] = json.load(open(si_path)) if os.path.exists(si_path) else None
     raw = json.load(open(os.path.join(edition_dir, f"content.{lang}.json")))
     c = fill(raw, figures(numbers, lang, index_series(edition_dir, numbers, raw["chart"].get("months", 6))))
     env = Environment(loader=FileSystemLoader(os.path.join(ROOT, "template")), autoescape=False,
@@ -277,6 +343,8 @@ def build(edition_dir, lang):
     rel = os.path.relpath(ROOT, out_dir)
     html = env.get_template("edition.html.j2").render(
         lang=lang, c=c, chart_svg=(index_chart(edition_dir, numbers, c, lang) if c["chart"].get("kind") == "line" else days_chart(numbers, c, lang)), week_svg=(week_chart(numbers, c, lang) if c.get("week_chart") else ""), sent=numbers["sentiment"],
+        sent_svg=(sentiment_svg(numbers["sentiment_index"], c["sentiment"]["index"], lang, COL_MM, LIGHT)
+                  if numbers["sentiment_index"] and c["sentiment"].get("index") else ""),
         css_href=f"{rel}/template/edition.css", logo_href=f"{rel}/brand/logo.png")
     # the stylesheet resolves fonts relative to itself (../brand/fonts)
     html_path = os.path.join(out_dir, f"market-outlook-{date}-{lang}.html")

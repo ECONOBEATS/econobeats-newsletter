@@ -19,18 +19,8 @@
  "pulse": {
   "title": "Joi au scăzut toate sectoarele. S&amp;P 500 e cu {spx_dd_abs} sub maximul din octombrie.",
   "explain": [
-   [
-    "Noiembrie.",
-    "Acțiunile AI au fost vândute masiv, de teamă că se cheltuiește prea mult și că împrumuturile scumpe încetinesc construcția centrelor de date. Pe 20 noiembrie, indicele era cu {spx_trough_abs} sub maxim."
-   ],
-   [
-    "Decembrie.",
-    "Fed și inflația nu au surprins; miercuri, acțiunile au stagnat. Joi, după vestea de la Nscale, S&amp;P 500 a pierdut {spx_thu_abs}."
-   ],
-   [
-    "Lectura noastră.",
-    "De două ori, același motiv: banii pentru construcția AI. În noiembrie, prețul lor; acum, lipsa lor."
-   ]
+   "După maximul din octombrie, acțiunile AI au fost vândute masiv, de teamă că se cheltuiește prea mult și că împrumuturile scumpe încetinesc construcția centrelor de date. Pe 20 noiembrie, indicele era cu {spx_trough_abs} sub maxim.",
+   "Revenirea s-a oprit joi. Fed și inflația nu au surprins, iar miercuri acțiunile au stagnat; după vestea de la Nscale, S&amp;P 500 a pierdut {spx_thu_abs} într-o zi. Aceeași teamă, a doua oară: banii pentru construcția AI."
   ]
  },
  "chart": {
@@ -76,22 +66,30 @@
   "note": "Prețuri la 11 decembrie 2026. Surse: Fed, BLS, Trezoreria SUA, Yahoo Finance, Bloomberg, Reuters, rapoartele companiilor. Nu este consultanță de investiții."
  },
  "layout": {
-  "chart_height": 290
+  "chart_height": 240
  },
  "sentiment": {
   "title": "Sentimentul investitorilor",
-  "labels": [
-   "Optimiști",
-   "Neutri",
-   "Pesimiști"
-  ],
-  "caption": "Sondajul AAII printre investitorii individuali din SUA, săptămâna încheiată miercuri, 9 decembrie 2026.",
-  "lead": "Optimism chiar înaintea căderii.",
-  "text": "Sondajul s-a închis miercuri: optimiștii erau peste media istorică de {sent_bull_avg}, iar pesimiștii scăzuseră în patru săptămâni de la {sent_bear_4w0} la {sent_bear0}. Joi, VIX, costul protecției împotriva scăderilor, a urcat de la {vix_wed} la {vix_thu}.",
-  "shares": [
-   "{sent_bull}",
-   "{sent_neutral}",
-   "{sent_bear}"
-  ]
+  "caption": "Indicele de sentiment EconoBeats, 11 dec. 2026: media a cinci măsuri, fiecare față de ultimii ei trei ani: trendul S&amp;P 500, VIX, sectoarele în urcare, acțiuni față de obligațiuni de stat (refugiu), obligațiuni cu risc față de cele de stat (credit). Calcul propriu, date Yahoo Finance. Nu este o prognoză.",
+  "lead": "Ce fac, nu ce spun.",
+  "text": "Indicele nostru a căzut de la {si_week} la {si} într-o săptămână. În sondajul AAII de miercuri, optimiștii erau încă peste medie: {sent_bull} față de {sent_bull_avg}.",
+  "index": {
+   "label": "Indicele de sentiment EconoBeats",
+   "of": "din 100",
+   "week_ago": "acum o săptămână",
+   "states": {
+    "fear": "Teamă",
+    "caution": "Prudență",
+    "optimism": "Optimism",
+    "euphoria": "Euforie"
+   },
+   "measures": [
+    "Trend",
+    "VIX",
+    "Sectoare",
+    "Refugiu",
+    "Credit"
+   ]
+  }
  }
 }
