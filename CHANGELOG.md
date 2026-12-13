@@ -4,6 +4,12 @@ Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la e
 
 ## 2026-12-13, noaptea (ediția din 14 decembrie 2026, varianta cu informație nouă)
 
+### R18. Cardurile de sticlă fără „Săptămâna trecută” / „Săptămâna aceasta”
+- **Motiv:** feedbackul editorului (Robert, 13 dec. 2026): „nu trebuie să menționezi «săptămâna trecută» / «săptămâna aceasta», că se înțelege din timpul verbal”.
+- **Schimbare:** eticheta de deasupra numelui temei a ieșit din `template/edition.html.j2`, din `template/edition.css` și din `content.*.json`; pasul 7 din `WORKFLOW.md`. Cardul începe cu numele temei.
+- **Criteriu de reușită:** fără etichetă, cititorul înțelege din verb ce s-a întâmplat și ce urmează („a urcat”, „a oprit”, „raportează luni și joi”); editorul nu cere eticheta înapoi.
+- **Verificare la ediția următoare:** de făcut.
+
 ### R16. Fiecare bloc aduce un fapt nou; newsletterele altora, ca listă de control
 - **Motiv:** feedbackul editorului (Robert, 13 dec. 2026): „mi se pare că nu e suficientă informație nouă și de calitate în acest newsletter, încearcă să te mai inspiri și din alte newslettere”. Varianta dinainte spunea aceleași două fapte (Fed a majorat dobânda, Nscale a oprit un șantier) de patru ori: în titlu, în carduri, în titlul din stânga și în raționament.
 - **Schimbare:** pașii 1, 3, 4, 5 și 7 din `WORKFLOW.md`. Am citit previzualizările săptămânii (Cboe, Finimize, Earnings Whispers, Chip Dispatch, MLQ, Company Chronicle și altele; lista în `sources.md`) ca listă de control și am verificat la sursa lor faptele care lipseau. Pe pagină au intrat: inflația din noiembrie (3,7%, în linie), cei 30 mld. $ pe care Nscale îi mai are de strâns, garanțiile întârziate ale Nvidia, contractul Anthropic (circa 45 mld. $), rezultatele Broadcom din aceeași zi (vânzări de cipuri AI de peste trei ori mai mari, estimarea pentru 2027 ridicată de la 115 la 125 mld. $), consensul pentru Oracle (21,3 mld. $) și Micron (61,8 mld. $), banii cheltuiți de Oracle peste ce i-a adus activitatea (5 mld. $), mișcările deduse din opțiuni (circa 14%), VIX (20,7 → 26,2), toate cele 11 sectoare în scădere joi, S&P 500 la 9,6% sub record și „Ne înșelăm dacă…”. Al doilea grafic are bare orizontale ordonate, cu șapte nume (au intrat Broadcom și Nvidia), `rows_svg()` în `scripts/build.py`. Limita de cuvinte a urcat de la 400 la 450 (`scripts/render.mjs`); ediția are 446 de cuvinte în română și 449 în engleză.

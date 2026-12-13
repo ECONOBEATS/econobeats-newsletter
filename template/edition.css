@@ -65,8 +65,7 @@ h1 em { font-style: normal; color: var(--acc); text-shadow: 0 0 4.5mm var(--glow
 .gc { position: relative; padding: 4.2mm 4.2mm 4.4mm; border-radius: 4.6mm; border: .2mm solid rgba(255, 255, 255, .16);
   background: linear-gradient(150deg, rgba(255, 255, 255, .07) 0%, rgba(255, 255, 255, 0) 30%, rgba(255, 255, 255, 0) 74%, rgba(255, 255, 255, .035) 100%);
   box-shadow: inset .35mm .35mm .3mm -.15mm rgba(255, 255, 255, .5), inset -.3mm -.3mm .3mm -.15mm rgba(255, 255, 255, .22); }
-.gc .gl { color: var(--d2); }
-.gc .t { margin-top: .8mm; font-size: var(--md); line-height: 1.2; font-weight: 600; white-space: nowrap; }
+.gc .t { font-size: var(--md); line-height: 1.2; font-weight: 600; white-space: nowrap; }
 .gc p { margin-top: 1.6mm; line-height: 1.36; }
 
 /* ---------- the page: Market Pulse on white, Theme of the Week on a black card ---------- */

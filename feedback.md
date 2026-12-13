@@ -67,6 +67,12 @@ La varianta cu raționament și sentiment, tot pe 13 dec. 2026: „mi se pare c�
 | diferența dintre carduri și partea albă mai mică | 4,5 mm sub cardurile de sticlă în loc de 8 | 7. Producția | aplicat, R17; interpretarea mea |
 | „de ce văd preview cu roz?” | în PDF și în imaginea de previzualizare nu există roz (verificat pe ambele limbi); nu știu ce fereastră privea | — | întrebat, fără răspuns încă |
 
+La varianta cu informație nouă, tot pe 13 dec. 2026: „nu trebuie să menționezi «săptămâna trecută» / «săptămâna aceasta», că se înțelege din timpul verbal”.
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| fără „săptămâna trecută” / „săptămâna aceasta” pe carduri | eticheta scoasă; cardul începe cu numele temei | 7. Producția | aplicat, R18 |
+
 ### Cititori
 
 Niciun feedback: ediția nu a fost încă trimisă.

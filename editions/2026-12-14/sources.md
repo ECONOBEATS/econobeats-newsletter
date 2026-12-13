@@ -101,9 +101,9 @@ De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasu
 
 **The Fed raised rates. That is not what sank stocks.**
 
-- **Last week: The Fed and inflation.** The Fed raised its rate to 4.00–4.25%. US inflation: 3.7%. Both as expected.
-- **Last week: Money for AI.** Nscale stopped work on a site for Anthropic, short of financing. Broadcom's AI chip sales more than tripled.
-- **This week: Oracle and Micron.** They report on Monday and Thursday. Analysts expect revenue of $21.3bn and $61.8bn.
+- **The Fed and inflation.** The Fed raised its rate to 4.00–4.25%. US inflation: 3.7%. Both as expected.
+- **Money for AI.** Nscale stopped work on a site for Anthropic, short of financing. Broadcom's AI chip sales more than tripled.
+- **Oracle and Micron.** They report on Monday and Thursday. Analysts expect revenue of $21.3bn and $61.8bn.
 
 **Market Pulse. Every sector fell on Thursday. S&P 500: 9.6% below its record.**
 
@@ -122,9 +122,9 @@ De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasu
 
 **Fed a majorat dobânda. Nu asta a doborât acțiunile.**
 
-- **Săptămâna trecută: Fed și inflația.** Fed a urcat dobânda la 4,00–4,25%. Inflația din SUA: 3,7%. Amândouă, cât se aștepta.
-- **Săptămâna trecută: Banii pentru AI.** Nscale a oprit un șantier pentru Anthropic, din lipsă de finanțare. Vânzările Broadcom de cipuri AI au crescut de peste trei ori.
-- **Săptămâna aceasta: Oracle și Micron.** Raportează luni și joi. Analiștii așteaptă venituri de 21,3 și 61,8 miliarde de dolari.
+- **Fed și inflația.** Fed a urcat dobânda la 4,00–4,25%. Inflația din SUA: 3,7%. Amândouă, cât se aștepta.
+- **Banii pentru AI.** Nscale a oprit un șantier pentru Anthropic, din lipsă de finanțare. Vânzările Broadcom de cipuri AI au crescut de peste trei ori.
+- **Oracle și Micron.** Raportează luni și joi. Analiștii așteaptă venituri de 21,3 și 61,8 miliarde de dolari.
 
 **Market Pulse. Joi au scăzut toate sectoarele. S&P 500: 9,6% sub record.**
 

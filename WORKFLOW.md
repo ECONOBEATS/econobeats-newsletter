@@ -17,7 +17,7 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 ## 2. Alegerea subiectelor
 
 - **Market Pulse**: una sau două evoluții importante, pentru care există suficiente dovezi.
-- **Theme of the Week**: se compară trei până la cinci teme pe patru întrebări (de ce săptămâna aceasta; ce așteaptă deja investitorii; ce ar putea surprinde; ce active ar reacționa și de ce). Se alege una și se formulează ca întrebare care poate fi verificată. Comparația se păstrează în `sources.md`. **[R13]** Pe pagină, cardul temei conține raționamentul care susține ideea ediției și graficele din stânga, nu prezentarea evenimentelor care urmează; acestea stau, pe scurt, în cardul de sticlă „Săptămâna aceasta”.
+- **Theme of the Week**: se compară trei până la cinci teme pe patru întrebări (de ce săptămâna aceasta; ce așteaptă deja investitorii; ce ar putea surprinde; ce active ar reacționa și de ce). Se alege una și se formulează ca întrebare care poate fi verificată. Comparația se păstrează în `sources.md`. **[R13]** Pe pagină, cardul temei conține raționamentul care susține ideea ediției și graficele din stânga, nu prezentarea evenimentelor care urmează; acestea stau, pe scurt, în ultimul card de sticlă.
 
 ## 3. Prelucrarea datelor
 
@@ -71,7 +71,7 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
   - patru culori: negru, alb, albastrul siglei și un portocaliu neon de accent, `#FF6A00` (**[R9]**; mai aprins decât `#F5871E` al platformei, la cererea editorului), cu o lumină discretă în jurul titlului portocaliu și al butonului de pe fondul negru. Griurile sunt doar tonuri de text;
   - două feluri de carduri: de sticlă pe copertă, negru pe pagina albă. Niciun card de altă culoare;
   - fără linii între blocuri, fără numerotarea ideilor: blocurile se despart prin spațiu;
-  - **[R11]** cel mult trei carduri de sticlă, câte unul pentru fiecare temă discutată în ediție: când (săptămâna trecută / aceasta), numele temei, o propoziție sau două. Fără cifre de randament în ele. Cardul „Săptămâna aceasta” spune ce urmează și ce se așteaptă (consensul); ce rezultat ar schimba așteptările stă în „Ce înseamnă” (**[R16]**);
+  - **[R11]** cel mult trei carduri de sticlă, câte unul pentru fiecare temă discutată în ediție: numele temei și o propoziție sau două. Fără cifre de randament în ele. **[R18]** Fără eticheta „Săptămâna trecută” / „Săptămâna aceasta”: timpul verbului spune când. Cardul despre ce urmează spune ce se așteaptă (consensul); ce rezultat ar schimba așteptările stă în „Ce înseamnă” (**[R16]**);
   - cardurile sunt de sticlă lichidă, transparente: prin ele se văd lumina albastră și rețeaua copertei; doar marginea prinde lumină. Marginea se face cu chenar și umbre interioare, nu cu mască (masca dispare la tipărirea în PDF);
   - lumina albastră: colțul din dreapta sus al copertei, în spatele cardurilor de sticlă, colțul din dreapta sus al cardului negru, apoi de la mijlocul marginii lui stângi în jos și mai departe în subsol. Nimic în colțul din stânga sus al cardului negru;
   - **[R15]** numele secțiunilor stau într-o capsulă mică: neagră pe pagina albă, de sticlă pe cardul negru. Fără liniuța portocalie din fața titlurilor. Începuturile de paragraf din cardul negru sunt portocalii;
