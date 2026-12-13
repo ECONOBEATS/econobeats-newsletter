@@ -61,14 +61,14 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 - **[R7]** Pagina e simplă. Limitele se verifică la construire acolo unde se pot număra:
   - un singur font, Geist (fontul site-ului și al platformei), în trei grosimi: 300 titluri și cifre, 400 text, 600 accent. Fără majuscule spațiate;
   - cinci mărimi de literă pe toată pagina, cu tot cu textul graficului (construirea se oprește la a șasea);
-  - patru culori: negru, alb, albastrul siglei și portocaliul de accent `#F5871E`. Griurile sunt doar tonuri de text;
+  - patru culori: negru, alb, albastrul siglei și un portocaliu neon de accent, `#FF6A00` (**[R9]**; mai aprins decât `#F5871E` al platformei, la cererea editorului), cu o lumină discretă în jurul titlului portocaliu și al butonului de pe fondul negru. Griurile sunt doar tonuri de text;
   - două feluri de carduri: de sticlă pe copertă, negru pe pagina albă. Niciun card de altă culoare;
   - fără linii între blocuri, fără numerotarea ideilor: blocurile se despart prin spațiu;
   - cel mult trei carduri de sticlă, fiecare cu o cifră despre care vorbește textul ediției și cu o propoziție care spune ce înseamnă. Un indice care nu apare în poveste nu apare nici acolo;
   - cel mult două companii în tema săptămânii, fiecare cu o singură cifră;
   - date calendaristice: ziua din săptămână pentru ce urmează (și ora, dacă e confirmată), cel mult patru momente pe toată pagina. Fără calendar separat;
   - sursele pe un singur rând, în nota de jos: doar numele lor. Lista completă e în `sources.md`.
-- Identitatea vine doar din ce există deja: fontul Geist, sigla albă din `brand/`, negrul platformei cu lumina albastră și rețeaua fină, albastrul și portocaliul platformei (valorile și locul din care au fost luate sunt notate la începutul `template/edition.css`). Nu se inventează fonturi, culori sau variante ale siglei.
+- Identitatea vine doar din ce există deja: fontul Geist, sigla albă din `brand/`, negrul platformei cu lumina albastră și rețeaua fină, albastrul platformei (valorile și locul din care au fost luate sunt notate la începutul `template/edition.css`). Singura abatere e portocaliul neon, hotărât de editor (R9). Altfel nu se inventează fonturi, culori sau variante ale siglei.
 - Direcția unei variații se arată prin semn, nu doar prin culoare. Prețurile au data lor în nota de jos.
 - Înainte de livrare se deschide previzualizarea (`editions/<data>/build/*.png`) și PDF-ul și se verifică ochiometric ambele limbi: diacritice, suprapuneri, etichetele graficului.
 - **[R6]** Un script nu poartă numele unui modul standard Python (de exemplu `numbers.py`).

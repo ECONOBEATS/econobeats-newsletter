@@ -29,6 +29,12 @@ La varianta-broșură, tot pe 13 dec. 2026, în cuvintele lui: „păstrează bl
 | grafice greu de urmărit | un singur grafic, cinci bare | 3. Prelucrarea datelor | aplicat, R8 |
 | prea multe date calendaristice | fără calendar; patru momente, numite cu ziua din săptămână | 5. Redactarea, 7. Producția | aplicat, R7 |
 
+La a treia variantă, tot pe 13 dec. 2026: „fă portocaliul mai aprins, neon”.
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| portocaliul mai aprins, neon | `#FF6A00` în loc de `#F5871E`, cu o lumină discretă la titlu și la buton | 7. Producția | aplicat, R9 |
+
 ### Cititori
 
 Niciun feedback: ediția nu a fost încă trimisă.

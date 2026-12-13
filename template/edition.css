@@ -2,7 +2,7 @@
    Rules of the look (WORKFLOW.md, step 7):
    - one font family, Geist (the site and platform font), in three weights: 300 titles and figures, 400 text, 600 emphasis
    - five sizes only: --xl title, --lg figures and section titles, --md deck and names, --sm text, --xs small print
-   - four colours only: black, white, the blue of the logo and the orange accent (#F5871E, --eb-acc); greys are text tones
+   - four colours only: black, white, the blue of the logo and a neon orange accent (#FF6A00; the editor asked for a brighter orange than the platform's #F5871E, 13 Dec 2026); greys are text tones
    - two kinds of card only: glass on the black cover, black on the white page
    - no rules between blocks, no uppercase labels, no numbering: space separates things */
 
@@ -14,7 +14,8 @@
   --black: #0C0C0E;
   --blue: #1060D0;       /* on white */
   --blue-d: #4A8FDB;     /* the same blue, as the platform uses it on black */
-  --acc: #F5871E;
+  --acc: #FF6A00;        /* neon orange; on black the headline and the button also glow */
+  --glow: rgba(255, 106, 0, .55);
   --ink: #16181C;        /* text on white */
   --ink-2: #5A6069;      /* quiet text on white */
   --d2: #B4B8BF;         /* quiet text on black (platform --t2) */
@@ -51,7 +52,7 @@ h1, h2 { margin: 0; font-weight: 300; letter-spacing: -.012em; }
 .top { display: flex; align-items: center; justify-content: space-between; color: var(--d2); }
 .top img { height: 5.6mm; display: block; }
 h1 { margin-top: 8.5mm; font-size: var(--xl); line-height: 1.1; white-space: nowrap; }
-h1 em { font-style: normal; color: var(--acc); }
+h1 em { font-style: normal; color: var(--acc); text-shadow: 0 0 4.5mm var(--glow); }
 .deck { margin-top: 2.6mm; font-size: var(--md); line-height: 1.36; font-weight: 300; max-width: 160mm; }
 .glass { margin-top: 7mm; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3mm; }
 .gc { padding: 4mm 4.4mm 4.2mm; border: 1px solid rgba(255, 255, 255, .16); border-radius: 2.6mm; background: rgba(255, 255, 255, .06); }
@@ -88,6 +89,6 @@ figcaption { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
 .cta .t { font-size: var(--lg); font-weight: 300; line-height: 1.15; }
 .cta .s { margin-top: .6mm; color: var(--d2); }
 .cta .b { flex: none; text-align: center; }
-.cta .btn { display: inline-block; background: var(--acc); color: var(--black); font-weight: 600; padding: 2mm 6mm; border-radius: 1.4mm; text-decoration: none; }
+.cta .btn { display: inline-block; background: var(--acc); color: var(--black); font-weight: 600; padding: 2mm 6mm; border-radius: 1.4mm; text-decoration: none; box-shadow: 0 0 5mm var(--glow); }
 .cta .u { margin-top: 1mm; }
 .fine { margin-top: 3.4mm; font-size: var(--xs); color: var(--d2); }

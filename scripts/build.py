@@ -82,7 +82,7 @@ def fill(o, f):
 def chart_svg(edition_dir, numbers, c, lang):
     """Five bars, one colour; the day the edition is about is orange. No grid, only the zero line."""
     W, H = 660, int(c.get("layout", {}).get("chart_height", 330))
-    ink, ink2, blue, acc = "#16181C", "#5A6069", "#1060D0", "#F5871E"
+    ink, ink2, blue, acc = "#16181C", "#5A6069", "#1060D0", "#FF6A00"
     fri = dt.date.fromisoformat(numbers["week_end_close"])
     days = [(fri - dt.timedelta(days=4 - i)).isoformat() for i in range(5)]
     vals = [numbers["assets"]["^GSPC"]["days"][d]["pct"] for d in days]

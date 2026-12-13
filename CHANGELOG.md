@@ -10,12 +10,18 @@ Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la e
 - **Ce a ieșit din pagină:** rândul cu șase cifre (inclusiv STOXX Europe 600, dolarul, aurul), fișele colorate, scenariile numerotate 1–4 (au rămas două condiții „dacă… atunci” și propoziția „Ne înșelăm dacă…”), caseta „Ce nu putem spune sigur”, calendarul săptămânii (au rămas BCE și Banca Japoniei), ora-limită a cercetării și notele despre calcul (mutate în `sources.md`), lista lungă de surse.
 - **Criteriu de reușită:** editorul nu mai semnalează fonturi, culori, mărimi sau linii în plus și nu mai cere scos text; la ediția următoare șablonul se folosește neschimbat și construirea trece verificările fără excepții.
 - **Verificare la ediția următoare:** de făcut.
-- **Neconfirmat:** „un font nespecific EconoBeats” a fost înțeles ca etichetele cu majuscule spațiate și amestecul de grosimi, pentru că familia folosită era deja Geist, fontul platformei. „Orange neon” a fost înțeles ca portocaliul de accent al platformei, `#F5871E`. Dacă editorul a vrut altceva, regula se corectează.
+- **Neconfirmat:** „un font nespecific EconoBeats” a fost înțeles ca etichetele cu majuscule spațiate și amestecul de grosimi, pentru că familia folosită era deja Geist, fontul platformei. Dacă editorul a vrut altceva, regula se corectează. („Orange neon” fusese înțeles ca portocaliul platformei; editorul l-a corectat, vezi R9.)
 
 ### R8. Un singur grafic, ușor de citit
 - **Motiv:** același feedback: „grafice greu de urmărit”. Graficul avea două panouri (indicele S&P 500 și randamentul pe 10 ani, la 30 de minute, cu două evenimente marcate).
 - **Schimbare:** pasul 3 din `WORKFLOW.md`; `chart_svg()` în `scripts/build.py` desenează cinci bare (variația S&P 500 în fiecare zi), cu valoarea pe fiecare, ziua despre care e ediția în portocaliu și o singură notă („Fed majorează dobânda”).
 - **Criteriu de reușită:** graficul se înțelege fără legendă și fără textul de lângă el; editorul nu mai cere simplificarea lui.
+- **Verificare la ediția următoare:** de făcut.
+
+### R9. Portocaliu neon
+- **Motiv:** feedbackul editorului (Robert, 13 dec. 2026, la a treia variantă): „fă portocaliul mai aprins, neon”. La varianta dinainte am păstrat portocaliul platformei, `#F5871E`, și l-am întrebat dacă îl vrea mai aprins.
+- **Schimbare:** `--acc` în `template/edition.css` și bara portocalie din `chart_svg()` (`scripts/build.py`) sunt `#FF6A00`; titlul portocaliu și butonul de abonare au o lumină discretă în jur, doar pe fondul negru. Pasul 7 din `WORKFLOW.md`.
+- **Criteriu de reușită:** editorul acceptă nuanța; dacă o vrea și pe site sau pe platformă, se schimbă acolo separat (newsletterul e singurul loc cu această valoare).
 - **Verificare la ediția următoare:** de făcut.
 
 ### R1, R2: starea după a treia variantă
