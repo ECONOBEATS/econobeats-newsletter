@@ -84,8 +84,11 @@ def figures(numbers, lang, series=()):
     si = numbers.get("sentiment_index")
     if si:                                                # the EconoBeats Sentiment Index (data/sentiment_index.json)
         f["si"] = fmt(si["score"], 0, lang)
-        f["si_week"] = fmt(si["week_ago"]["score"], 0, lang)
-        f["si_low"] = fmt(si["low_6m"]["score"], 0, lang)
+        g = si["analysis"]["words_minus_prices"]         # how often prices and words stood this far apart, and how it ended
+        f["si_gap_cases"] = str(g["episodes_with_21d_known"])
+        f["si_gap_narrowed"] = str(g["gap_narrower_after_21d"])
+        f["si_gap_by_prices"] = str(g["closed_mostly_by_prices_rising"])
+        f["si_gap_by_words"] = str(g["gap_narrower_after_21d"] - g["closed_mostly_by_prices_rising"])
     for sym in ("NBIS", "CRWV", "VRT", "MU", "ORCL", "NVDA", "CAT", "AVGO", "META"):
         if sym in a:
             f[sym.lower() + "_w"] = pct(a[sym]["week_pct"])
@@ -229,59 +232,54 @@ def line_svg(dates, closes, week_from, lang, caption, width_mm, height, theme, h
 
 
 def sentiment_svg(idx, t, lang, width_mm, theme):
-    """The EconoBeats Sentiment Index (data/sentiment_index.json): the score, its state, a scale from fear to
-    euphoria with this week's reading (orange) and last week's (ring), and the five measures it averages,
-    each a dot on its own scale. `t` holds the words: of, states, week_ago, measures."""
+    """The EconoBeats Sentiment Index (data/sentiment_index.json) as one reading: the score written as 33/100, its
+    state, and a ruler of fifty marks running from fear to euphoria with the mark of today's reading tall and orange.
+    Nothing about how it is made and no earlier value (R23). `t` holds the words: label, states."""
     W = 660
     mm = W / width_mm
-    fs = round(9.6 * mm * 25.4 / 72, 1)                   # --sm, as in the index chart
-    big, mid = round(22.6 * mm * 25.4 / 72, 1), round(12.6 * mm * 25.4 / 72, 1)
+    pt = lambda p: round(p * mm * 25.4 / 72, 1)
+    fs, mid, big = pt(9.6), pt(12.6), pt(22.6)            # --sm, --md, --xl
     ink, ink2 = theme["ink"], theme["ink2"]
-    zones = [("fear", 0, 25, "#16181C"), ("caution", 25, 50, "#A3A8B0"), ("optimism", 50, 75, "#8DB6EC"), ("euphoria", 75, 100, theme["bar"])]
-    score, week = idx["score"], idx["week_ago"]["score"]
-    x = lambda v: v / 100 * W
-    o = []
-    # the score and its state
-    y0 = big * .78
+    zones = ["fear", "caution", "optimism", "euphoria"]
+    score = idx["score"]
     num = fmt(score, 0, lang)
-    nx = len(num) * big * .6 + 8                          # where the big number ends
-    o.append(f'<text x="0" y="{y0:.1f}" font-size="{big}" font-weight="600" fill="{ink}">{num}</text>')
-    o.append(f'<text x="{nx:.1f}" y="{y0:.1f}" font-size="{fs}" fill="{ink2}">{t["of"]}</text>')
-    rx = nx + len(t["of"]) * fs * .52 + 44                # last week's reading: the ring of the scale, then the words
-    o.append(f'<circle cx="{rx:.1f}" cy="{y0 - fs * .33:.1f}" r="8" fill="#fff" stroke="{ink}" stroke-width="3.5"/>')
-    o.append(f'<text x="{rx + 16:.1f}" y="{y0:.1f}" font-size="{fs}" fill="{ink2}">'
-             f'<tspan font-weight="600" fill="{ink}">{fmt(week, 0, lang)}</tspan> {t["week_ago"]}</text>')
+    o = []
+    # the reading, written directly as 33/100, and the state as a tag (the shape of the platform's state tag)
+    y0 = big * .76
+    o.append(f'<text x="0" y="{y0:.1f}" font-size="{big}" fill="{ink}"><tspan font-weight="600">{num}</tspan>'
+             f'<tspan font-weight="300" fill="{ink2}">/100</tspan></text>')
     tag = t["states"][idx["state"]]
-    tw = len(tag) * mid * .6 + 40
-    th = mid * 1.55
-    o.append(f'<path d="M{W - tw + th / 2:.1f},{y0 - th + 6:.1f} h{tw - th / 2 - 8:.1f} a8,8 0 0 1 8,8 v{th - 16:.1f} a8,8 0 0 1 -8,8 h-{tw - th / 2 - 8:.1f} '
-             f'l-{th / 2:.1f},-{th / 2:.1f} z" fill="{zones[[z[0] for z in zones].index(idx["state"])][3]}"/>')
-    o.append(f'<text x="{W - tw / 2 + th / 4:.1f}" y="{y0 - th / 2 + 6 + mid * .35:.1f}" text-anchor="middle" font-size="{mid}" font-weight="600" fill="#fff">{tag}</text>')
-    # the scale: four zones, a 3-unit gap between them, rounded outer ends
-    sy, sh = y0 + 26, 22
-    o.append(f'<clipPath id="si-clip"><rect x="0" y="{sy:.1f}" width="{W}" height="{sh}" rx="{sh / 2}"/></clipPath>')
-    for name, a, b, col in zones:
-        o.append(f'<rect x="{x(a) + (1.5 if a else 0):.1f}" y="{sy:.1f}" width="{x(b) - x(a) - (1.5 if a else 0) - (1.5 if b < 100 else 0):.1f}" height="{sh}" fill="{col}" clip-path="url(#si-clip)"/>')
-        o.append(f'<text x="{(x(a) + x(b)) / 2:.1f}" y="{sy + sh + fs * 1.15:.1f}" text-anchor="middle" font-size="{fs}" '
-                 f'font-weight="{600 if name == idx["state"] else 400}" fill="{ink if name == idx["state"] else ink2}">{t["states"][name]}</text>')
-    wx = x(week)                                          # last week: a ring on the scale, named above it
-    o.append(f'<circle cx="{wx:.1f}" cy="{sy + sh / 2:.1f}" r="9" fill="#fff" stroke="{ink}" stroke-width="3.5"/>')
-    cx = min(max(x(score), 15), W - 15)                   # this week: the orange dot
-    o.append(f'<circle cx="{cx:.1f}" cy="{sy + sh / 2:.1f}" r="13" fill="{ACC}" stroke="#fff" stroke-width="4"/>')
-    # the five measures: a name and a dot on a track, all on the same 0-100 scale
-    my = sy + sh + fs * 1.15 + fs * 1.1
-    names = t["measures"]
-    gap = 18
-    cw = (W - gap * (len(names) - 1)) / len(names)
-    for i, (key, name) in enumerate(zip(["trend", "protection", "breadth", "haven", "credit"], names)):
-        x0 = i * (cw + gap)
-        o.append(f'<text x="{x0:.1f}" y="{my + fs * .8:.1f}" font-size="{fs}" fill="{ink2}">{name}</text>')
-        ty = my + fs * .8 + 16
-        o.append(f'<rect x="{x0:.1f}" y="{ty:.1f}" width="{cw:.1f}" height="8" rx="4" fill="#E3E6EA"/>')
-        dx = x0 + min(max(idx["measures"][key] / 100 * cw, 8), cw - 8)
-        o.append(f'<circle cx="{dx:.1f}" cy="{ty + 4:.1f}" r="8" fill="{ACC}" stroke="#fff" stroke-width="3"/>')
-    H = round(my + fs * .8 + 16 + 8 + 10)
-    label = f'{t["label"]}: {num} {t["of"]}, {tag}'
+    th = mid * 1.6
+    tw = len(tag) * mid * .6 + th * .5 + 34
+    ty = y0 - th + 4
+    o.append(f'<path d="M{W - tw + th / 2:.1f},{ty:.1f} H{W - 8:.1f} a8,8 0 0 1 8,8 V{ty + th - 8:.1f} a8,8 0 0 1 -8,8 H{W - tw + th / 2:.1f} '
+             f'L{W - tw:.1f},{ty + th / 2:.1f} z" fill="{ink}"/>')
+    o.append(f'<text x="{W - (tw - th / 2) / 2:.1f}" y="{ty + th / 2 + mid * .35:.1f}" text-anchor="middle" font-size="{mid}" '
+             f'font-weight="600" fill="#fff">{tag}</text>')
+    # the ruler: fifty marks, black at fear, grey in the middle, blue at euphoria
+    n, tall, low = 50, 78, 44
+    pitch = W / n
+    bw = 6.4
+    base = y0 + 26 + tall
+    mix = lambda a, b, k: "#" + "".join(f"{round(int(a[i:i + 2], 16) + (int(b[i:i + 2], 16) - int(a[i:i + 2], 16)) * k):02X}" for i in (1, 3, 5))
+    def colour(v):
+        return mix("#16181C", "#C3C8CF", v / 50) if v <= 50 else mix("#C3C8CF", theme["bar"], (v - 50) / 50)
+    here = min(int(score / 100 * n), n - 1)
+    for i in range(n):
+        x0 = i * pitch + (pitch - bw) / 2
+        if i == here:
+            for grow, op in ((9, .10), (5, .16)):         # a soft glow, drawn as shapes so that it prints sharp
+                o.append(f'<rect x="{x0 - grow:.1f}" y="{base - tall - grow:.1f}" width="{bw + 2 * grow:.1f}" height="{tall + 2 * grow:.1f}" '
+                         f'rx="{bw / 2 + grow:.1f}" fill="{ACC}" opacity="{op}"/>')
+            o.append(f'<rect x="{x0 - 1:.1f}" y="{base - tall:.1f}" width="{bw + 2:.1f}" height="{tall}" rx="{bw / 2 + 1:.1f}" fill="{ACC}"/>')
+        else:
+            o.append(f'<rect x="{x0:.1f}" y="{base - low:.1f}" width="{bw}" height="{low}" rx="{bw / 2}" fill="{colour((i + .5) * 100 / n)}"/>')
+    for k, name in enumerate(zones):                      # the four states, named under their quarter of the ruler
+        on = name == idx["state"]
+        o.append(f'<text x="{(k + .5) * W / 4:.1f}" y="{base + fs * 1.25:.1f}" text-anchor="middle" font-size="{fs}" '
+                 f'font-weight="{600 if on else 400}" fill="{ink if on else ink2}">{t["states"][name]}</text>')
+    H = round(base + fs * 1.25 + 10)
+    label = f'{t["label"]}: {num}/100, {tag}'
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{label}" '
             f'font-family="Geist, Arial, sans-serif">' + "\n".join(o) + "</svg>")
 

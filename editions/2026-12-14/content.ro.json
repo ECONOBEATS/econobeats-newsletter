@@ -20,14 +20,14 @@
   "title": "Joi au scăzut toate sectoarele. S&amp;P 500 e cu {spx_dd_abs} sub maximul din octombrie.",
   "explain": [
    "După maximul din octombrie, acțiunile AI au fost vândute masiv, de teamă că se cheltuiește prea mult și că împrumuturile scumpe încetinesc construcția centrelor de date. Pe 20 noiembrie, indicele era cu {spx_trough_abs} sub maxim.",
-   "Revenirea s-a oprit joi. Fed și inflația nu au surprins, iar miercuri acțiunile au stagnat; după vestea de la Nscale, S&amp;P 500 a pierdut {spx_thu_abs} într-o zi. Aceeași teamă, a doua oară: banii pentru construcția AI."
+   "Revenirea s-a oprit joi. Fed și inflația nu au surprins, iar miercuri acțiunile au stagnat; după vestea de la Nscale, S&amp;P 500 a pierdut {spx_thu_abs}. Aceeași teamă, a doua oară: banii pentru construcția AI."
   ]
  },
  "chart": {
   "kind": "line",
   "months": 6,
   "high_word": "Maxim",
-  "caption": "S&amp;P 500, închideri zilnice, iunie–decembrie 2026. Portocaliu: săptămâna 7–11 decembrie. Sursa: Yahoo Finance."
+  "caption": "Sursa: Yahoo Finance."
  },
  "theme": {
   "question": "Mai sunt bani pentru centrele de date AI?",
@@ -38,7 +38,7 @@
    ],
    [
     "Nu e un caz izolat.",
-    "Nvidia scrie în raportul trimestrial că partenerii ei care construiesc centre de date „au avut și pot avea în continuare întârzieri” la strângerea de capital."
+    "Nvidia scrie în raportul trimestrial că partenerii ei „au avut și pot avea în continuare întârzieri” la strângerea de capital."
    ],
    [
     "Piața a ales, nu a vândut tot.",
@@ -53,7 +53,7 @@
    ],
    [
     "Pentru investitor.",
-    "Joi a pierdut și cine are doar un fond pe indice: au scăzut circa 95% din acțiunile S&amp;P 500. După rapoarte, opțiunile arată mișcări așteptate de circa 14% la Oracle și Micron. Contează ce fel de AI deții."
+    "Joi a pierdut și cine are doar un fond pe indice: au scăzut circa 95% din acțiunile S&amp;P 500. După rapoarte, opțiunile arată mișcări așteptate de circa 14% la Oracle și Micron."
    ]
   ]
  },
@@ -63,33 +63,24 @@
   "button": "Explorează platforma"
  },
  "footer": {
-  "note": "Prețuri la 11 decembrie 2026. Surse: Fed, BLS, Trezoreria SUA, Yahoo Finance, Bloomberg, Reuters, rapoartele companiilor. Nu este consultanță de investiții."
+  "note": "Prețuri la 11 decembrie 2026. Surse: Fed, BLS, Yahoo Finance, Cboe, CFTC, AAII, Bloomberg, Reuters, rapoartele companiilor. Nu este consultanță de investiții."
  },
  "layout": {
-  "chart_height": 240
+  "chart_height": 255
  },
  "sentiment": {
-  "title": "Sentimentul investitorilor",
-  "caption": "Indicele de sentiment EconoBeats, 11 dec. 2026: media a cinci măsuri, fiecare față de ultimii ei trei ani: trendul S&amp;P 500, VIX, sectoarele în urcare, acțiuni față de obligațiuni de stat (refugiu), obligațiuni cu risc față de cele de stat (credit). Calcul propriu, date Yahoo Finance. Nu este o prognoză.",
-  "lead": "Ce fac, nu ce spun.",
-  "text": "Indicele nostru a căzut de la {si_week} la {si} într-o săptămână. În sondajul AAII de miercuri, optimiștii erau încă peste medie: {sent_bull} față de {sent_bull_avg}.",
+  "title": "EconoBeats Sentiment Index",
   "index": {
    "label": "Indicele de sentiment EconoBeats",
-   "of": "din 100",
-   "week_ago": "acum o săptămână",
    "states": {
     "fear": "Teamă",
     "caution": "Prudență",
     "optimism": "Optimism",
     "euphoria": "Euforie"
-   },
-   "measures": [
-    "Trend",
-    "VIX",
-    "Sectoare",
-    "Refugiu",
-    "Credit"
-   ]
-  }
+   }
+  },
+  "caption": "Sursa: EconoBeats.",
+  "lead": "Prețurile s-au speriat. Investitorii, încă nu.",
+  "text": "Marți, administratorii de fonduri pariau pe creștere cât de obicei, iar în sondajul AAII de miercuri optimiștii erau peste medie. O asemenea distanță a apărut în circa 1% din zilele de după 2006. În {si_gap_narrowed} din {si_gap_cases} cazuri s-a micșorat într-o lună: de {si_gap_by_prices} ori au revenit prețurile, de {si_gap_by_words} ori a cedat optimismul."
  }
 }

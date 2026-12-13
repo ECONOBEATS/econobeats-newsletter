@@ -44,7 +44,7 @@ Cifrele de piață vin din `data/` (descărcate cu `scripts/fetch_data.py`) și 
 | S&P 500 față de record | 9,6% sub închiderea-record din 6 oct. 2026 (7.818,93) | `numbers.json` | da, recalculat |
 | Dobânda SUA pe 10 ani în ziua deciziei Fed | 5,01% (marți) → 4,92% (miercuri) | Trezoreria SUA | da |
 | VIX | 20,7 (miercuri) → 26,2 (joi) | Yahoo Finance (^VIX) | da |
-| S&P 500, graficul seriei de timp | închiderile zilnice din 11 iunie până în 11 decembrie 2026; maximul perioadei: 7.818,93 (6 oct.), care e și închiderea-record; ultima închidere: 7.066,17 | Yahoo Finance (^GSPC), `data/daily.csv` | da |
+| S&P 500, graficul seriei de timp (portocaliu: săptămâna 7–11 dec.; de la R23 legenda de sub grafic spune doar sursa) | închiderile zilnice din 11 iunie până în 11 decembrie 2026; maximul perioadei: 7.818,93 (6 oct.), care e și închiderea-record; ultima închidere: 7.066,17 | Yahoo Finance (^GSPC), `data/daily.csv` | da |
 | Optimiștii față de media istorică | 41,5% față de 37,5% | tabelul AAII | da |
 | Oracle: consensul pentru trimestru | venituri circa 21,3 mld. $ (+32–33%) | Earnings Whispers prin Finviz (21,31); TipRanks prin Que (21,32); Financial Modeling Prep (21,30) | consens, trei surse secundare |
 | Oracle: bani după investiții, trimestrul trecut | −5 mld. $ (investiții de circa 28 mld. $) | comunicatul Oracle (copie de agenție), Earnings Whispers | da, două surse; pe pagină: „a investit cu 5 miliarde de dolari mai mult decât i-a adus activitatea” |
@@ -55,8 +55,12 @@ Cifrele de piață vin din `data/` (descărcate cu `scripts/fetch_data.py`) și 
 | „Aceeași teamă, a doua oară: banii pentru construcția AI” (până la R22: „De două ori, același motiv…”, sub eticheta „Lectura noastră”) | legătura dintre căderea din noiembrie și cea de joi | lectura noastră, anunțată ca atare pe pagină | interpretare, nu fapt relatat |
 | Nvidia: avertismentul din raportul trimestrial | partenerii ei care închiriază putere de calcul („neocloud”) „have experienced, and may continue to experience, delays or changes in planned capital raising”; pe pagină: „partenerii ei care construiesc centre de date «au avut și pot avea în continuare întârzieri» la strângerea de capital” | TechCrunch (10 dec.), care citează raportul | sursă secundară, o publicație; raportul Nvidia nu a fost citit direct |
 | Broadcom, Nvidia, CoreWeave, Nebius, pe săptămână | +11%, −8%, −15%, −17% (rotunjite; fără graficul pe companii, cifrele stau în al treilea argument) | Yahoo Finance, `numbers.json` | da, recalculat |
-| Indicele de sentiment EconoBeats (versiunea 1), la închiderea din 11 dec. 2026 | 4,9 din 100, „teamă”; acum o săptămână (4 dec.): 34,4, „prudență”; miercuri 9 dec.: 22,5; joi 10 dec.: 5,4; minimul ultimelor șase luni: 4,3 pe 20 nov.; maximul: 81,2 pe 14 aug. | calcul propriu, `scripts/sentiment_index.py`, din `data/sentiment_long.csv` (Yahoo Finance, cinci ani de închideri: ^GSPC, ^VIX, TLT, HYG, IEF și cele 11 fonduri sectoriale XL*) → `data/sentiment_index.json` | da, recalculat; metoda e a noastră, neauditată de editor |
-| Indicele de sentiment: cele cinci măsuri, 11 dec. | trend: S&P 500 cu 6,53% sub media lui pe 125 de zile (scor 2,2); VIX 23,25 (scor 10,2); 3 din 11 sectoare peste media pe 50 de zile (scor 9,2); S&P 500 minus TLT pe 20 de zile: -9,93 pp (scor 1,6); HYG minus IEF pe 20 de zile: -2,63 pp (scor 1,2). Scorul unei măsuri = în câte la sută din ultimele 756 de zile de tranzacționare a stat mai jos | `data/sentiment_index.json` | da, recalculat |
+| Indicele de sentiment EconoBeats (versiunea 2), la închiderea din 11 dec. 2026 | 33,0 din 100, „prudență”. Cele trei grupe: prețuri 7,8; opțiuni 29,7; poziții și sondaje 61,7. Sub această citire sau la ea: 19,6% din zilele de după 2005. (Versiunea 1, doar cinci măsuri de preț, pe trei ani, arăta 4,9; nu mai e folosită.) | calcul propriu, `scripts/sentiment_index.py`, din `data/sentiment/prices.csv` (Yahoo Finance), `cftc.csv` (CFTC, Traders in Financial Futures) și `aaii.csv` (tabelul AAII, 1987–2026) → `data/sentiment_index.json` | da, recalculat; metoda e a noastră, neauditată de editor |
+| Indicele de sentiment: cele nouă măsuri, 11 dec. (scorul = locul în ultimii ei cinci ani, 0–100) | prețuri: S&P 500 cu 6,53% sub media pe 125 de zile (7,1); 3 din 11 fonduri sectoriale peste media pe 50 de zile (18,7); S&P 500 minus TLT pe 20 de zile -9,93 pp (1,2); HYG minus IEF -2,63 pp (4,0). Opțiuni: VIX 23,25 (19,8); VIX / VIX3M 0,96 (17,9); SKEW 140,92 (51,3). Poziții și sondaje: administratorii de fonduri, net lung 43,1% din pozițiile deschise pe contractele E-mini S&P 500, raportul din 2026-12-08 (57,5); AAII optimiști minus pesimiști 5,7 pp, publicat 2026-12-10 (65,9) | Yahoo Finance (^GSPC, ^VIX, ^VIX3M, ^SKEW, TLT, IEF, HYG, XL*), CFTC, AAII; `data/sentiment_index.json` | da, recalculat |
+| „Marți, administratorii de fonduri pariau pe creștere cât de obicei” | poziția netă lungă a administratorilor de active la 8 dec.: 43,1% din pozițiile deschise, la percentila 57,5 a ultimilor cinci ani (puțin peste mijloc); la 1 dec.: 44,5% | CFTC, raportul din 8 dec., publicat vineri 11 dec. | da, sursă primară |
+| „O asemenea distanță a apărut în circa 1% din zilele de după 2006” | diferența dintre grupa „poziții și sondaje” și grupa „prețuri”: 53,9 puncte; la fel de mare sau mai mare în 1,1% din cele 5273 de zile ale istoricului (din 2005-12-27) | `data/sentiment_index.json`, `analysis.words_minus_prices` | da, recalculat |
+| „În 17 din 18 cazuri s-a micșorat într-o lună: de 10 ori au revenit prețurile, de 7 ori a cedat optimismul” | episoade cu diferența de cel puțin 50 de puncte, la minimum 63 de zile de tranzacționare unul de altul: 19, cu cel de acum; pentru 18 se știe ce a urmat. După 21 de zile de tranzacționare diferența era mai mică în 17; în 10 a contat mai mult urcarea grupei „prețuri” decât scăderea grupei „poziții și sondaje”. S&P 500 era mai sus după 63 de zile în 12 din 18 (în toate zilele: 71%). Excepția: 27 ian. 2020 | la fel; lista episoadelor e în fișier | da, recalculat. Eșantion mic; nu e o prognoză |
+| Ce spune istoricul indicelui (nu e pe pagină) | nu arată direcția: corelația de rang cu randamentul S&P 500 pe următoarele 63 de zile e -0,05; după zile de „teamă” indicele era mai sus peste trei luni în 66% din cazuri, după zile de „optimism” în 73%. Arată cât de agitată e luna următoare: corelația de rang cu volatilitatea următoarelor 21 de zile e -0,41; volatilitatea mediană anualizată: 22,5% după „teamă”, 14,4% după „prudență”, 11,0% după „optimism”. Variația săptămânală a indicelui merge cu a S&P 500 (R² 0,32) | `data/sentiment_index.json`, `analysis` | da, recalculat |
 
 ## Ce nu a intrat în ediție
 
@@ -103,7 +107,7 @@ A a fost aleasă pentru că explică cea mai mare mișcare a săptămânii, rezu
 
 ## Ce s-a publicat, cuvânt cu cuvânt
 
-De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasul 8). Aceasta e varianta trimisă editorului pe 13 dec. 2026 noaptea, după feedbackul „găsește o metodă mai interesantă de a afișa investor sentiment (propun să facem un indicator proprietar EconoBeats)” (R22).
+De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasul 8). Aceasta e varianta trimisă editorului pe 13 dec. 2026 noaptea, după feedbackul „fă un indicator proprietar care să fie foarte explicativ […] fă o analiză în jurul indicatorului” (R23).
 
 ### Engleză
 
@@ -116,18 +120,18 @@ De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasu
 **Market Pulse. Every sector fell on Thursday. The S&P 500 is 9.6% below its October high.**
 
 - After the October high, AI stocks were sold heavily, on fears that too much is being spent and that costly borrowing will slow data-centre building. On 20 November the index was 11.6% below its high.
-- The recovery stopped on Thursday. The Fed and inflation held no surprise, and on Wednesday stocks stood still; after the news from Nscale, the S&P 500 lost 2.9% in a day. The same fear, a second time: money for building AI.
+- The recovery stopped on Thursday. The Fed and inflation held no surprise, and on Wednesday stocks stood still; after the news from Nscale, the S&P 500 lost 2.9%. The same fear, a second time: money for building AI.
 
-- **Investor sentiment. EconoBeats Sentiment Index: 5 out of 100, Fear; 34 a week ago.** **What they do, not what they say.** Our index fell from 34 to 5 in a week. In Wednesday's AAII survey, bulls were still above average: 41.5% against 37.5%.
+- **EconoBeats Sentiment Index: 33/100, Caution.** **Prices took fright. Investors have not, yet.** On Tuesday fund managers were betting on gains as much as usual, and in Wednesday's AAII survey bulls were above average. A gap this wide has appeared on about 1% of days since 2006. In 17 of 18 cases it narrowed within a month: 10 times prices recovered, 7 times optimism gave way.
 
 **Is there still money for AI data centres?**
 
 - **At least $30bn is missing.** Nscale has yet to raise that much to finish the campus. Guarantee talks with Nvidia are dragging on, and Anthropic can drop the contract, worth about $45bn, if Nscale does not deliver.
-- **It is not a one-off.** Nvidia's quarterly report says its partners building data centres “have experienced, and may continue to experience, delays” in raising capital.
+- **It is not a one-off.** Nvidia's quarterly report says its partners “have experienced, and may continue to experience, delays” in raising capital.
 - **The market chose; it did not sell everything.** Broadcom rose 11% after raising its 2027 forecast for AI chip sales from $115bn to $125bn. Nvidia, an investor in Nscale, fell 8%; CoreWeave and Nebius, which build data centres, fell 15% and 17%.
 
 - **What it means. For markets.** The ECB and the Bank of Japan decide on Thursday and Friday; rises are expected. The test is Oracle, on Monday: last quarter it invested $5bn more than its business brought in. If it cuts investment, the doubt reaches the chip sellers. We are wrong if Oracle and Micron report as expected and AI stocks still fall.
-- **What it means. For investors.** On Thursday a plain index fund lost too: about 95% of S&P 500 stocks fell. After the reports, option prices point to moves of about 14% in Oracle and in Micron. Which kind of AI you hold matters.
+- **What it means. For investors.** On Thursday a plain index fund lost too: about 95% of S&P 500 stocks fell. After the reports, option prices point to moves of about 14% in Oracle and in Micron.
 
 ### Română
 
@@ -140,18 +144,18 @@ De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasu
 **Market Pulse. Joi au scăzut toate sectoarele. S&P 500 e cu 9,6% sub maximul din octombrie.**
 
 - După maximul din octombrie, acțiunile AI au fost vândute masiv, de teamă că se cheltuiește prea mult și că împrumuturile scumpe încetinesc construcția centrelor de date. Pe 20 noiembrie, indicele era cu 11,6% sub maxim.
-- Revenirea s-a oprit joi. Fed și inflația nu au surprins, iar miercuri acțiunile au stagnat; după vestea de la Nscale, S&P 500 a pierdut 2,9% într-o zi. Aceeași teamă, a doua oară: banii pentru construcția AI.
+- Revenirea s-a oprit joi. Fed și inflația nu au surprins, iar miercuri acțiunile au stagnat; după vestea de la Nscale, S&P 500 a pierdut 2,9%. Aceeași teamă, a doua oară: banii pentru construcția AI.
 
-- **Sentimentul investitorilor. Indicele de sentiment EconoBeats: 5 din 100, Teamă; 34 acum o săptămână.** **Ce fac, nu ce spun.** Indicele nostru a căzut de la 34 la 5 într-o săptămână. În sondajul AAII de miercuri, optimiștii erau încă peste medie: 41,5% față de 37,5%.
+- **EconoBeats Sentiment Index: 33/100, Prudență.** **Prețurile s-au speriat. Investitorii, încă nu.** Marți, administratorii de fonduri pariau pe creștere cât de obicei, iar în sondajul AAII de miercuri optimiștii erau peste medie. O asemenea distanță a apărut în circa 1% din zilele de după 2006. În 17 din 18 cazuri s-a micșorat într-o lună: de 10 ori au revenit prețurile, de 7 ori a cedat optimismul.
 
 **Mai sunt bani pentru centrele de date AI?**
 
 - **Lipsesc cel puțin 30 de miliarde de dolari.** Atât are Nscale de strâns pentru campus. Garanțiile negociate cu Nvidia întârzie, iar Anthropic poate renunța la contractul de circa 45 de miliarde dacă Nscale nu livrează.
-- **Nu e un caz izolat.** Nvidia scrie în raportul trimestrial că partenerii ei care construiesc centre de date „au avut și pot avea în continuare întârzieri” la strângerea de capital.
+- **Nu e un caz izolat.** Nvidia scrie în raportul trimestrial că partenerii ei „au avut și pot avea în continuare întârzieri” la strângerea de capital.
 - **Piața a ales, nu a vândut tot.** Broadcom a urcat cu 11% după ce și-a ridicat estimarea vânzărilor de cipuri AI pentru 2027, de la 115 la 125 de miliarde de dolari. Nvidia, investitor în Nscale, a scăzut cu 8%; constructorii de centre de date CoreWeave și Nebius, cu 15% și 17%.
 
 - **Ce înseamnă. Pentru piețe.** BCE și Banca Japoniei decid joi și vineri; majorările sunt așteptate. Testul e Oracle, luni: trimestrul trecut a investit cu 5 miliarde de dolari mai mult decât i-a adus activitatea. Dacă reduce investițiile, îndoiala ajunge la vânzătorii de cipuri. Ne înșelăm dacă Oracle și Micron raportează cât se așteaptă, iar acțiunile AI tot scad.
-- **Ce înseamnă. Pentru investitor.** Joi a pierdut și cine are doar un fond pe indice: au scăzut circa 95% din acțiunile S&P 500. După rapoarte, opțiunile arată mișcări așteptate de circa 14% la Oracle și Micron. Contează ce fel de AI deții.
+- **Ce înseamnă. Pentru investitor.** Joi a pierdut și cine are doar un fond pe indice: au scăzut circa 95% din acțiunile S&P 500. După rapoarte, opțiunile arată mișcări așteptate de circa 14% la Oracle și Micron.
 
 Raportările sunt „după închiderea bursei americane” (16:00 la New York, 23:00 în România), fără oră exactă anunțată; pe pagină apare doar ziua.
 

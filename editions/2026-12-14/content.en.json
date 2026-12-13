@@ -20,14 +20,14 @@
   "title": "Every sector fell on Thursday. The S&amp;P 500 is {spx_dd_abs} below its October high.",
   "explain": [
    "After the October high, AI stocks were sold heavily, on fears that too much is being spent and that costly borrowing will slow data-centre building. On 20 November the index was {spx_trough_abs} below its high.",
-   "The recovery stopped on Thursday. The Fed and inflation held no surprise, and on Wednesday stocks stood still; after the news from Nscale, the S&amp;P 500 lost {spx_thu_abs} in a day. The same fear, a second time: money for building AI."
+   "The recovery stopped on Thursday. The Fed and inflation held no surprise, and on Wednesday stocks stood still; after the news from Nscale, the S&amp;P 500 lost {spx_thu_abs}. The same fear, a second time: money for building AI."
   ]
  },
  "chart": {
   "kind": "line",
   "months": 6,
   "high_word": "High",
-  "caption": "S&amp;P 500, daily closes, June–December 2026. Orange: the week of 7–11 December. Source: Yahoo Finance."
+  "caption": "Source: Yahoo Finance."
  },
  "theme": {
   "question": "Is there still money for AI data centres?",
@@ -38,7 +38,7 @@
    ],
    [
     "It is not a one-off.",
-    "Nvidia's quarterly report says its partners building data centres “have experienced, and may continue to experience, delays” in raising capital."
+    "Nvidia's quarterly report says its partners “have experienced, and may continue to experience, delays” in raising capital."
    ],
    [
     "The market chose; it did not sell everything.",
@@ -53,7 +53,7 @@
    ],
    [
     "For investors.",
-    "On Thursday a plain index fund lost too: about 95% of S&amp;P 500 stocks fell. After the reports, option prices point to moves of about 14% in Oracle and in Micron. Which kind of AI you hold matters."
+    "On Thursday a plain index fund lost too: about 95% of S&amp;P 500 stocks fell. After the reports, option prices point to moves of about 14% in Oracle and in Micron."
    ]
   ]
  },
@@ -63,33 +63,24 @@
   "button": "Explore the platform"
  },
  "footer": {
-  "note": "Prices to Friday 11 December 2026. Sources: Federal Reserve, BLS, US Treasury, Yahoo Finance, Bloomberg, Reuters, company reports. Not investment advice."
+  "note": "Prices to Friday 11 December 2026. Sources: Federal Reserve, BLS, Yahoo Finance, Cboe, CFTC, AAII, Bloomberg, Reuters, company reports. Not investment advice."
  },
  "layout": {
-  "chart_height": 240
+  "chart_height": 255
  },
  "sentiment": {
-  "title": "Investor sentiment",
-  "caption": "EconoBeats Sentiment Index, 11 Dec 2026: the average of five measures, each against its own last three years: the S&amp;P 500's trend, the VIX, sectors on the rise, stocks against government bonds (havens), high-yield against government bonds (credit). Own calculation, Yahoo Finance data. Not a forecast.",
-  "lead": "What they do, not what they say.",
-  "text": "Our index fell from {si_week} to {si} in a week. In Wednesday's AAII survey, bulls were still above average: {sent_bull} against {sent_bull_avg}.",
+  "title": "EconoBeats Sentiment Index",
   "index": {
    "label": "EconoBeats Sentiment Index",
-   "of": "out of 100",
-   "week_ago": "a week ago",
    "states": {
     "fear": "Fear",
     "caution": "Caution",
     "optimism": "Optimism",
     "euphoria": "Euphoria"
-   },
-   "measures": [
-    "Trend",
-    "VIX",
-    "Sectors",
-    "Havens",
-    "Credit"
-   ]
-  }
+   }
+  },
+  "caption": "Source: EconoBeats.",
+  "lead": "Prices took fright. Investors have not, yet.",
+  "text": "On Tuesday fund managers were betting on gains as much as usual, and in Wednesday's AAII survey bulls were above average. A gap this wide has appeared on about 1% of days since 2006. In {si_gap_narrowed} of {si_gap_cases} cases it narrowed within a month: {si_gap_by_prices} times prices recovered, {si_gap_by_words} times optimism gave way."
  }
 }

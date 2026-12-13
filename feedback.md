@@ -108,6 +108,19 @@ Apoi: „nu trebuie să pui lunile, nu trebuie să pui "our reading", găsește 
 | fără „our reading” | eticheta „Lectura noastră.” a ieșit; legătura dintre cele două scăderi e o propoziție la finalul explicației | 5. Redactarea | aplicat, R22 |
 | o metodă mai interesantă de a arăta sentimentul; indicator proprietar EconoBeats | Indicele de sentiment EconoBeats (versiunea 1): scor 0–100 din cinci măsuri de piață, cu scară, stare, citirea de acum o săptămână și cele cinci măsuri | 3. Prelucrarea datelor, 7. Producția | aplicat, R22; metoda și numele sunt propunerea mea, de auditat de editor |
 
+Apoi: „fa un indicator proprietar care sa fie foarte explicativ, poti folosi si skew index, vix sau altceva + statistici si sondaje. fa o analiza in jurul indicatorului . nu explica in newsletter cum e facut, nu spune valoarile anterioare, mai lucreaza la desing, nu ii pune componentele Pune sub grafice doar sursa foarte mica”, apoi: „pune 5/100 direct”.
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| indicator propriu foarte explicativ, cu SKEW, VIX, statistici și sondaje | versiunea 2: nouă măsuri (prețuri; VIX, structura pe termene a VIX, SKEW; pozițiile CFTC; sondajul AAII), pe 20 de ani de date | 3. Prelucrarea datelor | aplicat, R23; metoda e propunerea mea |
+| o analiză în jurul indicatorului | sub indice: unde se despart prețurile de poziții și sondaje, cât de rar s-a întâmplat, cum s-a închis diferența în trecut (17 din 18 cazuri) | 4. Analiza | aplicat, R23 |
+| nu explica în newsletter cum e făcut | legenda cu metoda a ieșit; metoda e doar în repo | 7. Producția | aplicat, R23 |
+| nu spune valorile anterioare | „acum o săptămână” și „de la 34 la 5” au ieșit | 5. Redactarea | aplicat, R23 |
+| mai lucrează la design | o riglă de 50 de semne de la teamă la euforie, cu semnul citirii înalt, portocaliu; eticheta stării | 7. Producția | aplicat, R23; de confirmat |
+| nu îi pune componentele | cele cinci puncte au ieșit | 7. Producția | aplicat, R23 |
+| sub grafice doar sursa, foarte mică | „Sursa: Yahoo Finance.” și „Sursa: EconoBeats.”, la 7 pt | 7. Producția | aplicat, R23 |
+| „pune 5/100 direct” | scorul e scris „33/100” (cifra s-a schimbat odată cu metoda) | 7. Producția | aplicat, R23 |
+
 ### Cititori
 
 Niciun feedback: ediția nu a fost încă trimisă.
@@ -133,7 +146,10 @@ Nu există: ediția nu a fost încă trimisă.
 - Cifrele Oracle și Micron vin din copii ale comunicatelor de presă, nu direct de pe site-urile companiilor. De verificat la sursă la ediția următoare care le folosește.
 - Explicația de sub grafic spune o singură cauză pentru noiembrie (cheltuielile AI și împrumuturile scumpe), deși relatările zilei dau și altele (alegerile din SUA, plecarea lui Jensen Huang de la Nvidia; 24/7 Wall St: „nicio cauză unică”). E cauza din titlurile AP și NPR și se leagă de tema ediției; riscul e că pagina face povestea mai curată decât a fost. Celelalte cauze sunt în `sources.md`.
 - Avertismentul Nvidia („au avut și pot avea în continuare întârzieri”) e citat după TechCrunch, nu din raportul companiei; pe pagină, „neocloud” a devenit „parteneri care construiesc centre de date”.
-- Indicele de sentiment (versiunea 1) arată 5 din 100. E o citire extremă, dar vine din metodă: fiecare măsură se compară cu ultimii trei ani, care au fost ani de creștere, așa că o scădere de 10% apare ca aproape cel mai jos punct al ferestrei. Indicele Fear & Greed al CNN, cu altă metodă, era 29 pe 10 dec. (din presă), când al nostru era 5,4: aceeași direcție, altă scară. De hotărât cu editorul: fereastra (trei ani sau mai mult) și dacă pragurile stărilor rămân 25 / 50 / 75.
+- Cu versiunea 2, citirea e 33 din 100, nu 5: editorul a văzut „5/100” și a cerut doar forma scrisului; cifra s-a schimbat pentru că a cerut și sondaje și statistici în indice. De spus limpede la livrare.
+- Analiza de sub indice spune „în 17 din 18 cazuri s-a micșorat într-o lună”. E un eșantion mic, iar episoadele sunt alese cu un prag (50 de puncte) pe care l-am fixat eu; S&P 500 era mai sus după trei luni în 12 din 18, cam cât în orice altă zi. Pe pagină nu am scris nimic despre ce face indicele S&P 500 după aceea.
+- Fără legenda de sub grafic, cititorul nu mai are scris ce înseamnă porțiunea portocalie (săptămâna 7–11 decembrie). Cererea editorului; de urmărit.
+- (Versiunea 1, înlocuită.) Indicele de sentiment (versiunea 1) arată 5 din 100. E o citire extremă, dar vine din metodă: fiecare măsură se compară cu ultimii trei ani, care au fost ani de creștere, așa că o scădere de 10% apare ca aproape cel mai jos punct al ferestrei. Indicele Fear & Greed al CNN, cu altă metodă, era 29 pe 10 dec. (din presă), când al nostru era 5,4: aceeași direcție, altă scară. De hotărât cu editorul: fereastra (trei ani sau mai mult) și dacă pragurile stărilor rămân 25 / 50 / 75.
 - Indicele nu are un istoric publicat: e calculat acum, pe date trecute. Minimul din 20 noiembrie și maximul din august sunt recalculări, nu citiri publicate la vremea lor.
 - Cele cinci nume de pe pagină („Trend”, „VIX”, „Sectoare”, „Refugiu”, „Credit”) se înțeleg doar cu legenda de dedesubt. De urmărit dacă editorul sau cititorii întreabă ce înseamnă.
 - „Aceeași teamă, a doua oară: banii pentru construcția AI” e interpretarea noastră, acum fără etichetă pe pagină (cererea editorului); e notată ca interpretare în `sources.md`.

@@ -29,6 +29,10 @@ python3 scripts/week_numbers.py editions/2026-12-14 --write
 ```
 
 ```bash
+python3 scripts/sentiment_data.py
+```
+
+```bash
 python3 scripts/sentiment_index.py editions/2026-12-14
 ```
 
