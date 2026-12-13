@@ -4,6 +4,12 @@ Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la e
 
 ## 2026-12-13, noaptea (ediția din 14 decembrie 2026, varianta cu informație nouă)
 
+### R19. Cardul negru fără albastru în colțul din dreapta sus
+- **Motiv:** feedbackul editorului (Robert, 13 dec. 2026): „cardul negru din mijloc dreapta: scoate albastrul din colțul dreapta sus”. La „scoate nuanța din colțul de sus stânga al cardului negru” păstrasem lumina din dreapta sus, ca interpretare a mea; nu o voia nici pe aceea.
+- **Schimbare:** `.card::before` în `template/edition.css` are doar lumina de la mijlocul marginii stângi în jos; pasul 7 din `WORKFLOW.md`.
+- **Criteriu de reușită:** editorul nu mai cere schimbări la lumina cardului negru.
+- **Verificare la ediția următoare:** de făcut.
+
 ### R18. Cardurile de sticlă fără „Săptămâna trecută” / „Săptămâna aceasta”
 - **Motiv:** feedbackul editorului (Robert, 13 dec. 2026): „nu trebuie să menționezi «săptămâna trecută» / «săptămâna aceasta», că se înțelege din timpul verbal”.
 - **Schimbare:** eticheta de deasupra numelui temei a ieșit din `template/edition.html.j2`, din `template/edition.css` și din `content.*.json`; pasul 7 din `WORKFLOW.md`. Cardul începe cu numele temei.

@@ -43,7 +43,7 @@ La varianta cu portocaliu neon, tot pe 13 dec. 2026, cu o imagine-reper (un card
 | în carduri temele ediției, nu randamente | trei teme: Decizia Fed, Centrele de date AI, Oracle și Micron | 2. Alegerea subiectelor, 7. Producția | aplicat, R11 |
 | randamentele să reiasă din grafice | două grafice în „Market Pulse”: pe zile și pe săptămână (S&P 500, Oracle, Micron, CoreWeave, Nebius) | 3. Prelucrarea datelor | aplicat, R8 rescrisă |
 | lumina din colț și la mijlocul stâng al cardului negru, curgând spre subsol | adăugată, continuă în subsol | 7. Producția | aplicat, R11 |
-| fără nuanță în colțul din stânga sus al cardului negru | lumina din stânga începe de la mijloc; colțul din stânga sus e negru | 7. Producția | aplicat; lumina din dreapta sus păstrată, interpretarea mea |
+| fără nuanță în colțul din stânga sus al cardului negru | lumina din stânga începe de la mijloc; colțul din stânga sus e negru | 7. Producția | aplicat; lumina din dreapta sus păstrată, interpretarea mea (scoasă apoi la cererea lui, R19) |
 | subsolul nu cere abonarea, trimite spre platformă | o propoziție despre indicatori și rapoarte, buton „Explorează platforma” | 7. Producția | aplicat, R10 |
 | subsolul mai mic | circa 22 mm în loc de 30 | 7. Producția | aplicat, R10 |
 
@@ -72,6 +72,18 @@ La varianta cu informație nouă, tot pe 13 dec. 2026: „nu trebuie să mențio
 | Ce a spus | Corectura | Pasul care răspunde | Stare |
 |---|---|---|---|
 | fără „săptămâna trecută” / „săptămâna aceasta” pe carduri | eticheta scoasă; cardul începe cu numele temei | 7. Producția | aplicat, R18 |
+
+Apoi: „cardul negru din mijloc dreapta: scoate albastrul din colțul dreapta sus”.
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| fără albastru în colțul din dreapta sus al cardului negru | lumina din dreapta sus scoasă; rămâne doar cea din stânga, de la mijloc în jos | 7. Producția | aplicat, R19 |
+
+Apoi, despre titlul din „Market Pulse”: „ce vrei să spui cu «below its record»?”.
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| „below its record” / „sub record” nu se înțelege | titlul spune acum față de ce: „S&P 500 e cu 9,6% sub maximul din octombrie” (închiderea-record din 6 oct. 2026: 7.818,93) | 5. Redactarea (R2: afirmații clare, fără prescurtări de sens) | aplicat |
 
 ### Cititori
 

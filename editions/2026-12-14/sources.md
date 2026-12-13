@@ -105,7 +105,7 @@ De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasu
 - **Money for AI.** Nscale stopped work on a site for Anthropic, short of financing. Broadcom's AI chip sales more than tripled.
 - **Oracle and Micron.** They report on Monday and Thursday. Analysts expect revenue of $21.3bn and $61.8bn.
 
-**Market Pulse. Every sector fell on Thursday. S&P 500: 9.6% below its record.**
+**Market Pulse. Every sector fell on Thursday. The S&P 500 is 9.6% below its October high.**
 
 **Is there still money for AI data centres?**
 
@@ -126,7 +126,7 @@ De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasu
 - **Banii pentru AI.** Nscale a oprit un șantier pentru Anthropic, din lipsă de finanțare. Vânzările Broadcom de cipuri AI au crescut de peste trei ori.
 - **Oracle și Micron.** Raportează luni și joi. Analiștii așteaptă venituri de 21,3 și 61,8 miliarde de dolari.
 
-**Market Pulse. Joi au scăzut toate sectoarele. S&P 500: 9,6% sub record.**
+**Market Pulse. Joi au scăzut toate sectoarele. S&P 500 e cu 9,6% sub maximul din octombrie.**
 
 **Mai sunt bani pentru centrele de date AI?**
 

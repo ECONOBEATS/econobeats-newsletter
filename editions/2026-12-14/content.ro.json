@@ -17,7 +17,7 @@
   }
  ],
  "pulse": {
-  "title": "Joi au scăzut toate sectoarele. S&amp;P 500: {spx_dd_abs} sub record."
+  "title": "Joi au scăzut toate sectoarele. S&amp;P 500 e cu {spx_dd_abs} sub maximul din octombrie."
  },
  "chart": {
   "caption": "S&amp;P 500, variația din fiecare zi, 7–11 decembrie 2026. Sursa: Yahoo Finance.",

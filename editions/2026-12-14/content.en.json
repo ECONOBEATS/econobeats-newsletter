@@ -17,7 +17,7 @@
   }
  ],
  "pulse": {
-  "title": "Every sector fell on Thursday. S&amp;P 500: {spx_dd_abs} below its record."
+  "title": "Every sector fell on Thursday. The S&amp;P 500 is {spx_dd_abs} below its October high."
  },
  "chart": {
   "caption": "S&amp;P 500, change on each day, 7–11 December 2026. Source: Yahoo Finance.",
