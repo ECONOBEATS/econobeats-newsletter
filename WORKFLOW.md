@@ -9,7 +9,7 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 - Se pornește de la prețuri și de la calendar, nu de la știri: `scripts/fetch_data.py` descarcă închiderile, datele la 30 de minute și randamentele oficiale; `scripts/week_numbers.py` calculează variațiile.
 - Pentru fiecare eveniment relevant se notează: data și ora, sursa, așteptarea, valoarea publicată, reacția.
 - Datele și deciziile se iau din sursa primară (banca centrală, institutul de statistică, comunicatul companiei). Presa se folosește pentru context și pentru consens.
-- Se fixează o oră-limită a cercetării și se scrie în document. Nimic apărut după ea nu intră în ediție.
+- Se fixează o oră-limită a cercetării și se scrie în `sources.md`. Nimic apărut după ea nu intră în ediție. Pe pagină apare doar data până la care sunt prețurile.
 - Mișcarea de vineri nu se explică prin știri apărute în weekend.
 
 ## 2. Alegerea subiectelor
@@ -22,14 +22,15 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 - Variațiile se calculează între închideri comparabile (vineri față de vinerea dinainte), de către script, nu de mână.
 - Se țin separat: valoarea publicată, consensul dinainte, valoarea precedentă, revizuirile.
 - Consensul economiștilor nu e același lucru cu așteptările deduse din prețuri; în text se spune care dintre ele e.
-- Un grafic apare doar dacă răspunde la o întrebare concretă și are perioadă, unitate și sursă. Niciodată două axe pe același grafic: două panouri, unul sub altul.
+- Un grafic apare doar dacă răspunde la o întrebare concretă și are perioadă, unitate și sursă. Niciodată două axe pe același grafic.
+- **[R8]** Cel mult un grafic pe ediție, cu o singură serie și cât mai puține puncte (de exemplu cinci bare, una pe zi), cu valoarea scrisă pe fiecare. Punctul despre care e ediția e portocaliu, restul albastre. Fără grilă, fără legendă, fără panouri.
 - **[R3]** Cifrele de piață din text se scriu ca `{nume}` în `content.<limbă>.json` și se completează la construire din `numbers.json` (`figures()` în `scripts/build.py`).
 
 ## 4. Analiza
 
 - Lanțul: informație nouă → așteptare schimbată → mecanism de transmitere → reacție observată.
 - Se verifică momentul (datele la 30 de minute) și ce au făcut celelalte active. Se testează cel puțin o cauză alternativă.
-- Dacă atribuirea nu se poate face, se spune (caseta „Ce nu putem spune sigur”).
+- Dacă atribuirea nu se poate face, pagina spune doar ce se poate susține (ordinea evenimentelor, cine a scăzut și cu cât), fără să numească o cauză. Rezerva și motivul ei se notează în `sources.md`, nu într-o casetă pe pagină.
 - Tema: scenariul de bază și fiecare surpriză cu declanșatorul, așteptarea care s-ar schimba, activul și mecanismul. Se spune ce ar contrazice teza. Fără probabilități inventate.
 - **[R4]** O afirmație de tipul „piața se aștepta deja” rămâne în text doar cu un indicator observabil lângă ea (de exemplu dobânda dedusă din contractele futures, cu data); altfel se reformulează sau se scoate.
 
@@ -38,7 +39,9 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 - Market Pulse începe cu schimbarea cea mai importantă și cu motivul pentru care contează. Tema începe cu întrebarea și se încheie cu un reper practic: ce urmărești, când și cum citești rezultatul.
 - Faptele se despart de interpretare; scenariile sunt condiționale. Fără recomandări de investiții.
 - **[R2]** Ediția se citește în cinci minute și se înțelege fără dicționar:
-  - cel mult 850 de cuvinte de citit (fără nota de subsol); construirea se oprește peste această limită;
+  - cel mult 400 de cuvinte de citit (fără nota de subsol); construirea se oprește peste această limită (**[R7]**, înainte 850);
+  - afirmații clare, la indicativ: cine, ce a făcut, cu cât. Fără expresii, fără metafore, fără propoziții care doar pregătesc ideea;
+  - fără explicații despre cum au fost calculate cifrele („închiderea de vineri față de…”): acelea stau în `sources.md`;
   - un termen tehnic apare doar dacă e necesar și se explică pe loc, în câteva cuvinte („randamentul”, „marja brută”, „prețurile futures”);
   - fără abrevieri de specialitate (RPO, capex, pb în text, m/m);
   - fiecare bloc are o singură idee; ce nu ajută cititorul să răspundă la una dintre cele trei întrebări ale ediției se scoate.
@@ -54,9 +57,19 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 ## 7. Producția documentului
 
 - O pagină A4, din șablonul `template/` (`python3 scripts/build.py editions/<data>`).
-- **[R1]** Aspect de broșură, comercial: copertă închisă cu titlul mare și propoziția-cheie, rândul de cifre, „Market Pulse” în trei cifre mari, tema ca întrebare într-o casetă, fișe pentru companii, scenarii numerotate, caseta „Ce urmărești”, calendarul săptămânii și, jos, îndemnul la abonare cu textele de pe site.
-- Identitatea vine doar din ce există deja: fontul Geist, sigla albă din `brand/`, negrul platformei cu lumina albastră și rețeaua fină, bleumarinul siglei, albastrul și portocaliul de pe coperțile rapoartelor (sursele sunt notate la începutul `template/edition.css`). Nu se inventează fonturi, culori sau variante ale siglei.
-- Direcția unei variații se arată prin semn și săgeată, nu doar prin culoare. Fiecare cifră are data la care se referă.
+- **[R1]** Aspect de broșură, comercial: copertă neagră cu titlul mare și o propoziție, sub ea cardurile de sticlă; pe pagina albă „Market Pulse” în stânga și tema într-un card negru în dreapta; jos, îndemnul la abonare cu textele de pe site.
+- **[R7]** Pagina e simplă. Limitele se verifică la construire acolo unde se pot număra:
+  - un singur font, Geist (fontul site-ului și al platformei), în trei grosimi: 300 titluri și cifre, 400 text, 600 accent. Fără majuscule spațiate;
+  - cinci mărimi de literă pe toată pagina, cu tot cu textul graficului (construirea se oprește la a șasea);
+  - patru culori: negru, alb, albastrul siglei și portocaliul de accent `#F5871E`. Griurile sunt doar tonuri de text;
+  - două feluri de carduri: de sticlă pe copertă, negru pe pagina albă. Niciun card de altă culoare;
+  - fără linii între blocuri, fără numerotarea ideilor: blocurile se despart prin spațiu;
+  - cel mult trei carduri de sticlă, fiecare cu o cifră despre care vorbește textul ediției și cu o propoziție care spune ce înseamnă. Un indice care nu apare în poveste nu apare nici acolo;
+  - cel mult două companii în tema săptămânii, fiecare cu o singură cifră;
+  - date calendaristice: ziua din săptămână pentru ce urmează (și ora, dacă e confirmată), cel mult patru momente pe toată pagina. Fără calendar separat;
+  - sursele pe un singur rând, în nota de jos: doar numele lor. Lista completă e în `sources.md`.
+- Identitatea vine doar din ce există deja: fontul Geist, sigla albă din `brand/`, negrul platformei cu lumina albastră și rețeaua fină, albastrul și portocaliul platformei (valorile și locul din care au fost luate sunt notate la începutul `template/edition.css`). Nu se inventează fonturi, culori sau variante ale siglei.
+- Direcția unei variații se arată prin semn, nu doar prin culoare. Prețurile au data lor în nota de jos.
 - Înainte de livrare se deschide previzualizarea (`editions/<data>/build/*.png`) și PDF-ul și se verifică ochiometric ambele limbi: diacritice, suprapuneri, etichetele graficului.
 - **[R6]** Un script nu poartă numele unui modul standard Python (de exemplu `numbers.py`).
 

@@ -1,176 +1,104 @@
 {
  "date_long": "Monday, 14 December 2026",
- "kicker": "Weekly newsletter · Monday, 14 December 2026",
+ "kicker": "Market Outlook · Monday, 14 December 2026",
  "headline": "The Fed raised rates. <em>That is not what sank stocks.</em>",
- "deck": "Stocks fell the day after a large AI data-centre project was paused until its financing is in place. Oracle on Monday and Micron on Thursday are the first test.",
- "stat_note": "Friday 11 December close, change from Friday 4 December close. Sources: Yahoo Finance; US Treasury for the 10-year yield. VIX: expected swings in US stocks.",
+ "deck": "Stocks fell a day later, after a big AI data-centre project was put on hold. Oracle and Micron report this week.",
+ "cards": [
+  {
+   "label": "US stocks (S&amp;P 500)",
+   "figure": "{spx_week}",
+   "text": "The second-worst week of the year."
+  },
+  {
+   "label": "US 10-year interest rate",
+   "figure": "{ust10}",
+   "text": "Down from {ust10_prev}, even though the Fed raised rates."
+  },
+  {
+   "label": "Oil (Brent)",
+   "figure": "{brent_week}",
+   "text": "To ${brent_close} a barrel, on hopes the Iran war is ending."
+  }
+ ],
  "pulse": {
-  "title": "Last week in three numbers",
-  "facts": [
-   {
-    "figure": "{ust10}",
-    "label": "Interest on 10-year US government bonds (the yield), down from {ust10_prev}",
-    "text": "On Wednesday the Fed raised its interest rate to 4.00–4.25% and signalled two more increases in 2027. Investors expected it: futures prices, the market's bet on future rates, already pointed to about 4.6% by end-2027. Stocks ended the day flat."
-   },
-   {
-    "figure": "{spx_thu}",
-    "label": "S&amp;P 500 on Thursday, its third-worst day of 2026",
-    "text": "Inflation data that morning matched forecasts (3.7% a year). The other news: Nscale, a data-centre builder backed by Nvidia, had paused a campus for Anthropic the day before, until its financing is in place. Hardest hit over the week: Nebius {nbis_w}, CoreWeave {crwv_w}, Vertiv {vrt_w}."
-   },
-   {
-    "figure": "{brent_fri}",
-    "label": "Brent oil on Friday, to about ${brent_close} a barrel",
-    "text": "Its lowest close since early August, on hopes of an end to the war with Iran. Cheaper oil slows inflation ahead of the Fed's 27 January decision, where futures imply a 70–80% chance of another increase."
-   }
-  ],
-  "open_label": "What we cannot say for sure.",
-  "open": "Almost every stock fell on Thursday, so one news item is unlikely to explain it all."
+  "title": "Stocks ignored the Fed. They fell the day after.",
+  "points": [
+   [
+    "Wednesday.",
+    "The Fed raised rates to 4.00–4.25%. Investors expected it. Stocks did not move."
+   ],
+   [
+    "The same day.",
+    "Nscale stopped work on an AI data centre for Anthropic. The money to build it is not yet in place."
+   ],
+   [
+    "Thursday.",
+    "Stocks fell {spx_thu_abs}. AI data-centre companies fell far more over the week: Nebius {nbis_w}, CoreWeave {crwv_w}."
+   ]
+  ]
  },
  "chart": {
-  "ticks_spx": [
-   7050,
-   7150,
-   7250
-  ],
-  "ticks_yield": [
-   4.9,
-   5.0
-  ],
-  "title": "On Thursday stocks fell while bond yields barely moved",
-  "subtitle": "S&amp;P 500 and US 10-year yield, every 30 minutes, 7–11 December 2026",
-  "panel_spx": "S&amp;P 500",
-  "panel_yield": "US 10-year yield, %",
+  "caption": "S&amp;P 500, change on each day, 7–11 December 2026. Source: Yahoo Finance.",
   "day_labels": [
-   "Mon 7",
-   "Tue 8",
-   "Wed 9",
-   "Thu 10",
-   "Fri 11"
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri"
   ],
-  "events": [
+  "highlight": 3,
+  "notes": [
    {
-    "utc": "2026-12-09T19:00Z",
-    "label": "Fed decision",
-    "anchor": "end"
-   },
-   {
-    "utc": "2026-12-10T13:30Z",
-    "label": "Inflation data",
-    "anchor": "start"
+    "day": 2,
+    "text": "Fed raises|rates"
    }
-  ],
-  "source": "Source: Yahoo Finance (S&amp;P 500; Cboe 10-year yield index, TNX). Lines break overnight."
+  ]
+ },
+ "also": {
+  "title": "Also this week",
+  "items": [
+   "Thursday: the European Central Bank is expected to raise rates to 2.75%.",
+   "Friday: the Bank of Japan is expected to raise rates to 1.50%."
+  ]
  },
  "theme": {
-  "question": "Is Nscale a one-off, or is money for AI data centres getting harder to find?",
+  "question": "Is money for AI data centres running short?",
   "companies": [
    {
     "name": "Oracle",
-    "when": "Mon 14 Dec",
-    "big": "$28.5bn",
-    "big_label": "invested last quarter (a year earlier: $8.5bn)",
-    "text": "Borrows to build AI data centres. Debt: about $125bn. Shares this year: {orcl_ytd}."
+    "when": "reports Monday",
+    "figure": "$28.5bn",
+    "text": "Oracle borrows to build AI data centres. It invested $28.5bn last quarter and owes about $125bn."
    },
    {
     "name": "Micron",
-    "when": "Thu 17 Dec",
-    "big": "≈ 86%",
-    "big_label": "gross margin forecast (sales left after production costs)",
-    "text": "Sells the memory chips that go inside them. Shares this year: {mu_ytd}."
+    "when": "reports Thursday",
+    "figure": "86%",
+    "text": "Micron sells the memory chips inside them. It expects to keep about 86% of its sales as gross profit."
    }
   ],
-  "scen_head": "Four ways the week could go",
-  "then_label": "Then:",
-  "scenarios": [
-   {
-    "name": "As expected",
-    "if": "Both meet their own forecasts and Oracle keeps investing.",
-    "then": "Nscale looks like a one-off; AI stocks could steady."
-   },
-   {
-    "name": "Money gets tight",
-    "if": "Oracle cuts investment or its signed orders shrink.",
-    "then": "fewer orders for chips and equipment; those stocks could fall."
-   },
-   {
-    "name": "Chip prices turn",
-    "if": "Micron forecasts a margin clearly below 86%.",
-    "then": "memory prices may have peaked; chip stocks under pressure."
-   },
-   {
-    "name": "Better than expected",
-    "if": "Oracle's orders grow and Micron forecasts above 87%.",
-    "then": "financing worries ease; AI stocks could recover."
-   }
-  ],
-  "wrong_label": "We are wrong if",
-  "wrong": "results match forecasts and these stocks still fall. Then the selling has another cause.",
   "watch_label": "What to watch",
   "watch": [
-   {
-    "when": "Mon 14 Dec, after the US close (about 16:00 New York).",
-    "text": "Oracle: investment ($28.5bn last quarter) and signed orders ($664bn)."
-   },
-   {
-    "when": "Thu 17 Dec, same hour.",
-    "text": "Micron: margin forecast (about 86%)."
-   }
+   [
+    "Oracle, Monday after US markets close.",
+    "If it keeps investing, last week was a one-off. If it cuts, money is getting tight and AI suppliers' stocks could fall again."
+   ],
+   [
+    "Micron, Thursday after US markets close.",
+    "If its margin stays near 86%, demand for chips is holding. If it is clearly lower, chip stocks could fall."
+   ]
   ],
-  "watch_read": "Investment held and orders growing: as expected. Cuts or shrinking orders: money is getting tight."
- },
- "calendar": {
-  "title": "The week ahead, 14–18 December · New York time · expectations: Reuters polls of economists",
-  "days": [
-   {
-    "day": "Mon 14",
-    "items": [
-     "G20 summit, Miami (to Tue)",
-     "Oracle results, after close"
-    ]
-   },
-   {
-    "day": "Tue 15",
-    "items": [
-     "US producer prices, 8:30",
-     "Trump–Xi dinner at the G20"
-    ]
-   },
-   {
-    "day": "Wed 16",
-    "items": [
-     "US retail sales, 8:30",
-     "UK inflation"
-    ]
-   },
-   {
-    "day": "Thu 17",
-    "items": [
-     "ECB: +0.25 to 2.75% expected",
-     "Bank of England rate decision",
-     "Micron results, after close"
-    ]
-   },
-   {
-    "day": "Fri 18",
-    "items": [
-     "Bank of Japan: +0.25 to 1.50% expected",
-     "Quarterly options expiry"
-    ]
-   }
-  ]
+  "wrong": "We are wrong if both report as expected and these stocks keep falling."
  },
  "cta": {
   "title": "Market Outlook — Newsletter",
   "sub": "Get 1–2 short market updates per week.",
-  "button": "Subscribe Free",
-  "members": "<b>On the platform:</b> the MacroBeats Dashboard and Research Reports, including Micron and Vertiv."
+  "button": "Subscribe Free"
  },
  "footer": {
-  "cutoff": "Research cut-off: Sunday 13 December 2026, 18:45 Bucharest time.",
-  "sources": "Sources: Federal Reserve, BLS, US Treasury, New York Fed, CME, Yahoo Finance, company releases, AP, Bloomberg, Reuters, Newsquawk. Weekly changes: closes of 4 and 11 December. Futures-implied figures: EconoBeats calculations. Share prices: to 11 December.",
-  "disclaimer": "Information and analysis for all readers, not investment advice."
+  "note": "Prices to Friday 11 December 2026. Sources: Federal Reserve, US Treasury, Yahoo Finance, Bloomberg, Reuters, company reports. Not investment advice."
  },
  "layout": {
-  "chart_height": 258
+  "chart_height": 380
  }
 }

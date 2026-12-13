@@ -9,99 +9,63 @@
 <div class="page">
 
   <header class="hero">
-    <div class="hero-top">
-      <img src="{{ logo_href }}" alt="EconoBeats">
-      <div class="tag"><span>{{ c.kicker }}</span><b>Market Outlook</b></div>
-    </div>
+    <div class="top"><img src="{{ logo_href }}" alt="EconoBeats"><div>{{ c.kicker }}</div></div>
     <h1>{{ c.headline }}</h1>
     <p class="deck">{{ c.deck }}</p>
-    <div class="stats">
-      {% for s in stats %}
-      <div class="stat">
-        <div class="l">{{ s.label }}</div>
-        <div class="v">{{ s.value }}</div>
-        <div class="d"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="{{ 'M5 1 L9.5 9 L0.5 9 Z' if s.up else 'M5 9 L9.5 1 L0.5 1 Z' }}" fill="#F5871E"/></svg>{{ s.delta }}</div>
-      </div>
+    <div class="glass">
+      {% for g in c.cards %}
+      <div class="gc"><div class="gl">{{ g.label }}</div><div class="fig">{{ g.figure }}</div><p>{{ g.text }}</p></div>
       {% endfor %}
     </div>
-    <div class="statnote">{{ c.stat_note }}</div>
   </header>
 
   <main class="body">
-    <section class="col"{% if scale != 1 %} style="zoom: {{ scale }}"{% endif %}>
+    <section class="fit">
       <div>
         <div class="sec">Market Pulse</div>
         <h2>{{ c.pulse.title }}</h2>
-        {% for f in c.pulse.facts %}
-        <div class="fact">
-          <div class="fh"><span class="fig">{{ f.figure }}</span><span class="fl">{{ f.label }}</span></div>
-          <p>{{ f.text }}</p>
-        </div>
-        {% endfor %}
-        <div class="open"><b>{{ c.pulse.open_label }}</b> {{ c.pulse.open }}</div>
       </div>
       <figure>
-        <div class="ft">{{ c.chart.title }}</div>
-        <div class="fs">{{ c.chart.subtitle }}</div>
         {{ chart_svg }}
-        <figcaption>{{ c.chart.source }}</figcaption>
+        <figcaption>{{ c.chart.caption }}</figcaption>
       </figure>
+      <div class="pts">
+        {% for p in c.pulse.points %}<p><b>{{ p[0] }}</b> {{ p[1] }}</p>{% endfor %}
+      </div>
+      <div class="also">
+        <div class="sec">{{ c.also.title }}</div>
+        {% for i in c.also["items"] %}<p>{{ i }}</p>{% endfor %}
+      </div>
     </section>
 
-    <section class="col"{% if scale != 1 %} style="zoom: {{ scale }}"{% endif %}>
+    <section class="card fit">
       <div>
-        <div class="q">
-          <div class="sec">Theme of the Week</div>
-          <h2>{{ c.theme.question }}</h2>
+        <div class="sec">Theme of the Week</div>
+        <h2>{{ c.theme.question }}</h2>
+      </div>
+      <div>
+        {% for co in c.theme.companies %}
+        <div class="co">
+          <div class="h"><div class="n">{{ co.name }} <span>{{ co.when }}</span></div><div class="fig">{{ co.figure }}</div></div>
+          <p class="quiet">{{ co.text }}</p>
         </div>
-        <div class="cos">
-          {% for co in c.theme.companies %}
-          <div class="co">
-            <div class="h"><span class="n">{{ co.name }}</span><span class="r">{{ co.when }}</span></div>
-            <div class="big">{{ co.big }}</div>
-            <div class="bl">{{ co.big_label }}</div>
-            <p>{{ co.text }}</p>
-          </div>
-          {% endfor %}
-        </div>
-        <div class="scn">
-          <div class="sh">{{ c.theme.scen_head }}</div>
-          {% for r in c.theme.scenarios %}
-          <div class="sc">
-            <span class="i">{{ loop.index }}</span>
-            <div><span class="nm">{{ r.name }}.</span> {{ r.if }} <span class="then"><span class="k">{{ c.theme.then_label }}</span> {{ r.then }}</span></div>
-          </div>
-          {% endfor %}
-          <div class="wrong"><b>{{ c.theme.wrong_label }}</b> {{ c.theme.wrong }}</div>
-        </div>
+        {% endfor %}
       </div>
       <div class="watch">
-        <div class="t">{{ c.theme.watch_label }}</div>
-        {% for w in c.theme.watch %}
-        <div class="it"><b>{{ w.when }}</b> {{ w.text }}</div>
-        {% endfor %}
-        <div class="rd">{{ c.theme.watch_read }}</div>
+        <div class="sec">{{ c.theme.watch_label }}</div>
+        {% for w in c.theme.watch %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
+        <p class="quiet">{{ c.theme.wrong }}</p>
       </div>
     </section>
   </main>
 
-  <div class="cal">
-    <div class="sec">{{ c.calendar.title }}</div>
-    <div class="days">
-      {% for d in c.calendar.days %}
-      <div class="day"><b>{{ d.day }}</b>{% for i in d["items"] %}<span>{{ i }}</span>{% endfor %}</div>
-      {% endfor %}
-    </div>
-  </div>
-
-  <div class="base">
+  <footer class="base">
     <div class="cta">
-      <div class="a"><div class="t">{{ c.cta.title }}</div><div class="s">{{ c.cta.sub }}</div></div>
-      <div class="m">{{ c.cta.members }}</div>
+      <div><div class="t">{{ c.cta.title }}</div><div class="s">{{ c.cta.sub }}</div></div>
       <div class="b"><a class="btn" href="https://www.econobeats.com">{{ c.cta.button }}</a><div class="u">www.econobeats.com</div></div>
     </div>
-    <div class="fine"><span class="c">{{ c.footer.cutoff }}</span> {{ c.footer.sources }} {{ c.footer.disclaimer }}</div>
-  </div>
+    <div class="fine">{{ c.footer.note }}</div>
+  </footer>
 
 </div>
 </body>

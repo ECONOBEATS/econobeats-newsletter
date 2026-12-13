@@ -1,177 +1,104 @@
 {
  "date_long": "luni, 14 decembrie 2026",
- "kicker": "Newsletter săptămânal · Luni, 14 decembrie 2026",
+ "kicker": "Market Outlook · Luni, 14 decembrie 2026",
  "headline": "Fed a majorat dobânda. <em>Nu asta a doborât acțiunile.</em>",
- "deck": "Acțiunile au căzut a doua zi după ce un mare proiect de centre de date pentru AI a fost oprit până la obținerea finanțării. Oracle, luni, și Micron, joi, dau primul test.",
- "stat_note": "Închiderea de vineri, 11 decembrie, și variația față de vineri, 4 decembrie. Surse: Yahoo Finance; Trezoreria SUA pentru randamentul pe 10 ani. VIX: variațiile așteptate ale acțiunilor americane.",
+ "deck": "Acțiunile au căzut a doua zi, după ce un mare proiect de centre de date AI a fost oprit. Oracle și Micron raportează săptămâna aceasta.",
+ "cards": [
+  {
+   "label": "Acțiuni SUA (S&amp;P 500)",
+   "figure": "{spx_week}",
+   "text": "A doua cea mai slabă săptămână din an."
+  },
+  {
+   "label": "Dobânda SUA pe 10 ani",
+   "figure": "{ust10}",
+   "text": "În scădere de la {ust10_prev}, deși Fed a majorat dobânda."
+  },
+  {
+   "label": "Petrol (Brent)",
+   "figure": "{brent_week}",
+   "text": "La {brent_close} $ pe baril, pe speranța că războiul cu Iranul se încheie."
+  }
+ ],
  "pulse": {
-  "title": "Săptămâna trecută în trei cifre",
-  "facts": [
-   {
-    "figure": "{ust10}",
-    "label": "Dobânda obligațiunilor SUA pe 10 ani (randamentul), în scădere de la {ust10_prev}",
-    "text": "Miercuri, Fed a ridicat dobânda la 4,00–4,25% și a semnalat încă două majorări în 2027. Investitorii se așteptau: prețurile futures, pariul pieței pe dobânzile viitoare, indicau deja circa 4,6% până la finalul lui 2027. Acțiunile au încheiat ziua pe loc."
-   },
-   {
-    "figure": "{spx_thu}",
-    "label": "S&amp;P 500 joi, a treia cea mai slabă zi din 2026",
-    "text": "Inflația a fost cea prognozată (3,7% pe an). Cealaltă știre: Nscale, constructor de centre de date susținut de Nvidia, oprise în ajun un campus pentru Anthropic până la obținerea finanțării. Cele mai mari scăderi ale săptămânii: Nebius {nbis_w}, CoreWeave {crwv_w}, Vertiv {vrt_w}."
-   },
-   {
-    "figure": "{brent_fri}",
-    "label": "Petrolul Brent vineri, până la circa {brent_close} $ pe baril",
-    "text": "Cea mai joasă închidere de la începutul lui august, pe fondul speranțelor că războiul cu Iranul se încheie. Petrolul mai ieftin încetinește inflația înaintea deciziei Fed din 27 ianuarie; prețurile futures indică o probabilitate de 70–80% a unei noi majorări."
-   }
-  ],
-  "open_label": "Ce nu putem spune sigur.",
-  "open": "Joi au scăzut aproape toate acțiunile, deci o singură știre nu explică totul."
+  "title": "Acțiunile au ignorat Fed. Au căzut a doua zi.",
+  "points": [
+   [
+    "Miercuri.",
+    "Fed a majorat dobânda la 4,00–4,25%. Investitorii se așteptau. Acțiunile nu s-au mișcat."
+   ],
+   [
+    "În aceeași zi.",
+    "Nscale a oprit lucrările la un centru de date AI pentru Anthropic. Banii pentru construcție nu sunt încă asigurați."
+   ],
+   [
+    "Joi.",
+    "Acțiunile au scăzut cu {spx_thu_abs}. Pe săptămână, companiile de centre de date AI au pierdut mult mai mult: Nebius {nbis_w}, CoreWeave {crwv_w}."
+   ]
+  ]
  },
  "chart": {
-  "ticks_spx": [
-   7050,
-   7150,
-   7250
-  ],
-  "ticks_yield": [
-   4.9,
-   5.0
-  ],
-  "title": "Joi au căzut acțiunile, nu și randamentele",
-  "subtitle": "S&amp;P 500 și randamentul SUA pe 10 ani, la 30 de minute, 7–11 dec. 2026",
-  "panel_spx": "S&amp;P 500",
-  "panel_yield": "Randamentul SUA pe 10 ani, %",
+  "caption": "S&amp;P 500, variația din fiecare zi, 7–11 decembrie 2026. Sursa: Yahoo Finance.",
   "day_labels": [
-   "Lu 7",
-   "Ma 8",
-   "Mi 9",
-   "Jo 10",
-   "Vi 11"
+   "Luni",
+   "Marți",
+   "Miercuri",
+   "Joi",
+   "Vineri"
   ],
-  "events": [
+  "highlight": 3,
+  "notes": [
    {
-    "utc": "2026-12-09T19:00Z",
-    "label": "Decizia Fed",
-    "anchor": "end"
-   },
-   {
-    "utc": "2026-12-10T13:30Z",
-    "label": "Inflația",
-    "anchor": "start"
+    "day": 2,
+    "text": "Fed majorează|dobânda"
    }
-  ],
-  "source": "Sursa: Yahoo Finance (S&amp;P 500; indicele Cboe TNX). Liniile se întrerup peste noapte."
+  ]
+ },
+ "also": {
+  "title": "Tot săptămâna aceasta",
+  "items": [
+   "Joi: Banca Centrală Europeană ar urma să majoreze dobânda la 2,75%.",
+   "Vineri: Banca Japoniei ar urma să majoreze dobânda la 1,50%."
+  ]
  },
  "theme": {
-  "question": "E Nscale un caz izolat sau banii pentru AI se găsesc tot mai greu?",
+  "question": "Se găsesc tot mai greu bani pentru centrele de date AI?",
   "companies": [
    {
     "name": "Oracle",
-    "when": "Luni, 14 dec.",
-    "big": "28,5 mld. $",
-    "big_label": "investiții în ultimul trimestru (8,5 mld. $ cu un an înainte)",
-    "text": "Se împrumută ca să construiască centre de date AI. Datorii: circa 125 mld. $. Acțiunea anul acesta: {orcl_ytd}."
+    "when": "raportează luni",
+    "figure": "28,5 mld. $",
+    "text": "Oracle se împrumută ca să construiască centre de date AI. A investit 28,5 mld. $ în ultimul trimestru și are datorii de circa 125 mld. $."
    },
    {
     "name": "Micron",
-    "when": "Joi, 17 dec.",
-    "big": "≈ 86%",
-    "big_label": "marja brută estimată: cât rămâne din vânzări după costuri",
-    "text": "Vinde cipurile de memorie din aceste centre. Acțiunea anul acesta: {mu_ytd}."
+    "when": "raportează joi",
+    "figure": "86%",
+    "text": "Micron vinde cipurile de memorie din ele. Estimează că păstrează circa 86% din vânzări ca profit brut."
    }
   ],
-  "scen_head": "Patru feluri în care poate decurge săptămâna",
-  "then_label": "Atunci:",
-  "scenarios": [
-   {
-    "name": "Conform așteptărilor",
-    "if": "Ambele își ating estimările; Oracle investește mai departe.",
-    "then": "Nscale pare un caz izolat; acțiunile AI se pot stabiliza."
-   },
-   {
-    "name": "Finanțare mai grea",
-    "if": "Oracle taie investițiile sau îi scad comenzile.",
-    "then": "comenzi mai mici de cipuri și echipamente; acțiunile lor pot scădea."
-   },
-   {
-    "name": "Cipuri mai ieftine",
-    "if": "Micron estimează o marjă clar sub 86%.",
-    "then": "prețul memoriei pare să fi atins vârful; presiune pe acțiunile de cipuri."
-   },
-   {
-    "name": "Peste așteptări",
-    "if": "Comenzile Oracle cresc, iar Micron estimează peste 87%.",
-    "then": "temerile de finanțare scad; acțiunile AI își pot reveni."
-   }
-  ],
-  "wrong_label": "Ne înșelăm dacă",
-  "wrong": "rezultatele sunt cele estimate, iar aceste acțiuni tot scad. Atunci vânzările au altă cauză.",
   "watch_label": "Ce urmărești",
   "watch": [
-   {
-    "when": "Luni, 14 dec., circa 23:00 (ora României).",
-    "text": "Oracle: investițiile (28,5 mld. $ trimestrul trecut) și comenzile semnate (664 mld. $)."
-   },
-   {
-    "when": "Joi, 17 dec., aceeași oră.",
-    "text": "Micron: marja estimată (circa 86%)."
-   }
+   [
+    "Oracle, luni după 23:00.",
+    "Dacă își menține investițiile, săptămâna trecută a fost un caz izolat. Dacă le taie, banii se găsesc mai greu, iar acțiunile furnizorilor AI pot scădea din nou."
+   ],
+   [
+    "Micron, joi după 23:00.",
+    "Dacă marja rămâne aproape de 86%, cererea de cipuri rezistă. Dacă e clar mai mică, acțiunile de cipuri pot scădea."
+   ]
   ],
-  "watch_read": "Investiții menținute și comenzi în creștere: conform așteptărilor. Tăieri sau comenzi în scădere: finanțare mai grea."
- },
- "calendar": {
-  "title": "Săptămâna care începe, 14–18 decembrie · ora României · așteptări: sondaje Reuters în rândul economiștilor",
-  "days": [
-   {
-    "day": "Luni 14",
-    "items": [
-     "G20, Miami (până marți)",
-     "Oracle: rezultate, 23:00"
-    ]
-   },
-   {
-    "day": "Marți 15",
-    "items": [
-     "SUA: prețuri producători, 15:30",
-     "Cină Trump–Xi la G20"
-    ]
-   },
-   {
-    "day": "Miercuri 16",
-    "items": [
-     "SUA: vânzări cu amănuntul, 15:30",
-     "Marea Britanie: inflația"
-    ]
-   },
-   {
-    "day": "Joi 17",
-    "items": [
-     "BCE: se așteaptă +0,25, la 2,75%",
-     "Banca Angliei: dobânda",
-     "Micron: rezultate, 23:00"
-    ]
-   },
-   {
-    "day": "Vineri 18",
-    "items": [
-     "Banca Japoniei: se așteaptă +0,25, la 1,50%",
-     "Expiră opțiunile trimestriale"
-    ]
-   }
-  ]
+  "wrong": "Ne înșelăm dacă ambele raportează conform estimărilor, iar aceste acțiuni continuă să scadă."
  },
  "cta": {
   "title": "Market Outlook — Newsletter",
   "sub": "Primește 1–2 scurte actualizări despre piețe în fiecare săptămână.",
-  "button": "Abonează-te gratuit",
-  "members": "<b>Pe platformă:</b> MacroBeats Dashboard și rapoarte de analiză, inclusiv Micron și Vertiv."
+  "button": "Abonează-te gratuit"
  },
  "footer": {
-  "cutoff": "Ora-limită a cercetării: duminică, 13 decembrie 2026, 18:45 (ora României).",
-  "sources": "Surse: Rezerva Federală, BLS, Trezoreria SUA, Fed New York, CME, Yahoo Finance, comunicatele companiilor, AP, Bloomberg, Reuters, Newsquawk. Variații săptămânale: închiderile din 4 și 11 dec. Cifrele din futures: calcule EconoBeats. Prețurile acțiunilor: până la 11 dec.",
-  "disclaimer": "Informații și analize generale; nu este consultanță de investiții."
+  "note": "Prețuri la 11 decembrie 2026. Surse: Fed, Trezoreria SUA, Yahoo Finance, Bloomberg, Reuters, rapoartele companiilor. Nu este consultanță de investiții."
  },
  "layout": {
-  "chart_height": 258,
-  "type_scale": 0.97
+  "chart_height": 380
  }
 }

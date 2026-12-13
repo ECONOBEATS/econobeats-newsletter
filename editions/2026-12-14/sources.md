@@ -33,6 +33,10 @@ Cifrele de piață vin din `data/` (descărcate cu `scripts/fetch_data.py`) și 
 
 ## Ce nu a intrat în ediție
 
+- La a treia variantă (feedbackul editorului, `feedback.md`) au ieșit de pe pagină, deși sunt verificate în tabelul de mai sus: proiecția Fed pentru 2027 și dobânda dedusă din futures, probabilitatea majorării din ianuarie, inflația din noiembrie, Vertiv, comenzile semnate ale Oracle, veniturile estimate de Micron, variațiile de preț din acest an, PPI și vânzările cu amănuntul, STOXX Europe 600, dolarul și aurul.
+- „Investitorii se așteptau” (la majorarea Fed) se sprijină pe contractul futures pentru ianuarie: 4,165% dedus pe 4 dec., adică majorarea era aproape complet în preț cu cinci zile înainte. Indicatorul stă aici, nu pe pagină.
+- Rezerva despre cauză: pauza Nscale a fost anunțată miercuri, 9 dec.; vânzările au început joi dimineață și au cuprins circa 95% din S&P 500 (AP). Pagina spune ordinea evenimentelor și cine a scăzut mai mult, nu că pauza e singura cauză.
+- Ora-limită a cercetării și felul în care s-au calculat variațiile: doar în acest fișier.
 - Orele deciziilor BCE, Băncii Angliei și Băncii Japoniei: neconfirmate din paginile oficiale; a rămas doar ziua.
 - Așteptările pentru Banca Angliei: sursele se contrazic (de la „împărțit egal” la circa 90%); în calendar apare doar decizia.
 - Fluxul de numerar liber al Oracle (−5 mld. $ în trimestru): verificat, dar scos la scurtarea textului, ca termen care cerea explicație.
@@ -51,10 +55,33 @@ Cifrele de piață vin din `data/` (descărcate cu `scripts/fetch_data.py`) și 
 
 A a fost aleasă pentru că explică cea mai mare mișcare a săptămânii, rezultatul e cu adevărat incert, iar deciziile băncilor centrale sunt aproape complet anticipate.
 
-## Scenariile, așa cum au fost publicate
+## Ce s-a publicat, cuvânt cu cuvânt
 
-De comparat cu ce s-a întâmplat, fără a le modifica (`WORKFLOW.md`, pasul 8).
+De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasul 8). Aceasta e a treia variantă, cea trimisă editorului pe 13 dec. 2026 seara.
 
+### Engleză
+
+**Is money for AI data centres running short?**
+
+- **Oracle, Monday after US markets close.** If it keeps investing, last week was a one-off. If it cuts, money is getting tight and AI suppliers' stocks could fall again.
+- **Micron, Thursday after US markets close.** If its margin stays near 86%, demand for chips is holding. If it is clearly lower, chip stocks could fall.
+
+We are wrong if both report as expected and these stocks keep falling.
+
+### Română
+
+**Se găsesc tot mai greu bani pentru centrele de date AI?**
+
+- **Oracle, luni după 23:00.** Dacă își menține investițiile, săptămâna trecută a fost un caz izolat. Dacă le taie, banii se găsesc mai greu, iar acțiunile furnizorilor AI pot scădea din nou.
+- **Micron, joi după 23:00.** Dacă marja rămâne aproape de 86%, cererea de cipuri rezistă. Dacă e clar mai mică, acțiunile de cipuri pot scădea.
+
+Ne înșelăm dacă ambele raportează conform estimărilor, iar aceste acțiuni continuă să scadă.
+
+„După 23:00” e ora României pentru închiderea bursei americane (16:00 la New York); ambele companii au anunțat rezultatele „după închidere”, fără oră exactă.
+
+## Varianta a doua (broșura), nepublicată
+
+Păstrată pentru comparație: avea patru scenarii numerotate, pe care editorul le-a cerut scoase.
 
 ### Engleză
 

@@ -12,7 +12,7 @@ Ediția de luni a newsletterului **EconoBeats — Market Outlook**: o pagină A4
 |---|---|
 | `editions/<data>/content.<limbă>.json` | textele ediției; cifrele de piață apar ca `{nume}` și se calculează la construire |
 | `editions/<data>/data/` | datele descărcate (închideri zilnice, date la 30 de minute, randamente oficiale) și `numbers.json` |
-| `editions/<data>/sources.md` | ora-limită, sursa fiecărei cifre, temele comparate, scenariile așa cum au fost publicate |
+| `editions/<data>/sources.md` | ora-limită, sursa fiecărei cifre, temele comparate, textul temei așa cum a fost publicat |
 | `editions/<data>/market-outlook-<data>-<limbă>.pdf` | documentul final |
 | `template/` | șablonul paginii (`edition.html.j2`, `edition.css`) |
 | `brand/` | sigla și fontul Geist, copiate din repo-ul platformei |
@@ -32,6 +32,6 @@ python3 scripts/week_numbers.py editions/2026-12-14 --write
 python3 scripts/build.py editions/2026-12-14
 ```
 
-Construirea se oprește dacă pagina nu încape pe un A4, dacă un text iese din caseta lui, dacă fontul nu s-a încărcat sau dacă ediția are mai multe cuvinte decât se pot citi în cinci minute (`scripts/render.mjs`).
+Construirea se oprește dacă pagina nu încape pe un A4, dacă un text iese din caseta lui, dacă fontul nu s-a încărcat, dacă ediția are peste 400 de cuvinte sau dacă pe pagină apar mai mult de cinci mărimi de literă ori trei grosimi (`scripts/render.mjs`).
 
 Are nevoie de Python 3 cu `jinja2` și `pypdf` și de Node cu Playwright (Chromium).

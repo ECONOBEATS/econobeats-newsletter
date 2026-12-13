@@ -2,6 +2,26 @@
 
 Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la ediția următoare, dacă a funcționat.
 
+## 2026-12-13, seara (ediția din 14 decembrie 2026, a treia variantă)
+
+### R7. Pagină simplă: un font, cinci mărimi, patru culori, două feluri de carduri, cel mult 400 de cuvinte
+- **Motiv:** feedbackul editorului (Robert, 13 dec. 2026, la varianta-broșură; citat întreg în `feedback.md`): prea mult text și prea puține afirmații clare; prea multe fonturi, culori, mărimi de literă și linii despărțitoare; prea multe carduri de culori diferite; date care nu țin de poveste în cardurile de sus (STOXX Europe 600); explicații tehnice; numerotări, caseta „Ce nu putem spune sigur”, surse prea lungi, prea multe date calendaristice. A cerut păstrate albastrul cu portocaliul, cardul negru și cardurile de sticlă.
+- **Schimbare:** pașii 1, 4, 5 și 7 din `WORKFLOW.md`; `template/edition.css` și `template/edition.html.j2` rescrise; `content.*.json` rescrise (de la 628 / 640 la 320 / 341 de cuvinte); `scripts/render.mjs` oprește construirea peste 400 de cuvinte, peste cinci mărimi de literă sau peste trei grosimi; din `brand/fonts/` au rămas doar cele trei grosimi folosite. Regula R2 a rămas, cu limita coborâtă de la 850 la 400 de cuvinte.
+- **Ce a ieșit din pagină:** rândul cu șase cifre (inclusiv STOXX Europe 600, dolarul, aurul), fișele colorate, scenariile numerotate 1–4 (au rămas două condiții „dacă… atunci” și propoziția „Ne înșelăm dacă…”), caseta „Ce nu putem spune sigur”, calendarul săptămânii (au rămas BCE și Banca Japoniei), ora-limită a cercetării și notele despre calcul (mutate în `sources.md`), lista lungă de surse.
+- **Criteriu de reușită:** editorul nu mai semnalează fonturi, culori, mărimi sau linii în plus și nu mai cere scos text; la ediția următoare șablonul se folosește neschimbat și construirea trece verificările fără excepții.
+- **Verificare la ediția următoare:** de făcut.
+- **Neconfirmat:** „un font nespecific EconoBeats” a fost înțeles ca etichetele cu majuscule spațiate și amestecul de grosimi, pentru că familia folosită era deja Geist, fontul platformei. „Orange neon” a fost înțeles ca portocaliul de accent al platformei, `#F5871E`. Dacă editorul a vrut altceva, regula se corectează.
+
+### R8. Un singur grafic, ușor de citit
+- **Motiv:** același feedback: „grafice greu de urmărit”. Graficul avea două panouri (indicele S&P 500 și randamentul pe 10 ani, la 30 de minute, cu două evenimente marcate).
+- **Schimbare:** pasul 3 din `WORKFLOW.md`; `chart_svg()` în `scripts/build.py` desenează cinci bare (variația S&P 500 în fiecare zi), cu valoarea pe fiecare, ziua despre care e ediția în portocaliu și o singură notă („Fed majorează dobânda”).
+- **Criteriu de reușită:** graficul se înțelege fără legendă și fără textul de lângă el; editorul nu mai cere simplificarea lui.
+- **Verificare la ediția următoare:** de făcut.
+
+### R1, R2: starea după a treia variantă
+- **R1 (aspect de broșură):** păstrat ca idee (copertă, carduri, îndemn la abonare), dar varianta cu multe fișe colorate, cifre mari în trei culori și scenarii numerotate nu a trecut de editor. Detaliile sunt acum în R7.
+- **R2 (cinci minute):** criteriul nu a fost îndeplinit la 630 de cuvinte („ai prea mult text, nu se înțelege mare lucru”). Limita e acum 400.
+
 ## 2026-12-13 (ediția din 14 decembrie 2026, prima)
 
 ### R1. Aspect de broșură, comercial
