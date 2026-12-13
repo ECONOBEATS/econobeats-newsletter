@@ -11,10 +11,9 @@
   <header class="hero">
     <div class="top"><img src="{{ logo_href }}" alt="EconoBeats"><div>{{ c.kicker }}</div></div>
     <h1>{{ c.headline }}</h1>
-    <p class="deck">{{ c.deck }}</p>
     <div class="glass">
       {% for g in c.cards %}
-      <div class="gc"><div class="gl">{{ g.label }}</div><div class="fig">{{ g.figure }}</div><p>{{ g.text }}</p></div>
+      <div class="gc"><div class="gl">{{ g.label }}</div><div class="t">{{ g.title }}</div><p>{{ g.text }}</p></div>
       {% endfor %}
     </div>
   </header>
@@ -32,10 +31,10 @@
       <div class="pts">
         {% for p in c.pulse.points %}<p><b>{{ p[0] }}</b> {{ p[1] }}</p>{% endfor %}
       </div>
-      <div class="also">
-        <div class="sec">{{ c.also.title }}</div>
-        {% for i in c.also["items"] %}<p>{{ i }}</p>{% endfor %}
-      </div>
+      <figure>
+        {{ week_svg }}
+        <figcaption>{{ c.week_chart.caption }}</figcaption>
+      </figure>
     </section>
 
     <section class="card fit">
@@ -55,14 +54,15 @@
         <div class="sec">{{ c.theme.watch_label }}</div>
         {% for w in c.theme.watch %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
         <p class="quiet">{{ c.theme.wrong }}</p>
+        <p><b>{{ c.also.title }}</b> {{ c.also.text }}</p>
       </div>
     </section>
   </main>
 
   <footer class="base">
     <div class="cta">
-      <div><div class="t">{{ c.cta.title }}</div><div class="s">{{ c.cta.sub }}</div></div>
-      <div class="b"><a class="btn" href="https://www.econobeats.com">{{ c.cta.button }}</a><div class="u">www.econobeats.com</div></div>
+      <p><b>{{ c.cta.title }}</b> {{ c.cta.sub }} <span>www.econobeats.com</span></p>
+      <a class="btn" href="https://www.econobeats.com">{{ c.cta.button }}</a>
     </div>
     <div class="fine">{{ c.footer.note }}</div>
   </footer>

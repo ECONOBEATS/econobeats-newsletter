@@ -23,7 +23,7 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 - Se țin separat: valoarea publicată, consensul dinainte, valoarea precedentă, revizuirile.
 - Consensul economiștilor nu e același lucru cu așteptările deduse din prețuri; în text se spune care dintre ele e.
 - Un grafic apare doar dacă răspunde la o întrebare concretă și are perioadă, unitate și sursă. Niciodată două axe pe același grafic.
-- **[R8]** Cel mult un grafic pe ediție, cu o singură serie și cât mai puține puncte (de exemplu cinci bare, una pe zi), cu valoarea scrisă pe fiecare. Punctul despre care e ediția e portocaliu, restul albastre. Fără grilă, fără legendă, fără panouri.
+- **[R8]** Randamentele se citesc din grafice, nu din carduri (**[R11]**). Cel mult două grafice pe ediție, amândouă în „Market Pulse”: variația indicelui în fiecare zi a săptămânii și variația pe săptămână a indicelui și a companiilor despre care vorbește ediția. Fiecare are o singură serie, cel mult cinci bare și valoarea scrisă pe fiecare bară. Bara despre care e ediția e portocalie, restul albastre. Fără grilă, fără legendă, fără panouri. Companiile se aleg după subiect, nu după rezultat: intră și cele care nu au scăzut.
 - **[R3]** Cifrele de piață din text se scriu ca `{nume}` în `content.<limbă>.json` și se completează la construire din `numbers.json` (`figures()` în `scripts/build.py`).
 
 ## 4. Analiza
@@ -57,16 +57,19 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 ## 7. Producția documentului
 
 - O pagină A4, din șablonul `template/` (`python3 scripts/build.py editions/<data>`).
-- **[R1]** Aspect de broșură, comercial: copertă neagră cu titlul mare și o propoziție, sub ea cardurile de sticlă; pe pagina albă „Market Pulse” în stânga și tema într-un card negru în dreapta; jos, îndemnul la abonare cu textele de pe site.
+- **[R1]** Aspect de broșură, comercial: copertă neagră cu titlul mare și o propoziție, sub ea cardurile de sticlă; pe pagina albă „Market Pulse” în stânga și tema într-un card negru în dreapta; jos, un subsol mic.
+- **[R10]** Subsolul nu cere abonarea: cine primește ediția e deja abonat. Trimite spre platformă, într-o singură propoziție: acolo se publică indicatorii de monitorizare și rapoartele concrete cu oportunități de investiții. Butonul poartă textul de pe site („Explore the platform” / „Explorează platforma”). Subsolul rămâne mic: propoziția, butonul și nota pe un rând.
 - **[R7]** Pagina e simplă. Limitele se verifică la construire acolo unde se pot număra:
   - un singur font, Geist (fontul site-ului și al platformei), în trei grosimi: 300 titluri și cifre, 400 text, 600 accent. Fără majuscule spațiate;
   - cinci mărimi de literă pe toată pagina, cu tot cu textul graficului (construirea se oprește la a șasea);
   - patru culori: negru, alb, albastrul siglei și un portocaliu neon de accent, `#FF6A00` (**[R9]**; mai aprins decât `#F5871E` al platformei, la cererea editorului), cu o lumină discretă în jurul titlului portocaliu și al butonului de pe fondul negru. Griurile sunt doar tonuri de text;
   - două feluri de carduri: de sticlă pe copertă, negru pe pagina albă. Niciun card de altă culoare;
   - fără linii între blocuri, fără numerotarea ideilor: blocurile se despart prin spațiu;
-  - cel mult trei carduri de sticlă, fiecare cu o cifră despre care vorbește textul ediției și cu o propoziție care spune ce înseamnă. Un indice care nu apare în poveste nu apare nici acolo;
+  - **[R11]** cel mult trei carduri de sticlă, câte unul pentru fiecare temă discutată în ediție: când (săptămâna trecută / aceasta), numele temei, o propoziție sau două. Fără cifre de randament în ele;
+  - cardurile sunt de sticlă lichidă, transparente: prin ele se văd lumina albastră și rețeaua copertei; doar marginea prinde lumină. Marginea se face cu chenar și umbre interioare, nu cu mască (masca dispare la tipărirea în PDF);
+  - lumina albastră: colțul din dreapta sus al copertei, în spatele cardurilor de sticlă, colțul din dreapta sus al cardului negru, apoi de la mijlocul marginii lui stângi în jos și mai departe în subsol. Nimic în colțul din stânga sus al cardului negru;
   - cel mult două companii în tema săptămânii, fiecare cu o singură cifră;
-  - date calendaristice: ziua din săptămână pentru ce urmează (și ora, dacă e confirmată), cel mult patru momente pe toată pagina. Fără calendar separat;
+  - date calendaristice: ziua din săptămână pentru ce urmează (și ora, dacă e confirmată), cel mult patru momente pe toată pagina. Fără calendar separat; celelalte evenimente ale săptămânii stau într-un singur paragraf, la sfârșitul cardului negru;
   - sursele pe un singur rând, în nota de jos: doar numele lor. Lista completă e în `sources.md`.
 - Identitatea vine doar din ce există deja: fontul Geist, sigla albă din `brand/`, negrul platformei cu lumina albastră și rețeaua fină, albastrul platformei (valorile și locul din care au fost luate sunt notate la începutul `template/edition.css`). Singura abatere e portocaliul neon, hotărât de editor (R9). Altfel nu se inventează fonturi, culori sau variante ale siglei.
 - Direcția unei variații se arată prin semn, nu doar prin culoare. Prețurile au data lor în nota de jos.

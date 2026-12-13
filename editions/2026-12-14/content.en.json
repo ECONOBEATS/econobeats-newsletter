@@ -2,22 +2,21 @@
  "date_long": "Monday, 14 December 2026",
  "kicker": "Market Outlook · Monday, 14 December 2026",
  "headline": "The Fed raised rates. <em>That is not what sank stocks.</em>",
- "deck": "Stocks fell a day later, after a big AI data-centre project was put on hold. Oracle and Micron report this week.",
  "cards": [
   {
-   "label": "US stocks (S&amp;P 500)",
-   "figure": "{spx_week}",
-   "text": "The second-worst week of the year."
+   "label": "Last week",
+   "title": "The Fed decision",
+   "text": "Rates went up, as investors expected. Stocks did not react."
   },
   {
-   "label": "US 10-year interest rate",
-   "figure": "{ust10}",
-   "text": "Down from {ust10_prev}, even though the Fed raised rates."
+   "label": "Last week",
+   "title": "AI data centres",
+   "text": "A big project was put on hold until its financing is in place. Stocks fell the next day."
   },
   {
-   "label": "Oil (Brent)",
-   "figure": "{brent_week}",
-   "text": "To ${brent_close} a barrel, on hopes the Iran war is ending."
+   "label": "This week",
+   "title": "Oracle and Micron",
+   "text": "They report on Monday and Thursday. They show whether money for AI is running short."
   }
  ],
  "pulse": {
@@ -25,7 +24,7 @@
   "points": [
    [
     "Wednesday.",
-    "The Fed raised rates to 4.00–4.25%. Investors expected it. Stocks did not move."
+    "The Fed raised rates to 4.00–4.25%. Stocks did not move."
    ],
    [
     "The same day.",
@@ -33,7 +32,7 @@
    ],
    [
     "Thursday.",
-    "Stocks fell {spx_thu_abs}. AI data-centre companies fell far more over the week: Nebius {nbis_w}, CoreWeave {crwv_w}."
+    "Stocks fell {spx_thu_abs}. Over the week, AI data-centre companies fell far more."
    ]
   ]
  },
@@ -55,11 +54,8 @@
   ]
  },
  "also": {
-  "title": "Also this week",
-  "items": [
-   "Thursday: the European Central Bank is expected to raise rates to 2.75%.",
-   "Friday: the Bank of Japan is expected to raise rates to 1.50%."
-  ]
+  "title": "Also this week.",
+  "text": "On Thursday the European Central Bank is expected to raise rates to 2.75%. On Friday the Bank of Japan, to 1.50%."
  },
  "theme": {
   "question": "Is money for AI data centres running short?",
@@ -68,13 +64,13 @@
     "name": "Oracle",
     "when": "reports Monday",
     "figure": "$28.5bn",
-    "text": "Oracle borrows to build AI data centres. It invested $28.5bn last quarter and owes about $125bn."
+    "text": "It builds AI data centres with borrowed money. It invested $28.5bn last quarter."
    },
    {
     "name": "Micron",
     "when": "reports Thursday",
     "figure": "86%",
-    "text": "Micron sells the memory chips inside them. It expects to keep about 86% of its sales as gross profit."
+    "text": "It sells the memory chips inside data centres. It expects to keep about 86% of its sales as gross profit."
    }
   ],
   "watch_label": "What to watch",
@@ -88,17 +84,35 @@
     "If its margin stays near 86%, demand for chips is holding. If it is clearly lower, chip stocks could fall."
    ]
   ],
-  "wrong": "We are wrong if both report as expected and these stocks keep falling."
+  "wrong": "We are wrong if Oracle and Micron report as expected and these stocks keep falling."
  },
  "cta": {
-  "title": "Market Outlook — Newsletter",
-  "sub": "Get 1–2 short market updates per week.",
-  "button": "Subscribe Free"
+  "title": "On the EconoBeats platform",
+  "sub": "we publish the monitoring indicators and the reports on specific investment opportunities.",
+  "button": "Explore the platform"
  },
  "footer": {
   "note": "Prices to Friday 11 December 2026. Sources: Federal Reserve, US Treasury, Yahoo Finance, Bloomberg, Reuters, company reports. Not investment advice."
  },
  "layout": {
   "chart_height": 380
+ },
+ "week_chart": {
+  "symbols": [
+   "^GSPC",
+   "ORCL",
+   "MU",
+   "CRWV",
+   "NBIS"
+  ],
+  "labels": [
+   "S&amp;P 500",
+   "Oracle",
+   "Micron",
+   "CoreWeave",
+   "Nebius"
+  ],
+  "caption": "Change over the week of 7–11 December 2026. Source: Yahoo Finance.",
+  "height": 280
  }
 }

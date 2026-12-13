@@ -20,6 +20,7 @@ Cifrele de piață vin din `data/` (descărcate cu `scripts/fetch_data.py`) și 
 | Motivul scăderii petrolului | speranțe privind încheierea războiului cu Iranul | Reuters, AP | sursă secundară |
 | Nscale | pe 9 dec. a anunțat oprirea temporară a lucrărilor la campusul construit pentru Anthropic, până la închiderea finanțării (așteptată în T1 2027) | MetroNews, Bloomberg (9 dec.), TechCrunch (10 dec.) | sursă secundară, trei publicații |
 | Nebius, CoreWeave, Vertiv, pe săptămână | −17,1%, −15,0%, −10,1% | Yahoo Finance | da, recalculat |
+| Oracle și Micron, pe săptămână (graficul al doilea) | −0,35% (pe grafic −0,4%), +4,08% | Yahoo Finance | da, recalculat |
 | Oracle: investiții în trimestrul încheiat în august | 28,5 mld. $ (8,5 mld. $ cu un an înainte) | comunicatul Oracle pentru T1 fiscal 2027, copie de agenție | nu direct de pe site-ul companiei |
 | Oracle: datorii | circa 125 mld. $ | același comunicat (bilanț) | nu direct de pe site-ul companiei |
 | Oracle: comenzi semnate (RPO) | 664 mld. $ | același comunicat | nu direct de pe site-ul companiei |
@@ -37,6 +38,7 @@ Cifrele de piață vin din `data/` (descărcate cu `scripts/fetch_data.py`) și 
 - „Investitorii se așteptau” (la majorarea Fed) se sprijină pe contractul futures pentru ianuarie: 4,165% dedus pe 4 dec., adică majorarea era aproape complet în preț cu cinci zile înainte. Indicatorul stă aici, nu pe pagină.
 - Rezerva despre cauză: pauza Nscale a fost anunțată miercuri, 9 dec.; vânzările au început joi dimineață și au cuprins circa 95% din S&P 500 (AP). Pagina spune ordinea evenimentelor și cine a scăzut mai mult, nu că pauza e singura cauză.
 - Ora-limită a cercetării și felul în care s-au calculat variațiile: doar în acest fișier.
+- La ultima variantă, cardurile de sus poartă temele ediției, nu cifre: dobânda SUA pe 10 ani (5,01% → 4,88%) și petrolul (Brent −9,37%) nu mai apar pe pagină. A doua cea mai slabă săptămână din an pentru S&P 500 și a treia cea mai slabă zi (joi): verificate, nefolosite.
 - Orele deciziilor BCE, Băncii Angliei și Băncii Japoniei: neconfirmate din paginile oficiale; a rămas doar ziua.
 - Așteptările pentru Banca Angliei: sursele se contrazic (de la „împărțit egal” la circa 90%); în calendar apare doar decizia.
 - Fluxul de numerar liber al Oracle (−5 mld. $ în trimestru): verificat, dar scos la scurtarea textului, ca termen care cerea explicație.
@@ -57,7 +59,7 @@ A a fost aleasă pentru că explică cea mai mare mișcare a săptămânii, rezu
 
 ## Ce s-a publicat, cuvânt cu cuvânt
 
-De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasul 8). Aceasta e a treia variantă, cea trimisă editorului pe 13 dec. 2026 seara.
+De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasul 8). Aceasta e varianta trimisă editorului pe 13 dec. 2026 seara, după ultimul lui feedback.
 
 ### Engleză
 
@@ -66,16 +68,16 @@ De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasu
 - **Oracle, Monday after US markets close.** If it keeps investing, last week was a one-off. If it cuts, money is getting tight and AI suppliers' stocks could fall again.
 - **Micron, Thursday after US markets close.** If its margin stays near 86%, demand for chips is holding. If it is clearly lower, chip stocks could fall.
 
-We are wrong if both report as expected and these stocks keep falling.
+We are wrong if Oracle and Micron report as expected and these stocks keep falling.
 
 ### Română
 
-**Se găsesc tot mai greu bani pentru centrele de date AI?**
+**Mai sunt bani pentru centrele de date AI?**
 
 - **Oracle, luni după 23:00.** Dacă își menține investițiile, săptămâna trecută a fost un caz izolat. Dacă le taie, banii se găsesc mai greu, iar acțiunile furnizorilor AI pot scădea din nou.
 - **Micron, joi după 23:00.** Dacă marja rămâne aproape de 86%, cererea de cipuri rezistă. Dacă e clar mai mică, acțiunile de cipuri pot scădea.
 
-Ne înșelăm dacă ambele raportează conform estimărilor, iar aceste acțiuni continuă să scadă.
+Ne înșelăm dacă Oracle și Micron raportează conform estimărilor, iar aceste acțiuni continuă să scadă.
 
 „După 23:00” e ora României pentru închiderea bursei americane (16:00 la New York); ambele companii au anunțat rezultatele „după închidere”, fără oră exactă.
 

@@ -35,6 +35,18 @@ La a treia variantă, tot pe 13 dec. 2026: „fă portocaliul mai aprins, neon�
 |---|---|---|---|
 | portocaliul mai aprins, neon | `#FF6A00` în loc de `#F5871E`, cu o lumină discretă la titlu și la buton | 7. Producția | aplicat, R9 |
 
+La varianta cu portocaliu neon, tot pe 13 dec. 2026, cu o imagine-reper (un card de sticlă închisă, cu lumină colorată pe stânga): „cardurile ce prezintă randamentul a 3 instrumente nu au designul potrivit. Le vreau mai transparente, ca un geam lichid. Nuanțele de culoare care sunt în colț aș vrea să reapară și în partea de mijloc stânga a cardului negru și să curgă în jos spre footer. Nu avem nevoie de footer cu newsletter, că dacă îl primești înseamnă că deja ești abonat; ar trebui să te îndrume spre platformă și să îți zică că acolo se publică indicatorii de monitorizare și rapoartele concrete cu oportunitățile de investiții.” Apoi, în timp ce lucram: „în cardurile lichide de sus vreau temele discutate în newsletter, randamentele să reiasă din grafice” și „scoate nuanța din colțul de sus stânga al cardului negru. Fă footerul mai mic și cardurile de geam lichid transparente”.
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| cardurile de sus: sticlă lichidă, transparente | transparente, cu marginea luminată; lumina și rețeaua copertei se văd prin ele | 7. Producția | aplicat, R11 |
+| în carduri temele ediției, nu randamente | trei teme: Decizia Fed, Centrele de date AI, Oracle și Micron | 2. Alegerea subiectelor, 7. Producția | aplicat, R11 |
+| randamentele să reiasă din grafice | două grafice în „Market Pulse”: pe zile și pe săptămână (S&P 500, Oracle, Micron, CoreWeave, Nebius) | 3. Prelucrarea datelor | aplicat, R8 rescrisă |
+| lumina din colț și la mijlocul stâng al cardului negru, curgând spre subsol | adăugată, continuă în subsol | 7. Producția | aplicat, R11 |
+| fără nuanță în colțul din stânga sus al cardului negru | lumina din stânga începe de la mijloc; colțul din stânga sus e negru | 7. Producția | aplicat; lumina din dreapta sus păstrată, interpretarea mea |
+| subsolul nu cere abonarea, trimite spre platformă | o propoziție despre indicatori și rapoarte, buton „Explorează platforma” | 7. Producția | aplicat, R10 |
+| subsolul mai mic | circa 22 mm în loc de 30 | 7. Producția | aplicat, R10 |
+
 ### Cititori
 
 Niciun feedback: ediția nu a fost încă trimisă.
@@ -47,6 +59,8 @@ Nu există: ediția nu a fost încă trimisă.
 
 - Atribuirea scăderii de joi rămâne parțială: pauza Nscale a fost anunțată miercuri, vânzările au început joi dimineață și au cuprins aproape toate acțiunile (circa 95% din S&P 500, după AP). După scoaterea casetei „Ce nu putem spune sigur”, pagina spune ordinea evenimentelor și cine a scăzut mai mult, iar titlul spune doar că nu Fed a fost cauza (acțiunile nu s-au mișcat în ziua deciziei, iar dobânda pe 10 ani a scăzut). Cititorul va înțelege totuși că pauza Nscale e cauza: e riscul acestei forme scurte, de urmărit la reacțiile cititorilor.
 - Primele două variante au fost respinse pentru același motiv de fond: am adăugat (casete, cifre, rezerve, explicații) în loc să aleg. De urmărit la ediția următoare dacă prima variantă trece fără tăieri; dacă nu, limita de cuvinte coboară din nou.
+- Graficul pe săptămână arată că Oracle (−0,4%) și Micron (+4,1%) nu au scăzut odată cu CoreWeave și Nebius. Le-am lăsat în grafic, pentru că sunt companiile temei; cititorul vede astfel că vânzările au fost concentrate la cei care construiesc și închiriază centre de date, nu la toți furnizorii AI. Textul nu comentează diferența; de văzut dacă cititorii o întreabă.
+- Fără cardurile cu cifre, scăderea petrolului (−9,4%) și a dobânzii pe 10 ani nu mai apar nicăieri pe pagină, deși au fost mișcări mari ale săptămânii. E o alegere a editorului („temele discutate în newsletter”); de urmărit dacă lipsesc cititorilor.
 - Cele două limbi au acum aceeași mărime de literă; reducerea de 3% a textului în română a dispărut odată cu scurtarea.
 - Cifrele Oracle și Micron vin din copii ale comunicatelor de presă, nu direct de pe site-urile companiilor. De verificat la sursă la ediția următoare care le folosește.
 

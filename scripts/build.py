@@ -8,7 +8,7 @@ Reads   <edition>/content.<lang>.json, <edition>/data/numbers.json, <edition>/da
 Writes  <edition>/build/market-outlook-<date>-<lang>.html
         <edition>/market-outlook-<date>-<lang>.pdf   (through scripts/render.mjs, Chromium)
 
-The chart and the {name} figures of the text are computed here from
+The charts and the {name} figures of the text are computed here from
 the data files, never typed by hand. The build fails if the page does not fit on one A4 page or
 has more words than a five-minute read (scripts/render.mjs).
 """
@@ -77,24 +77,25 @@ def fill(o, f):
     return o
 
 
-# ---------- chart: the S&P 500's change on each day of the week, one bar a day ----------
+# ---------- charts: one bar per day or per name, the value written on each bar ----------
 
-def chart_svg(edition_dir, numbers, c, lang):
-    """Five bars, one colour; the day the edition is about is orange. No grid, only the zero line."""
-    W, H = 660, int(c.get("layout", {}).get("chart_height", 330))
-    ink, ink2, blue, acc = "#16181C", "#5A6069", "#1060D0", "#FF6A00"
-    fri = dt.date.fromisoformat(numbers["week_end_close"])
-    days = [(fri - dt.timedelta(days=4 - i)).isoformat() for i in range(5)]
-    vals = [numbers["assets"]["^GSPC"]["days"][d]["pct"] for d in days]
-    hi_i = c["chart"].get("highlight", 3)                 # index of the orange bar
-    top, bottom = 96, H - 78                              # room for labels above and below the bars
+LIGHT = {"ink": "#16181C", "ink2": "#5A6069", "bar": "#1060D0", "zero": "#C9CDD3"}
+ACC = "#FF6A00"
+
+
+def bars_svg(vals, labels, lang, caption, width_mm, height, theme, highlight=None, notes=()):
+    """Vertical bars from a zero line, no grid. `highlight` is the index of the orange bar, if any.
+    Text is drawn at the page's text size (--sm, 9.6 pt) for a figure `width_mm` wide."""
+    W, H, n = 660, int(height), len(vals)
+    fs = round(9.6 * W / (width_mm / 25.4 * 72), 1)
+    top = 96 if notes else fs + 16                        # room for a note, or just for a value above a bar
+    bottom = H - (2.2 * fs + 22)                          # room for a value below a bar and for the names
     vmax, vmin = max(max(vals), 0.0), min(min(vals), 0.0)
     y = lambda v: top + (vmax - v) / (vmax - vmin) * (bottom - top)
-    seg, bw = W / 5, 84
-    fs = round(9.6 * W / 249.4, 1)                        # chart text is the page's text size (--sm, 9.6 pt) on the 88 mm column
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{c["chart"]["caption"]}" '
+    seg, bw = W / n, 84
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{caption}" '
          f'font-family="Geist, Arial, sans-serif">']
-    o.append(f'<line x1="0" y1="{y(0):.1f}" x2="{W}" y2="{y(0):.1f}" stroke="#C9CDD3" stroke-width="1.5"/>')
+    o.append(f'<line x1="0" y1="{y(0):.1f}" x2="{W}" y2="{y(0):.1f}" stroke="{theme["zero"]}" stroke-width="1.5"/>')
     for i, v in enumerate(vals):
         cx = seg * (i + .5)
         h = max(abs(y(v) - y(0)), 3)
@@ -105,18 +106,34 @@ def chart_svg(edition_dir, numbers, c, lang):
             d = f"M{cx - bw / 2:.1f},{yy + h:.1f} v{-(h - r):.1f} q0,{-r} {r},{-r} h{bw - 2 * r:.1f} q{r},0 {r},{r} v{h - r:.1f} z"
         else:
             d = f"M{cx - bw / 2:.1f},{yy:.1f} v{h - r:.1f} q0,{r} {r},{r} h{bw - 2 * r:.1f} q{r},0 {r},{-r} v{-(h - r):.1f} z"
-        o.append(f'<path d="{d}" fill="{acc if i == hi_i else blue}"/>')
-        label = fmt(v, 1, lang, sign=round(abs(v), 1) > 0) + "%"   # a day that did not move reads 0.0%, without a sign
-        ly = (yy - 12) if v >= 0 else (yy + h + 34)
-        o.append(f'<text x="{cx:.1f}" y="{ly:.1f}" text-anchor="middle" font-size="{fs}" font-weight="600" fill="{ink}">{label}</text>')
-        o.append(f'<text x="{cx:.1f}" y="{H - 10}" text-anchor="middle" font-size="{fs}" fill="{ink2}">{c["chart"]["day_labels"][i]}</text>')
-    for note in c["chart"].get("notes", []):              # a short remark above one day, on one or two lines
+        o.append(f'<path d="{d}" fill="{ACC if i == highlight else theme["bar"]}"/>')
+        label = fmt(v, 1, lang, sign=round(abs(v), 1) > 0) + "%"   # a bar that did not move reads 0.0%, without a sign
+        ly = (yy - 12) if v >= 0 else (yy + h + fs + 7)
+        o.append(f'<text x="{cx:.1f}" y="{ly:.1f}" text-anchor="middle" font-size="{fs}" font-weight="600" fill="{theme["ink"]}">{label}</text>')
+        o.append(f'<text x="{cx:.1f}" y="{H - 10}" text-anchor="middle" font-size="{fs}" fill="{theme["ink2"]}">{labels[i]}</text>')
+    for note in notes:                                    # a short remark above one bar, on one or two lines
         cx = seg * (note["day"] + .5)
-        lines = note["text"].split("|")
-        for k, line in enumerate(lines):
-            o.append(f'<text x="{cx:.1f}" y="{30 + k * 28}" text-anchor="middle" font-size="{fs}" fill="{ink}">{line}</text>')
+        for k, line in enumerate(note["text"].split("|")):
+            o.append(f'<text x="{cx:.1f}" y="{30 + k * 28}" text-anchor="middle" font-size="{fs}" fill="{theme["ink"]}">{line}</text>')
     o.append("</svg>")
     return "\n".join(o)
+
+
+def days_chart(numbers, c, lang):
+    """Market Pulse: the S&P 500's change on each day of the week; the day the edition is about is orange."""
+    fri = dt.date.fromisoformat(numbers["week_end_close"])
+    days = [(fri - dt.timedelta(days=4 - i)).isoformat() for i in range(5)]
+    vals = [numbers["assets"]["^GSPC"]["days"][d]["pct"] for d in days]
+    ch = c["chart"]
+    return bars_svg(vals, ch["day_labels"], lang, ch["caption"], 88, c.get("layout", {}).get("chart_height", 330), LIGHT,
+                    highlight=ch.get("highlight", 3), notes=ch.get("notes", ()))
+
+
+def week_chart(numbers, c, lang):
+    """Market Pulse: the change over the whole week of the index and of the names the edition talks about."""
+    ch = c["week_chart"]
+    vals = [numbers["assets"][sym]["week_pct"] for sym in ch["symbols"]]
+    return bars_svg(vals, ch["labels"], lang, ch["caption"], 88, ch.get("height", 200), LIGHT)
 
 
 # ---------- build ----------
@@ -132,7 +149,7 @@ def build(edition_dir, lang):
     os.makedirs(out_dir, exist_ok=True)
     rel = os.path.relpath(ROOT, out_dir)
     html = env.get_template("edition.html.j2").render(
-        lang=lang, c=c, chart_svg=chart_svg(edition_dir, numbers, c, lang),
+        lang=lang, c=c, chart_svg=days_chart(numbers, c, lang), week_svg=week_chart(numbers, c, lang),
         css_href=f"{rel}/template/edition.css", logo_href=f"{rel}/brand/logo.png")
     # the stylesheet resolves fonts relative to itself (../brand/fonts)
     html_path = os.path.join(out_dir, f"market-outlook-{date}-{lang}.html")

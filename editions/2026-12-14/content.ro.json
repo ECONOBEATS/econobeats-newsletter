@@ -2,22 +2,21 @@
  "date_long": "luni, 14 decembrie 2026",
  "kicker": "Market Outlook · Luni, 14 decembrie 2026",
  "headline": "Fed a majorat dobânda. <em>Nu asta a doborât acțiunile.</em>",
- "deck": "Acțiunile au căzut a doua zi, după ce un mare proiect de centre de date AI a fost oprit. Oracle și Micron raportează săptămâna aceasta.",
  "cards": [
   {
-   "label": "Acțiuni SUA (S&amp;P 500)",
-   "figure": "{spx_week}",
-   "text": "A doua cea mai slabă săptămână din an."
+   "label": "Săptămâna trecută",
+   "title": "Decizia Fed",
+   "text": "Dobânda a urcat, cum se așteptau investitorii. Acțiunile nu au reacționat."
   },
   {
-   "label": "Dobânda SUA pe 10 ani",
-   "figure": "{ust10}",
-   "text": "În scădere de la {ust10_prev}, deși Fed a majorat dobânda."
+   "label": "Săptămâna trecută",
+   "title": "Centrele de date AI",
+   "text": "Un proiect mare a fost oprit până se asigură finanțarea. A doua zi, acțiunile au căzut."
   },
   {
-   "label": "Petrol (Brent)",
-   "figure": "{brent_week}",
-   "text": "La {brent_close} $ pe baril, pe speranța că războiul cu Iranul se încheie."
+   "label": "Săptămâna aceasta",
+   "title": "Oracle și Micron",
+   "text": "Raportează luni și joi. Arată dacă banii pentru AI se găsesc mai greu."
   }
  ],
  "pulse": {
@@ -25,7 +24,7 @@
   "points": [
    [
     "Miercuri.",
-    "Fed a majorat dobânda la 4,00–4,25%. Investitorii se așteptau. Acțiunile nu s-au mișcat."
+    "Fed a majorat dobânda la 4,00–4,25%. Acțiunile nu s-au mișcat."
    ],
    [
     "În aceeași zi.",
@@ -33,7 +32,7 @@
    ],
    [
     "Joi.",
-    "Acțiunile au scăzut cu {spx_thu_abs}. Pe săptămână, companiile de centre de date AI au pierdut mult mai mult: Nebius {nbis_w}, CoreWeave {crwv_w}."
+    "Acțiunile au scăzut cu {spx_thu_abs}. Pe săptămână, companiile de centre de date AI au pierdut mult mai mult."
    ]
   ]
  },
@@ -55,26 +54,23 @@
   ]
  },
  "also": {
-  "title": "Tot săptămâna aceasta",
-  "items": [
-   "Joi: Banca Centrală Europeană ar urma să majoreze dobânda la 2,75%.",
-   "Vineri: Banca Japoniei ar urma să majoreze dobânda la 1,50%."
-  ]
+  "title": "Tot săptămâna aceasta.",
+  "text": "Joi, Banca Centrală Europeană ar urma să majoreze dobânda la 2,75%. Vineri, Banca Japoniei, la 1,50%."
  },
  "theme": {
-  "question": "Se găsesc tot mai greu bani pentru centrele de date AI?",
+  "question": "Mai sunt bani pentru centrele de date AI?",
   "companies": [
    {
     "name": "Oracle",
     "when": "raportează luni",
     "figure": "28,5 mld. $",
-    "text": "Oracle se împrumută ca să construiască centre de date AI. A investit 28,5 mld. $ în ultimul trimestru și are datorii de circa 125 mld. $."
+    "text": "Construiește centre de date AI cu bani împrumutați. A investit 28,5 mld. $ în ultimul trimestru."
    },
    {
     "name": "Micron",
     "when": "raportează joi",
     "figure": "86%",
-    "text": "Micron vinde cipurile de memorie din ele. Estimează că păstrează circa 86% din vânzări ca profit brut."
+    "text": "Vinde cipurile de memorie din centrele de date. Estimează că păstrează circa 86% din vânzări ca profit brut."
    }
   ],
   "watch_label": "Ce urmărești",
@@ -88,17 +84,35 @@
     "Dacă marja rămâne aproape de 86%, cererea de cipuri rezistă. Dacă e clar mai mică, acțiunile de cipuri pot scădea."
    ]
   ],
-  "wrong": "Ne înșelăm dacă ambele raportează conform estimărilor, iar aceste acțiuni continuă să scadă."
+  "wrong": "Ne înșelăm dacă Oracle și Micron raportează conform estimărilor, iar aceste acțiuni continuă să scadă."
  },
  "cta": {
-  "title": "Market Outlook — Newsletter",
-  "sub": "Primește 1–2 scurte actualizări despre piețe în fiecare săptămână.",
-  "button": "Abonează-te gratuit"
+  "title": "Pe platforma EconoBeats",
+  "sub": "publicăm indicatorii de monitorizare și rapoartele concrete cu oportunități de investiții.",
+  "button": "Explorează platforma"
  },
  "footer": {
   "note": "Prețuri la 11 decembrie 2026. Surse: Fed, Trezoreria SUA, Yahoo Finance, Bloomberg, Reuters, rapoartele companiilor. Nu este consultanță de investiții."
  },
  "layout": {
   "chart_height": 380
+ },
+ "week_chart": {
+  "symbols": [
+   "^GSPC",
+   "ORCL",
+   "MU",
+   "CRWV",
+   "NBIS"
+  ],
+  "labels": [
+   "S&amp;P 500",
+   "Oracle",
+   "Micron",
+   "CoreWeave",
+   "Nebius"
+  ],
+  "caption": "Variația din săptămâna 7–11 decembrie 2026. Sursa: Yahoo Finance.",
+  "height": 280
  }
 }
