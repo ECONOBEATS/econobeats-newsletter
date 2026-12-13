@@ -5,22 +5,22 @@
  "cards": [
   {
    "label": "Last week",
-   "title": "The Fed decision",
-   "text": "Rates went up to 4.00–4.25%, as investors expected. Stocks did not react."
+   "title": "The Fed and inflation",
+   "text": "The Fed raised its rate to 4.00–4.25%. US inflation: 3.7%. Both as expected."
   },
   {
    "label": "Last week",
-   "title": "AI data centres",
-   "text": "Nscale stopped work on a data centre for Anthropic until its financing is in place. Stocks fell the next day."
+   "title": "Money for AI",
+   "text": "Nscale stopped work on a site for Anthropic, short of financing. Broadcom's AI chip sales more than tripled."
   },
   {
    "label": "This week",
    "title": "Oracle and Micron",
-   "text": "They report on Monday and Thursday. If Oracle cuts investment or Micron's profit margin falls below 86%, AI stocks could fall."
+   "text": "They report on Monday and Thursday. Analysts expect revenue of $21.3bn and $61.8bn."
   }
  ],
  "pulse": {
-  "title": "Stocks ignored the Fed. They fell the day after."
+  "title": "Every sector fell on Thursday. S&amp;P 500: {spx_dd_abs} below its record."
  },
  "chart": {
   "caption": "S&amp;P 500, change on each day, 7–11 December 2026. Source: Yahoo Finance.",
@@ -36,6 +36,10 @@
    {
     "day": 2,
     "text": "Fed raises|rates"
+   },
+   {
+    "day": 3,
+    "text": "Inflation|3.7%"
    }
   ]
  },
@@ -44,26 +48,26 @@
   "reasons": [
    [
     "Rates did not scare the market.",
-    "The Fed's rise was expected; stocks did not move on the day. Over the week the US 10-year interest rate fell from {ust10_prev} to {ust10}."
+    "On the day of the Fed's rise, the US 10-year interest rate fell from {ust10_tue} to {ust10_wed}. Thursday's inflation figure was no surprise."
    ],
    [
-    "News about money did.",
-    "Also on Wednesday, Nscale stopped work on a data centre for Anthropic until its financing is in place. Thursday was the third-worst day of the year for stocks."
+    "At least $30bn is missing.",
+    "Nscale has yet to raise that much to finish the campus. Guarantee talks with Nvidia are dragging on, and Anthropic can drop the contract, worth about $45bn, if Nscale does not deliver."
    ],
    [
-    "Not everything AI fell.",
-    "CoreWeave and Nebius build and rent data centres: they fell {crwv_w_abs} and {nbis_w_abs}. Micron sells chips: it rose. Our reading: the doubt is about money for building, not about demand for chips."
+    "The market chose; it did not sell everything.",
+    "Broadcom rose after raising its 2027 forecast for AI chip sales from $115bn to $125bn. Nvidia, an investor in Nscale, fell; so did CoreWeave and Nebius, which build data centres. Our reading: the doubt is over who pays for the building, not over demand."
    ]
   ],
   "means_label": "What it means",
   "means": [
    [
     "For markets.",
-    "Expected central bank decisions no longer move prices, and Thursday's and Friday's (ECB, Bank of Japan) are expected. News about money for AI moves them."
+    "The ECB and the Bank of Japan decide on Thursday and Friday; rises are expected. The test is Oracle, on Monday: last quarter it invested $5bn more than its business brought in. If it cuts investment, the doubt reaches the chip sellers. We are wrong if Oracle and Micron report as expected and AI stocks still fall."
    ],
    [
     "For investors.",
-    "On Thursday about 95% of S&amp;P 500 stocks fell: anyone holding just an index fund lost too. Over the week, CoreWeave and Nebius lost about five times as much as the index. What matters is how much AI you hold."
+    "On Thursday a plain index fund lost too: about 95% of S&amp;P 500 stocks fell. After the reports, option prices point to moves of about 14% in Oracle and in Micron. Which kind of AI you hold matters."
    ]
   ]
  },
@@ -73,28 +77,31 @@
   "button": "Explore the platform"
  },
  "footer": {
-  "note": "Prices to Friday 11 December 2026. Sources: Federal Reserve, US Treasury, Yahoo Finance, Bloomberg, Reuters, company reports. Not investment advice."
+  "note": "Prices to Friday 11 December 2026. Sources: Federal Reserve, BLS, US Treasury, Yahoo Finance, Bloomberg, Reuters, company reports. Not investment advice."
  },
  "layout": {
   "chart_height": 300
  },
  "week_chart": {
   "symbols": [
-   "^GSPC",
-   "ORCL",
+   "AVGO",
    "MU",
+   "ORCL",
+   "^GSPC",
+   "NVDA",
    "CRWV",
    "NBIS"
   ],
   "labels": [
-   "S&amp;P 500",
-   "Oracle",
+   "Broadcom",
    "Micron",
+   "Oracle",
+   "S&amp;P 500",
+   "Nvidia",
    "CoreWeave",
    "Nebius"
   ],
-  "caption": "Change over the week of 7–11 December 2026. Source: Yahoo Finance.",
-  "height": 230
+  "caption": "Change over the week of 7–11 December 2026. Source: Yahoo Finance."
  },
  "sentiment": {
   "title": "Investor sentiment",
@@ -105,7 +112,7 @@
   ],
   "caption": "AAII survey of US individual investors, week ending Wednesday 9 December 2026.",
   "lead": "Optimism just before the fall.",
-  "text": "In four weeks the share of bearish investors fell from {sent_bear_4w0} to {sent_bear0}, even though the Fed was about to raise rates: rates did not scare them. Answers were collected until Wednesday; Thursday's fall only shows in this Thursday's reading.",
+  "text": "The survey closed on Wednesday with bulls above their {sent_bull_avg} long-run average. Bears had fallen from {sent_bear_4w0} to {sent_bear0} in four weeks, even though a rate rise was coming. Thursday's fall only shows in the next reading; the VIX, the cost of protection against falls, did jump on Thursday, from {vix_wed} to {vix_thu}.",
   "shares": [
    "{sent_bull}",
    "{sent_neutral}",

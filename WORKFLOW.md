@@ -11,6 +11,7 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 - Datele și deciziile se iau din sursa primară (banca centrală, institutul de statistică, comunicatul companiei). Presa se folosește pentru context și pentru consens.
 - Se fixează o oră-limită a cercetării și se scrie în `sources.md`. Nimic apărut după ea nu intră în ediție. Pe pagină apare doar data până la care sunt prețurile.
 - Mișcarea de vineri nu se explică prin știri apărute în weekend.
+- **[R16]** După ce faptele sunt strânse, se citesc trei până la cinci newslettere și previzualizări de piață ale săptămânii (de felul „de ce contează / în cifre / ce urmărești”), ca listă de control, nu ca sursă: cu ce au deschis, ce cifre dau pentru ce urmează (consensul analiștilor, estimarea companiei, mișcarea dedusă din prețurile opțiunilor), ce fapt lipsește din notițele noastre. Orice fapt preluat de acolo se verifică la sursa lui și intră în `sources.md` cu starea verificării; ce are o singură sursă secundară se notează ca atare.
 - **[R14]** Indicatorul de sentiment al investitorilor are un loc fix în fiecare ediție. Se folosește sondajul săptămânal AAII (investitori individuali din SUA; apare joia, pentru săptămâna încheiată miercuri). Cifrele se copiază din tabelul AAII în `editions/<data>/data/sentiment.json`, cu sursa, săptămâna dinainte, cifra de acum patru săptămâni și media istorică. Se notează până în ce zi s-au strâns răspunsurile: ce s-a întâmplat după acea zi nu e în sondaj.
 
 ## 2. Alegerea subiectelor
@@ -24,7 +25,7 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 - Se țin separat: valoarea publicată, consensul dinainte, valoarea precedentă, revizuirile.
 - Consensul economiștilor nu e același lucru cu așteptările deduse din prețuri; în text se spune care dintre ele e.
 - Un grafic apare doar dacă răspunde la o întrebare concretă și are perioadă, unitate și sursă. Niciodată două axe pe același grafic.
-- **[R8]** Randamentele se citesc din grafice, nu din carduri (**[R11]**). Cel mult două grafice pe ediție, amândouă în „Market Pulse”: variația indicelui în fiecare zi a săptămânii și variația pe săptămână a indicelui și a companiilor despre care vorbește ediția. Fiecare are o singură serie, cel mult cinci bare și valoarea scrisă pe fiecare bară. Bara despre care e ediția e portocalie, restul albastre. Fără grilă, fără legendă, fără panouri. Companiile se aleg după subiect, nu după rezultat: intră și cele care nu au scăzut.
+- **[R8]** Randamentele se citesc din grafice, nu din carduri (**[R11]**). Cel mult două grafice pe ediție, amândouă în „Market Pulse”: variația indicelui în fiecare zi a săptămânii și variația pe săptămână a indicelui și a companiilor despre care vorbește ediția. Fiecare are o singură serie și valoarea scrisă pe fiecare bară. Primul are cinci bare verticale, cu ziua despre care e ediția în portocaliu și cel mult două note scurte deasupra (evenimentele zilei). Al doilea are bare orizontale, ordonate de la cea mai mare creștere la cea mai mare scădere, cel mult șapte nume, cu indicele în negru (**[R16]**: așa încap și companiile care contrazic sau nuanțează ideea). Fără grilă, fără legendă, fără panouri. Companiile se aleg după subiect, nu după rezultat: intră și cele care nu au scăzut.
 - **[R3]** Cifrele de piață din text se scriu ca `{nume}` în `content.<limbă>.json` și se completează la construire din `numbers.json` (`figures()` în `scripts/build.py`).
 
 ## 4. Analiza
@@ -35,7 +36,7 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 - Tema: scenariul de bază și fiecare surpriză cu declanșatorul, așteptarea care s-ar schimba, activul și mecanismul. Se spune ce ar contrazice teza. Fără probabilități inventate.
 - **[R4]** O afirmație de tipul „piața se aștepta deja” rămâne în text doar cu un indicator observabil lângă ea (de exemplu dobânda dedusă din contractele futures, cu data); altfel se reformulează sau se scoate.
 - **[R12]** Analiza se încheie cu implicația: ce înseamnă faptele pentru piețe și ce înseamnă pentru investitor. Două paragrafe scurte, sprijinite pe cifre din ediție, fără recomandări (se spune ce se schimbă pentru cititor, nu ce să facă).
-- **[R13]** Raționamentul din cardul temei: cel mult trei argumente, fiecare cu afirmația în față și dovada după ea (o cifră din grafice sau un fapt cu sursă). O interpretare se anunță ca interpretare („Citim asta așa: …”).
+- **[R13]** Raționamentul din cardul temei: cel mult trei argumente, fiecare cu afirmația în față și dovada după ea (o cifră din grafice sau un fapt cu sursă). O interpretare se anunță ca interpretare („Lectura noastră: …”). **[R16]** „Pentru piețe” spune ce urmează și ce rezultat ar schimba așteptările și se încheie cu ce ar contrazice ideea ediției („Ne înșelăm dacă…”).
 - **[R14]** Sub indicatorul de sentiment se scrie legătura cu partea economică. Nu legătura evidentă (acțiunile scad, pesimismul crește), ci ce adaugă sondajul: ce spune despre frica de dobânzi, de inflație sau de recesiune, ce s-a schimbat în ultimele săptămâni față de datele economice, ce nu putea să prindă din cauza zilei în care s-a încheiat.
 
 ## 5. Redactarea
@@ -43,7 +44,8 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 - Market Pulse începe cu schimbarea cea mai importantă și cu motivul pentru care contează. Tema începe cu întrebarea și se încheie cu un reper practic: ce urmărești, când și cum citești rezultatul.
 - Faptele se despart de interpretare; scenariile sunt condiționale. Fără recomandări de investiții.
 - **[R2]** Ediția se citește în cinci minute și se înțelege fără dicționar:
-  - cel mult 400 de cuvinte de citit (fără nota de subsol); construirea se oprește peste această limită (**[R7]**, înainte 850);
+  - cel mult 450 de cuvinte de citit (fără nota de subsol); construirea se oprește peste această limită (**[R16]**; 400 la R7, 850 la început);
+  - **[R16]** fiecare bloc aduce cel puțin un fapt nou, cu cifră și sursă, pe care cititorul nu îl avea din titlu. Un fapt apare o singură dată pe pagină: în cardul de sticlă, în grafic sau în text. Cuvintele câștigate din repetări se dau faptelor noi, nu explicațiilor;
   - afirmații clare, la indicativ: cine, ce a făcut, cu cât. Fără expresii, fără metafore, fără propoziții care doar pregătesc ideea;
   - fără explicații despre cum au fost calculate cifrele („închiderea de vineri față de…”): acelea stau în `sources.md`;
   - un termen tehnic apare doar dacă e necesar și se explică pe loc, în câteva cuvinte („randamentul”, „marja brută”, „prețurile futures”);
@@ -69,10 +71,11 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
   - patru culori: negru, alb, albastrul siglei și un portocaliu neon de accent, `#FF6A00` (**[R9]**; mai aprins decât `#F5871E` al platformei, la cererea editorului), cu o lumină discretă în jurul titlului portocaliu și al butonului de pe fondul negru. Griurile sunt doar tonuri de text;
   - două feluri de carduri: de sticlă pe copertă, negru pe pagina albă. Niciun card de altă culoare;
   - fără linii între blocuri, fără numerotarea ideilor: blocurile se despart prin spațiu;
-  - **[R11]** cel mult trei carduri de sticlă, câte unul pentru fiecare temă discutată în ediție: când (săptămâna trecută / aceasta), numele temei, o propoziție sau două. Fără cifre de randament în ele. Cardul „Săptămâna aceasta” spune ce urmează și ce rezultat ar schimba așteptările;
+  - **[R11]** cel mult trei carduri de sticlă, câte unul pentru fiecare temă discutată în ediție: când (săptămâna trecută / aceasta), numele temei, o propoziție sau două. Fără cifre de randament în ele. Cardul „Săptămâna aceasta” spune ce urmează și ce se așteaptă (consensul); ce rezultat ar schimba așteptările stă în „Ce înseamnă” (**[R16]**);
   - cardurile sunt de sticlă lichidă, transparente: prin ele se văd lumina albastră și rețeaua copertei; doar marginea prinde lumină. Marginea se face cu chenar și umbre interioare, nu cu mască (masca dispare la tipărirea în PDF);
   - lumina albastră: colțul din dreapta sus al copertei, în spatele cardurilor de sticlă, colțul din dreapta sus al cardului negru, apoi de la mijlocul marginii lui stângi în jos și mai departe în subsol. Nimic în colțul din stânga sus al cardului negru;
   - **[R15]** numele secțiunilor stau într-o capsulă mică: neagră pe pagina albă, de sticlă pe cardul negru. Fără liniuța portocalie din fața titlurilor. Începuturile de paragraf din cardul negru sunt portocalii;
+  - **[R17]** margini înguste, ca să rămână loc pentru conținut: 9 mm la stânga și la dreapta, 6 mm între coloane, 4,5 mm între cardurile de sticlă și pagina albă. Lățimea coloanei (93 mm) e scrisă și în `scripts/build.py` (`COL_MM`), ca textul graficelor să iasă la mărimea textului paginii; cele două se schimbă împreună;
   - date calendaristice: ziua din săptămână pentru ce urmează, cel mult patru momente pe toată pagina. Fără calendar separat;
   - sursele pe un singur rând, în nota de jos: doar numele lor. Lista completă e în `sources.md`.
 - Identitatea vine doar din ce există deja: fontul Geist, sigla albă din `brand/`, negrul platformei cu lumina albastră și rețeaua fină, albastrul platformei (valorile și locul din care au fost luate sunt notate la începutul `template/edition.css`). Singura abatere e portocaliul neon, hotărât de editor (R9). Altfel nu se inventează fonturi, culori sau variante ale siglei.

@@ -59,6 +59,16 @@ def figures(numbers, lang):
         "brent_close": fmt(a["BZ=F"]["close"], 0, lang),
         "spx_thu_abs": fmt(abs(a["^GSPC"]["days"][thu]["pct"]), 1, lang) + "%",
     }
+    d10 = numbers["treasury"].get("daily_10y", {})        # the 10-year the day before and the day of the midweek decision
+    tue, wed = ((fri - dt.timedelta(days=n)).isoformat() for n in (3, 2))
+    if tue in d10 and wed in d10:
+        f["ust10_tue"], f["ust10_wed"] = (fmt(d10[k], 2, lang) + "%" for k in (tue, wed))
+    vix = a.get("^VIX", {}).get("days", {})                # the VIX the day before the fall and on the day
+    if wed in vix and thu in vix:
+        f["vix_wed"], f["vix_thu"] = (fmt(vix[k]["close"], 1, lang) for k in (wed, thu))
+    rec = numbers.get("facts", {}).get("spx_record_close")
+    if rec:                                               # how far the index closed below its record close
+        f["spx_dd_abs"] = fmt(abs(rec["drawdown_pct"]), 1, lang) + "%"
     s = numbers.get("sentiment")
     if s:                                                 # the week's investor sentiment reading (data/sentiment.json)
         for k in ("bull", "neutral", "bear"):
@@ -66,7 +76,7 @@ def figures(numbers, lang):
             f["sent_" + k + "_avg"] = fmt(s["historical_average"][k], 1, lang) + "%"
         f["sent_bear0"] = fmt(s["bear"], 0, lang) + "%"
         f["sent_bear_4w0"] = fmt(s["four_weeks_ago"]["bear"], 0, lang) + "%"
-    for sym in ("NBIS", "CRWV", "VRT", "MU", "ORCL", "NVDA", "CAT"):
+    for sym in ("NBIS", "CRWV", "VRT", "MU", "ORCL", "NVDA", "CAT", "AVGO", "META"):
         if sym in a:
             f[sym.lower() + "_w"] = pct(a[sym]["week_pct"])
             f[sym.lower() + "_w_abs"] = fmt(abs(a[sym]["week_pct"]), 0, lang) + "%"
@@ -87,6 +97,7 @@ def fill(o, f):
 
 # ---------- charts: one bar per day or per name, the value written on each bar ----------
 
+COL_MM = 93   # width of a body column: (210 − 2 × 9 side − 6 gap) / 2, as in template/edition.css
 LIGHT = {"ink": "#16181C", "ink2": "#5A6069", "bar": "#1060D0", "zero": "#C9CDD3"}
 ACC = "#FF6A00"
 
@@ -127,21 +138,59 @@ def bars_svg(vals, labels, lang, caption, width_mm, height, theme, highlight=Non
     return "\n".join(o)
 
 
+def rows_svg(vals, labels, lang, caption, width_mm, theme, dark=()):
+    """Ranked horizontal bars from a zero line: one row per name, the name on the left, the value at the end
+    of its bar. `dark` holds the indexes drawn in black (the index the names are compared with).
+    Text is drawn at the page's text size (--sm, 9.6 pt) for a figure `width_mm` wide."""
+    W, n = 660, len(vals)
+    fs = round(9.6 * W / (width_mm / 25.4 * 72), 1)
+    row, bh = round(fs * 1.5), round(fs * .74)
+    H = n * row + 6
+    names = max(len(x.replace("&amp;", "&")) for x in labels) * fs * .56 + 14   # room for the longest name
+    room = 6 * fs * .62 + 12                              # room for a value such as −17.1% beyond a bar end
+    vmax, vmin = max(max(vals), 0.0), min(min(vals), 0.0)
+    x = lambda v: names + room + (v - vmin) / (vmax - vmin) * (W - names - 2 * room)
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{caption}" '
+         f'font-family="Geist, Arial, sans-serif">']
+    o.append(f'<line x1="{x(0):.1f}" y1="0" x2="{x(0):.1f}" y2="{H}" stroke="{theme["zero"]}" stroke-width="1.5"/>')
+    for i, v in enumerate(vals):
+        cy = 3 + row * (i + .5)
+        w = max(abs(x(v) - x(0)), 3)
+        r = min(5, w / 2)
+        y0 = cy - bh / 2
+        # square at the zero line, rounded at the data end
+        if v >= 0:
+            d = f"M{x(0):.1f},{y0:.1f} h{w - r:.1f} q{r},0 {r},{r} v{bh - 2 * r:.1f} q0,{r} {-r},{r} h{-(w - r):.1f} z"
+        else:
+            d = f"M{x(0):.1f},{y0:.1f} h{-(w - r):.1f} q{-r},0 {-r},{r} v{bh - 2 * r:.1f} q0,{r} {r},{r} h{w - r:.1f} z"
+        o.append(f'<path d="{d}" fill="{theme["ink"] if i in dark else theme["bar"]}"/>')
+        label = fmt(v, 1, lang, sign=round(abs(v), 1) > 0) + "%"
+        ty = cy + fs * .35
+        lx, anchor = (x(0) + w + 8, "start") if v >= 0 else (x(0) - w - 8, "end")
+        o.append(f'<text x="{lx:.1f}" y="{ty:.1f}" text-anchor="{anchor}" font-size="{fs}" font-weight="600" fill="{theme["ink"]}">{label}</text>')
+        o.append(f'<text x="0" y="{ty:.1f}" font-size="{fs}" fill="{theme["ink2"]}">{labels[i]}</text>')
+    o.append("</svg>")
+    return "\n".join(o)
+
+
 def days_chart(numbers, c, lang):
     """Market Pulse: the S&P 500's change on each day of the week; the day the edition is about is orange."""
     fri = dt.date.fromisoformat(numbers["week_end_close"])
     days = [(fri - dt.timedelta(days=4 - i)).isoformat() for i in range(5)]
     vals = [numbers["assets"]["^GSPC"]["days"][d]["pct"] for d in days]
     ch = c["chart"]
-    return bars_svg(vals, ch["day_labels"], lang, ch["caption"], 88, c.get("layout", {}).get("chart_height", 330), LIGHT,
+    return bars_svg(vals, ch["day_labels"], lang, ch["caption"], COL_MM, c.get("layout", {}).get("chart_height", 330), LIGHT,
                     highlight=ch.get("highlight", 3), notes=ch.get("notes", ()))
 
 
 def week_chart(numbers, c, lang):
-    """Market Pulse: the change over the whole week of the index and of the names the edition talks about."""
+    """Market Pulse: the change over the whole week of the index and of the names the edition talks about,
+    ranked from the largest gain to the largest fall; the index is the black bar."""
     ch = c["week_chart"]
-    vals = [numbers["assets"][sym]["week_pct"] for sym in ch["symbols"]]
-    return bars_svg(vals, ch["labels"], lang, ch["caption"], 88, ch.get("height", 200), LIGHT)
+    rows = sorted(zip(ch["symbols"], ch["labels"]), key=lambda r: -numbers["assets"][r[0]]["week_pct"])
+    vals = [numbers["assets"][sym]["week_pct"] for sym, _ in rows]
+    dark = [i for i, (sym, _) in enumerate(rows) if sym.startswith("^")]
+    return rows_svg(vals, [lab for _, lab in rows], lang, ch["caption"], COL_MM, LIGHT, dark=dark)
 
 
 # ---------- build ----------

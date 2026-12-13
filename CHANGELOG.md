@@ -2,6 +2,21 @@
 
 Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la ediția următoare, dacă a funcționat.
 
+## 2026-12-13, noaptea (ediția din 14 decembrie 2026, varianta cu informație nouă)
+
+### R16. Fiecare bloc aduce un fapt nou; newsletterele altora, ca listă de control
+- **Motiv:** feedbackul editorului (Robert, 13 dec. 2026): „mi se pare că nu e suficientă informație nouă și de calitate în acest newsletter, încearcă să te mai inspiri și din alte newslettere”. Varianta dinainte spunea aceleași două fapte (Fed a majorat dobânda, Nscale a oprit un șantier) de patru ori: în titlu, în carduri, în titlul din stânga și în raționament.
+- **Schimbare:** pașii 1, 3, 4, 5 și 7 din `WORKFLOW.md`. Am citit previzualizările săptămânii (Cboe, Finimize, Earnings Whispers, Chip Dispatch, MLQ, Company Chronicle și altele; lista în `sources.md`) ca listă de control și am verificat la sursa lor faptele care lipseau. Pe pagină au intrat: inflația din noiembrie (3,7%, în linie), cei 30 mld. $ pe care Nscale îi mai are de strâns, garanțiile întârziate ale Nvidia, contractul Anthropic (circa 45 mld. $), rezultatele Broadcom din aceeași zi (vânzări de cipuri AI de peste trei ori mai mari, estimarea pentru 2027 ridicată de la 115 la 125 mld. $), consensul pentru Oracle (21,3 mld. $) și Micron (61,8 mld. $), banii cheltuiți de Oracle peste ce i-a adus activitatea (5 mld. $), mișcările deduse din opțiuni (circa 14%), VIX (20,7 → 26,2), toate cele 11 sectoare în scădere joi, S&P 500 la 9,6% sub record și „Ne înșelăm dacă…”. Al doilea grafic are bare orizontale ordonate, cu șapte nume (au intrat Broadcom și Nvidia), `rows_svg()` în `scripts/build.py`. Limita de cuvinte a urcat de la 400 la 450 (`scripts/render.mjs`); ediția are 446 de cuvinte în română și 449 în engleză.
+- **Criteriu de reușită:** editorul nu mai spune că lipsește informația și nici că e prea mult text; niciun fapt nu apare de două ori pe pagină; fiecare fapt nou are rând în `sources.md`.
+- **Verificare la ediția următoare:** de făcut. De urmărit în mod special: limita a mai fost coborâtă o dată (de la 850 la 400) pentru „prea mult text”.
+
+### R17. Margini înguste
+- **Motiv:** feedbackul editorului (Robert, 13 dec. 2026, în timp ce lucram la R16): „marginile fă-le mai mici ca să ai mai mult spațiu pentru conținut, diferența dintre carduri și partea albă mai mică”.
+- **Schimbare:** `template/edition.css`: marginea laterală 9 mm (13 înainte), 6 mm între coloane (8), 4,5 mm sub cardurile de sticlă (8), 5,5 mm deasupra coloanelor (8), cardul negru cu 5 mm de margine interioară (6). Coloanele au 93 mm (88 înainte); `COL_MM` în `scripts/build.py`. Pasul 7 din `WORKFLOW.md`.
+- **Criteriu de reușită:** editorul nu mai cere margini mai mici; pagina nu pare înghesuită la tipărire (marginea de 9 mm e peste zona netipăribilă a imprimantelor obișnuite, de circa 5 mm).
+- **Verificare la ediția următoare:** de făcut.
+- **Neconfirmat:** am înțeles „diferența dintre carduri și partea albă” ca spațiul dintre cardurile de sticlă de sus și pagina albă. Dacă era vorba de spațiul dintre cardul negru și coloana albă, acela a scăzut și el (6 mm).
+
 ## 2026-12-13, seara (ediția din 14 decembrie 2026, a treia variantă)
 
 ### R7. Pagină simplă: un font, cinci mărimi, patru culori, două feluri de carduri, cel mult 400 de cuvinte

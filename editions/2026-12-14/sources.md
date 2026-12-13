@@ -1,6 +1,6 @@
 # Ediția din 14 decembrie 2026: surse și note de lucru
 
-**Ora-limită a cercetării:** duminică, 13 decembrie 2026, 18:45 (ora României). Nimic apărut după această oră nu a intrat în ediție.
+**Ora-limită a cercetării:** duminică, 13 decembrie 2026, 18:45 (ora României). Nimic apărut după această oră nu a intrat în ediție. La varianta cu informație nouă (R16) a urmat o a doua rundă, încheiată în aceeași zi la 20:24; a adus doar fapte despre săptămâna 7–11 decembrie și așteptările pentru 14–18 decembrie, publicate până atunci.
 
 Cifrele de piață vin din `data/` (descărcate cu `scripts/fetch_data.py`) și sunt calculate de `scripts/week_numbers.py` în `data/numbers.json`. Variațiile săptămânale compară închiderea de vineri, 4 decembrie, cu cea de vineri, 11 decembrie.
 
@@ -35,6 +35,20 @@ Cifrele de piață vin din `data/` (descărcate cu `scripts/fetch_data.py`) și 
 | BCE, 17 dec. | toți cei 73 de economiști așteaptă +0,25 pp, la 2,75% | sondaj Reuters | sursă secundară |
 | Banca Japoniei, 18 dec. | toți cei 70 de economiști așteaptă +0,25 pp, la 1,50% | sondaj Reuters, prin Newsquawk | sursă secundară |
 | PPI și vânzările cu amănuntul din SUA | marți și miercuri, 8:30 ET | calendarele BLS și Census | da |
+| Nscale: bani de strâns | cel puțin 30 mld. $, datorie și capital, ca să termine campusul Monarch (Mason County, Virginia de Vest) | Bloomberg, din documentele de listare ale Nscale, citit prin The Next Web și investingLive (10 dec.) | sursă secundară, două publicații care citează aceeași sursă |
+| Nscale: garanțiile Nvidia | Nscale negociază cu Nvidia (investitor în Nscale) garanții pentru un împrumut-punte; discuțiile durează mai mult decât se aștepta și nu au dus la un acord | Bloomberg, prin The Next Web; investingLive („remains unresolved”) | sursă secundară |
+| Nscale: contractul Anthropic | circa 44,6 mld. $ pe șase ani („circa 45” pe pagină); Anthropic îl poate încheia dacă Nscale nu obține finanțarea (investingLive) sau nu livrează la timp puterea de calcul (The Next Web, după Bloomberg) | investingLive, The Next Web, TechCrunch („up to $45 billion”) | sursă secundară, trei publicații; condiția diferă ușor între ele, pe pagină: „dacă Nscale nu livrează” |
+| Broadcom: rezultate, miercuri 9 dec., după închidere | vânzări de cipuri AI +245%, la 22,3 mld. $ („de peste trei ori”); estimarea vânzărilor AI pentru anul fiscal 2027 ridicată de la 115 la 125 mld. $ | SiliconANGLE, Stocktwits, investingLive (9 dec.) | sursă secundară, trei publicații; nu comunicatul companiei |
+| Broadcom, Nvidia, pe săptămână | +10,6% (joi +2,0%, vineri +8,7%); −8,1% (joi −5,5%) | Yahoo Finance | da, recalculat; Cboe și Beinsure dau aceeași cifră pentru Nvidia joi |
+| Joi au scăzut toate cele 11 sectoare din S&P 500 | de la −1,6% (bunuri de bază, energie, comunicații) la −4,2% (tehnologie) | Cboe Insights (10 dec.); verificat pe fondurile sectoriale XL* din `numbers.json` | da, recalculat |
+| S&P 500 față de record | 9,6% sub închiderea-record din 6 oct. 2026 (7.818,93) | `numbers.json` | da, recalculat |
+| Dobânda SUA pe 10 ani în ziua deciziei Fed | 5,01% (marți) → 4,92% (miercuri) | Trezoreria SUA | da |
+| VIX | 20,7 (miercuri) → 26,2 (joi) | Yahoo Finance (^VIX) | da |
+| Optimiștii față de media istorică | 41,5% față de 37,5% | tabelul AAII | da |
+| Oracle: consensul pentru trimestru | venituri circa 21,3 mld. $ (+32–33%) | Earnings Whispers prin Finviz (21,31); TipRanks prin Que (21,32); Financial Modeling Prep (21,30) | consens, trei surse secundare |
+| Oracle: bani după investiții, trimestrul trecut | −5 mld. $ (investiții de circa 28 mld. $) | comunicatul Oracle (copie de agenție), Earnings Whispers | da, două surse; pe pagină: „a investit cu 5 miliarde de dolari mai mult decât i-a adus activitatea” |
+| Micron: consensul pentru trimestru | venituri circa 61,8 mld. $ (estimarea companiei: 61,5 ± 1,5) | Benzinga (61,81), Chip Dispatch și MarketBeat (61,83) | consens, trei surse secundare |
+| Mișcarea dedusă din opțiuni după rapoarte | Oracle: circa 14%; Micron: 13,54% (media pe zece ani: 7,3%) | Que (11 dec.); Chip Dispatch (13 dec.) | câte o singură sursă secundară; pe pagină „circa 14%” |
 
 ## Ce nu a intrat în ediție
 
@@ -43,14 +57,29 @@ Cifrele de piață vin din `data/` (descărcate cu `scripts/fetch_data.py`) și 
 - Rezerva despre cauză: pauza Nscale a fost anunțată miercuri, 9 dec.; vânzările au început joi dimineață și au cuprins circa 95% din S&P 500 (AP). Pagina spune ordinea evenimentelor și cine a scăzut mai mult, nu că pauza e singura cauză.
 - Ora-limită a cercetării și felul în care s-au calculat variațiile: doar în acest fișier.
 - La varianta cu raționamentul în cardul negru au ieșit de pe pagină: investițiile Oracle (28,5 mld. $) și datoriile ei, „Ne înșelăm dacă…”, ora raportărilor. Dobânda SUA pe 10 ani a revenit, ca argument.
-- Interpretări, nu fapte: „îndoiala e la banii pentru construcție, nu la cererea de cipuri” (se sprijină pe o singură săptămână; Micron a urcat înainte de propriile rezultate, poate din alte motive) și „dobânzile nu i-au speriat” (din scăderea pesimiștilor în sondajul AAII în săptămânile dinaintea majorării).
+- Interpretări, nu fapte: „îndoiala e la cine plătește construcția, nu la cerere” (se sprijină pe o singură săptămână; Broadcom a urcat după propriile rezultate, Micron înainte de ale ei, poate din alte motive; Oracle, care construiește pe datorie, abia s-a mișcat, după −50% anul acesta; Nvidia vinde cipuri și a scăzut), „Dacă reduce investițiile, îndoiala ajunge la vânzătorii de cipuri” și „dobânzile nu i-au speriat” (din scăderea pesimiștilor în sondajul AAII în săptămânile dinaintea majorării).
 - Indicatori de sentiment verificați și nefolosiți: Fear & Greed al CNN (29 pe 10 dec., din presă, nu de la sursă); VIX (20,73 miercuri, 26,23 joi, 23,25 vineri).
-- La ultima variantă, cardurile de sus poartă temele ediției, nu cifre: dobânda SUA pe 10 ani (5,01% → 4,88%) și petrolul (Brent −9,37%) nu mai apar pe pagină. A doua cea mai slabă săptămână din an pentru S&P 500 și a treia cea mai slabă zi (joi): verificate, nefolosite.
+- La varianta cu informație nouă (R16) au revenit pe pagină: inflația din noiembrie, dobânda pe 10 ani (în ziua deciziei Fed), banii Oracle după investiții, „Ne înșelăm dacă…”, VIX. Au ieșit: „a treia cea mai slabă zi a anului”, „de circa cinci ori mai mult decât indicele”, marja Micron de 86%.
+- La varianta dinainte, cardurile de sus poartă temele ediției, nu cifre: dobânda SUA pe 10 ani (5,01% → 4,88%) și petrolul (Brent −9,37%) nu mai apar pe pagină. A doua cea mai slabă săptămână din an pentru S&P 500 și a treia cea mai slabă zi (joi): verificate, nefolosite.
 - Orele deciziilor BCE, Băncii Angliei și Băncii Japoniei: neconfirmate din paginile oficiale; a rămas doar ziua.
 - Așteptările pentru Banca Angliei: sursele se contrazic (de la „împărțit egal” la circa 90%); în calendar apare doar decizia.
 - Fluxul de numerar liber al Oracle (−5 mld. $ în trimestru): verificat, dar scos la scurtarea textului, ca termen care cerea explicație.
 - Aurul și nivelurile de decontare pentru WTI: surse secundare contradictorii.
 - Afirmația că marja de 86,25% anunțată de Micron ar fi un prag minim: neconfirmată.
+
+## Newslettere și previzualizări citite ca listă de control (R16)
+
+Citite pe 13 dec. 2026 pentru a vedea ce fapte lipseau din ediție; niciun fapt nu a fost preluat fără rândul lui din tabelul de mai sus.
+
+- Cboe Insights, „AI's Financing Woes Rattle Wall Street” (10 dec.): toate sectoarele în scădere, inflația și Fed „fără surpriză”.
+- Earnings Whispers, prin Finviz (8 dec.): Oracle, consensul și banii după investiții.
+- Que (11 dec.), MLQ (11 dec.), The Company Chronicle (13 dec.), Finimize: calendarul săptămânii, consensul pentru Oracle, mișcarea dedusă din opțiuni.
+- Benzinga prin TradingView, Chip Dispatch (13 dec.): Micron, consensul și opțiunile.
+- TechCrunch, The Next Web, investingLive, Bisnow (10 dec.): Nscale.
+- SiliconANGLE, Stocktwits, investingLive, Finviz (9–10 dec.): Broadcom.
+- Căutate și negăsite: Unhedged (FT), Points of Return (Bloomberg), Axios Markets, raportul săptămânal de fluxuri al BofA. Pagina preia de la ele doar forma (de ce contează, în cifre, ce urmărești, ce ne-ar contrazice), nu conținut.
+
+Verificate și nefolosite din această rundă: Broadcom garantează contracte de închiriere de putere de calcul pentru doi clienți, circa 50 mld. $ la finalul anului fiscal 2027 (Stocktwits); veniturile anualizate ale OpenAI, circa 50 mld. $ la final de noiembrie, cu aproape 20% sub ținta internă (Beinsure, „reportedly”); Nvidia scrie în raportul trimestrial că partenerii ei „au avut și pot avea în continuare întârzieri” la strângerea de capital (TechCrunch); randamentul obligațiunilor CoreWeave, 15% la mijlocul lui octombrie (Bloomberg, 17 oct.; nicio cifră pentru săptămâna aceasta); vânzările cu amănuntul din SUA, miercuri, consens 0,0% (CMC Markets prin MLQ); Banca Angliei, joi; cina Trump–Xi, marți; expirarea trimestrială a opțiunilor, vineri. Pentru Banca Angliei așteptările rămân contradictorii între surse, de aceea pagina numește doar BCE și Banca Japoniei.
 
 ## Temele comparate
 
@@ -66,37 +95,49 @@ A a fost aleasă pentru că explică cea mai mare mișcare a săptămânii, rezu
 
 ## Ce s-a publicat, cuvânt cu cuvânt
 
-De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasul 8). Aceasta e varianta trimisă editorului pe 13 dec. 2026 seara, după ultimul lui feedback.
+De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasul 8). Aceasta e varianta trimisă editorului pe 13 dec. 2026 noaptea, după feedbackul „nu e suficientă informație nouă”.
 
 ### Engleză
 
-- **This week: Oracle and Micron.** They report on Monday and Thursday. If Oracle cuts investment or Micron's profit margin falls below 86%, AI stocks could fall.
+**The Fed raised rates. That is not what sank stocks.**
+
+- **Last week: The Fed and inflation.** The Fed raised its rate to 4.00–4.25%. US inflation: 3.7%. Both as expected.
+- **Last week: Money for AI.** Nscale stopped work on a site for Anthropic, short of financing. Broadcom's AI chip sales more than tripled.
+- **This week: Oracle and Micron.** They report on Monday and Thursday. Analysts expect revenue of $21.3bn and $61.8bn.
+
+**Market Pulse. Every sector fell on Thursday. S&P 500: 9.6% below its record.**
 
 **Is there still money for AI data centres?**
 
-- **Rates did not scare the market.** The Fed's rise was expected; stocks did not move on the day. Over the week the US 10-year interest rate fell from 5.01% to 4.88%.
-- **News about money did.** Also on Wednesday, Nscale stopped work on a data centre for Anthropic until its financing is in place. Thursday was the third-worst day of the year for stocks.
-- **Not everything AI fell.** CoreWeave and Nebius build and rent data centres: they fell 15% and 17%. Micron sells chips: it rose. Our reading: the doubt is about money for building, not about demand for chips.
+- **Rates did not scare the market.** On the day of the Fed's rise, the US 10-year interest rate fell from 5.01% to 4.92%. Thursday's inflation figure was no surprise.
+- **At least $30bn is missing.** Nscale has yet to raise that much to finish the campus. Guarantee talks with Nvidia are dragging on, and Anthropic can drop the contract, worth about $45bn, if Nscale does not deliver.
+- **The market chose; it did not sell everything.** Broadcom rose after raising its 2027 forecast for AI chip sales from $115bn to $125bn. Nvidia, an investor in Nscale, fell; so did CoreWeave and Nebius, which build data centres. Our reading: the doubt is over who pays for the building, not over demand.
 
-- **What it means. For markets.** Expected central bank decisions no longer move prices, and Thursday's and Friday's (ECB, Bank of Japan) are expected. News about money for AI moves them.
-- **What it means. For investors.** On Thursday about 95% of S&P 500 stocks fell: anyone holding just an index fund lost too. Over the week, CoreWeave and Nebius lost about five times as much as the index. What matters is how much AI you hold.
+- **What it means. For markets.** The ECB and the Bank of Japan decide on Thursday and Friday; rises are expected. The test is Oracle, on Monday: last quarter it invested $5bn more than its business brought in. If it cuts investment, the doubt reaches the chip sellers. We are wrong if Oracle and Micron report as expected and AI stocks still fall.
+- **What it means. For investors.** On Thursday a plain index fund lost too: about 95% of S&P 500 stocks fell. After the reports, option prices point to moves of about 14% in Oracle and in Micron. Which kind of AI you hold matters.
 
-- **Investor sentiment. Optimism just before the fall.** In four weeks the share of bearish investors fell from 51% to 36%, even though the Fed was about to raise rates: rates did not scare them. Answers were collected until Wednesday; Thursday's fall only shows in this Thursday's reading.
+- **Investor sentiment. Optimism just before the fall.** The survey closed on Wednesday with bulls above their 37.5% long-run average. Bears had fallen from 51% to 36% in four weeks, even though a rate rise was coming. Thursday's fall only shows in the next reading; the VIX, the cost of protection against falls, did jump on Thursday, from 20.7 to 26.2.
 
 ### Română
 
-- **Săptămâna aceasta: Oracle și Micron.** Raportează luni și joi. Dacă Oracle taie investițiile sau marja de profit a Micron scade sub 86%, acțiunile AI pot scădea.
+**Fed a majorat dobânda. Nu asta a doborât acțiunile.**
+
+- **Săptămâna trecută: Fed și inflația.** Fed a urcat dobânda la 4,00–4,25%. Inflația din SUA: 3,7%. Amândouă, cât se aștepta.
+- **Săptămâna trecută: Banii pentru AI.** Nscale a oprit un șantier pentru Anthropic, din lipsă de finanțare. Vânzările Broadcom de cipuri AI au crescut de peste trei ori.
+- **Săptămâna aceasta: Oracle și Micron.** Raportează luni și joi. Analiștii așteaptă venituri de 21,3 și 61,8 miliarde de dolari.
+
+**Market Pulse. Joi au scăzut toate sectoarele. S&P 500: 9,6% sub record.**
 
 **Mai sunt bani pentru centrele de date AI?**
 
-- **Nu dobânzile au speriat piața.** Majorarea Fed era așteptată; în ziua deciziei, acțiunile nu s-au mișcat. Dobânda SUA pe 10 ani a scăzut pe săptămână de la 5,01% la 4,88%.
-- **A speriat-o o veste despre bani.** Tot miercuri, Nscale a oprit un centru de date pentru Anthropic până se asigură finanțarea. Joi a fost a treia cea mai slabă zi a anului pentru acțiuni.
-- **Nu a căzut tot ce înseamnă AI.** CoreWeave și Nebius construiesc și închiriază centre de date: au scăzut cu 15% și 17%. Micron vinde cipuri: a urcat. Citim asta așa: îndoiala e la banii pentru construcție, nu la cererea de cipuri.
+- **Nu dobânzile au speriat piața.** În ziua majorării Fed, dobânda SUA pe 10 ani a scăzut de la 5,01% la 4,92%. Nici inflația de joi nu a surprins.
+- **Lipsesc cel puțin 30 de miliarde de dolari.** Atât are Nscale de strâns ca să termine campusul. Garanțiile negociate cu Nvidia întârzie, iar Anthropic poate renunța la contractul de circa 45 de miliarde dacă Nscale nu livrează.
+- **Piața a ales, nu a vândut tot.** Broadcom a urcat după ce și-a ridicat estimarea vânzărilor de cipuri AI pentru 2027, de la 115 la 125 de miliarde de dolari. Au căzut Nvidia, investitor în Nscale, și CoreWeave și Nebius, care construiesc centre de date. Lectura noastră: îndoiala e la cine plătește construcția, nu la cerere.
 
-- **Ce înseamnă. Pentru piețe.** Deciziile așteptate ale băncilor centrale nu mai mișcă prețurile, iar cele de joi și vineri (BCE, Banca Japoniei) sunt așteptate. Le mișcă știrile despre banii pentru AI.
-- **Ce înseamnă. Pentru investitor.** Joi au scăzut circa 95% din acțiunile din S&P 500: a pierdut și cine are doar un fond pe indice. Pe săptămână, CoreWeave și Nebius au pierdut de circa cinci ori mai mult decât indicele. Contează cât AI ai în portofoliu.
+- **Ce înseamnă. Pentru piețe.** BCE și Banca Japoniei decid joi și vineri; majorările sunt așteptate. Testul e Oracle, luni: trimestrul trecut a investit cu 5 miliarde de dolari mai mult decât i-a adus activitatea. Dacă reduce investițiile, îndoiala ajunge la vânzătorii de cipuri. Ne înșelăm dacă Oracle și Micron raportează cât se așteaptă, iar acțiunile AI tot scad.
+- **Ce înseamnă. Pentru investitor.** Joi a pierdut și cine are doar un fond pe indice: au scăzut circa 95% din acțiunile din S&P 500. După rapoarte, opțiunile arată mișcări așteptate de circa 14% la Oracle și la Micron. Contează ce fel de AI deții.
 
-- **Sentimentul investitorilor. Optimism chiar înaintea căderii.** În patru săptămâni, pesimiștii au scăzut de la 51% la 36%, deși Fed urma să majoreze dobânda: dobânzile nu i-au speriat. Răspunsurile au fost strânse până miercuri; căderea de joi apare abia în cifra de joia aceasta.
+- **Sentimentul investitorilor. Optimism chiar înaintea căderii.** Sondajul s-a închis miercuri, cu optimiștii peste media istorică de 37,5%. În patru săptămâni, pesimiștii scăzuseră de la 51% la 36%, deși Fed urma să majoreze dobânda. Căderea de joi apare abia în cifra viitoare; VIX, costul protecției împotriva scăderilor, a urcat însă joi de la 20,7 la 26,2.
 
 Raportările sunt „după închiderea bursei americane” (16:00 la New York, 23:00 în România), fără oră exactă anunțată; pe pagină apare doar ziua.
 

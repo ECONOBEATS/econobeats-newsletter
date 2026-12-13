@@ -57,6 +57,16 @@ La varianta cu teme pe carduri, tot pe 13 dec. 2026: „ce nu ai inclus până a
 | cardul din dreapta: raționamentul care susține ideea și graficele | trei argumente, fiecare cu dovada lui | 4. Analiza | aplicat, R13 |
 | loc săptămânal pentru indicatorul de sentiment, cu legătura neevidentă cu partea economică | blocul „Sentimentul investitorilor” (sondajul AAII) și un paragraf | 1. Research, 4. Analiza | aplicat, R14; indicatorul ales de mine, de confirmat |
 
+La varianta cu raționament și sentiment, tot pe 13 dec. 2026: „mi se pare că nu e suficientă informație nouă și de calitate în acest newsletter, încearcă să te mai inspiri și din alte newslettere”. Apoi, în timp ce lucram: „marginile fă-le mai mici ca să ai mai mult spațiu pentru conținut, diferența dintre carduri și partea albă mai mică” și „de ce văd preview cu roz?”.
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| nu e suficientă informație nouă și de calitate | repetările scoase; fapte noi, verificate, în fiecare bloc (lista în `CHANGELOG.md`, R16); al doilea grafic cu șapte nume | 1. Research, 4. Analiza, 5. Redactarea | aplicat, R16 |
+| inspiră-te din alte newslettere | previzualizările săptămânii citite ca listă de control: consensul, ce a estimat compania, mișcarea dedusă din opțiuni, ce ar contrazice ideea | 1. Research | aplicat, R16 |
+| margini mai mici, mai mult spațiu pentru conținut | 9 mm lateral în loc de 13; coloane de 93 mm | 7. Producția | aplicat, R17 |
+| diferența dintre carduri și partea albă mai mică | 4,5 mm sub cardurile de sticlă în loc de 8 | 7. Producția | aplicat, R17; interpretarea mea |
+| „de ce văd preview cu roz?” | în PDF și în imaginea de previzualizare nu există roz (verificat pe ambele limbi); nu știu ce fereastră privea | — | întrebat, fără răspuns încă |
+
 ### Cititori
 
 Niciun feedback: ediția nu a fost încă trimisă.
@@ -69,12 +79,15 @@ Nu există: ediția nu a fost încă trimisă.
 
 - Atribuirea scăderii de joi rămâne parțială: pauza Nscale a fost anunțată miercuri, vânzările au început joi dimineață și au cuprins aproape toate acțiunile (circa 95% din S&P 500, după AP). După scoaterea casetei „Ce nu putem spune sigur”, pagina spune ordinea evenimentelor și cine a scăzut mai mult, iar titlul spune doar că nu Fed a fost cauza (acțiunile nu s-au mișcat în ziua deciziei, iar dobânda pe 10 ani a scăzut). Cititorul va înțelege totuși că pauza Nscale e cauza: e riscul acestei forme scurte, de urmărit la reacțiile cititorilor.
 - Primele două variante au fost respinse pentru același motiv de fond: am adăugat (casete, cifre, rezerve, explicații) în loc să aleg. De urmărit la ediția următoare dacă prima variantă trece fără tăieri; dacă nu, limita de cuvinte coboară din nou.
-- Graficul pe săptămână arată că Oracle (−0,4%) și Micron (+4,1%) nu au scăzut odată cu CoreWeave și Nebius. Le-am lăsat în grafic, pentru că sunt companiile temei; cititorul vede astfel că vânzările au fost concentrate la cei care construiesc și închiriază centre de date, nu la toți furnizorii AI. Textul nu comentează diferența; de văzut dacă cititorii o întreabă.
-- Fără cardurile cu cifre, scăderea petrolului (−9,4%) și a dobânzii pe 10 ani nu mai apar nicăieri pe pagină, deși au fost mișcări mari ale săptămânii. E o alegere a editorului („temele discutate în newsletter”); de urmărit dacă lipsesc cititorilor.
+- Graficul pe săptămână arată că Oracle (−0,4%) și Micron (+4,1%) nu au scăzut odată cu CoreWeave și Nebius. Le-am lăsat în grafic, pentru că sunt companiile temei; cititorul vede astfel că vânzările au fost concentrate la cei care construiesc și închiriază centre de date, nu la toți furnizorii AI. De la R16, graficul are și Broadcom și Nvidia, iar al treilea argument comentează diferența.
+- Fără cardurile cu cifre, scăderea petrolului (−9,4%) nu mai apare nicăieri pe pagină, deși a fost o mișcare mare a săptămânii (dobânda pe 10 ani a revenit, ca argument). E o alegere a editorului („temele discutate în newsletter”); de urmărit dacă lipsesc cititorilor.
 - Am ales sondajul AAII ca indicator de sentiment fără să-l întreb pe editor care indicator îl vrea. Alternative verificate în aceeași seară: indicele Fear & Greed al CNN (nu am găsit valoarea de vineri la sursă) și VIX (îl avem în date: 20,7 în ziua deciziei Fed, 26,2 joi, 23,3 vineri), care măsoară însă prețul protecției, nu părerea investitorilor.
 - Sondajul AAII s-a încheiat miercuri, înainte de căderea de joi. Paragraful spune asta; riscul e ca cititorul să citească bara ca pe starea de azi.
-- „Ne înșelăm dacă…” (ce ar contrazice teza) a ieșit de pe pagină odată cu mutarea raportărilor din cardul negru. A rămas doar condiția din cardul „Săptămâna aceasta”. Brieful cere să spunem ce ar contrazice teza: de repus dacă editorul e de acord cu un rând în plus.
-- Ediția are acum 387 de cuvinte în engleză și 388 în română, aproape de limita de 400, după ce editorul ceruse mai puțin text. Adaosurile sunt cele cerute de el (implicația, raționamentul, sentimentul); de urmărit dacă pagina i se pare din nou încărcată.
+- Ediția are acum 449 de cuvinte în engleză și 446 în română, după ce limita a urcat la 450 (R16). Editorul a cerut întâi mai puțin text, apoi mai multă informație: am scos repetările și am pus fapte în locul lor, dar pagina e mai plină decât cea pe care o acceptase. De urmărit dacă i se pare din nou încărcată.
+- Mișcările deduse din opțiuni („circa 14%” la Oracle și la Micron) au câte o singură sursă secundară (Que pentru Oracle, Chip Dispatch pentru Micron: 13,54%). Le-am publicat cu „circa”; nu le-am putut verifica într-un lanț de opțiuni.
+- „Lipsesc cel puțin 30 de miliarde de dolari” vine din Bloomberg (documentele de listare ale Nscale), citit prin două publicații care îl citează, nu direct.
+- Broadcom garantează contracte de închiriere de putere de calcul pentru doi clienți (circa 50 mld. $ la finalul anului fiscal 2027, după Stocktwits). Faptul nuanțează ideea „îndoiala e la cine plătește construcția”: și un vânzător de cipuri poartă o parte din risc. Nu a intrat pe pagină; e în `sources.md`.
+- „Ne înșelăm dacă…” a revenit pe pagină, la finalul paragrafului „Pentru piețe”.
 - Cele două limbi au acum aceeași mărime de literă; reducerea de 3% a textului în română a dispărut odată cu scurtarea.
 - Cifrele Oracle și Micron vin din copii ale comunicatelor de presă, nu direct de pe site-urile companiilor. De verificat la sursă la ediția următoare care le folosește.
 
