@@ -63,9 +63,22 @@
         <div class="sec">Theme of the Week</div>
         <h2>{{ c.theme.question }}</h2>
       </div>
+      {% if c.theme.context %}
+      <div class="why">
+        <p><b>{{ c.theme.context[0] }}</b> {{ c.theme.context[1] }}</p>
+      </div>
+      {% endif %}
+      {% if c.theme.sides %}
+      <div class="why sides">
+        <div class="sec">{{ c.theme.sides_label }}</div>
+        {% for s in c.theme.sides %}<p class="{{ s.side }}"><b>{{ s.lead }}</b> {{ s.text }}</p>{% endfor %}
+      </div>
+      {% endif %}
+      {% if c.theme.reasons %}
       <div class="why">
         {% for w in c.theme.reasons %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
       </div>
+      {% endif %}
       <div class="why">
         <div class="sec">{{ c.theme.means_label }}</div>
         {% for w in c.theme.means %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}

@@ -31,31 +31,34 @@
  },
  "theme": {
   "question": "Is there still money for AI data centres?",
-  "reasons": [
-   [
-    "At least $30bn is missing.",
-    "Nscale has yet to raise that much to finish the campus. Guarantee talks with Nvidia are dragging on, and Anthropic can drop the contract, worth about $45bn, if Nscale does not deliver."
-   ],
-   [
-    "It is not a one-off.",
-    "Nvidia's quarterly report says its partners “have experienced, and may continue to experience, delays” in raising capital."
-   ],
-   [
-    "The market chose; it did not sell everything.",
-    "Broadcom rose {avgo_w_abs} after raising its 2027 forecast for AI chip sales from $115bn to $125bn. Nvidia, an investor in Nscale, fell {nvda_w_abs}; CoreWeave and Nebius, which build data centres, fell {crwv_w_abs} and {nbis_w_abs}."
-   ]
+  "context": [
+   "AI is carrying the economy.",
+   "Amazon, Alphabet, Microsoft and Meta have guided to about $730bn of investment in 2026. By mid-year, about a third of US economic growth came from technology investment, ING estimates."
   ],
-  "means_label": "What it means",
+  "sides_label": "Bulls vs Bears",
+  "sides": [
+   {
+    "side": "bull",
+    "lead": "Bulls: the demand is real.",
+    "text": "Broadcom raised its 2027 forecast for AI chip sales from $115bn to $125bn and rose {avgo_w_abs}. Alphabet and Amazon say they will invest more in 2027."
+   },
+   {
+    "side": "bear",
+    "lead": "Bears: the money is not keeping up.",
+    "text": "Nscale still has to raise at least $30bn. Nvidia's quarterly report warns that its partners “have experienced, and may continue to experience, delays” in raising capital. Nvidia lost {nvda_w_abs}, CoreWeave {crwv_w_abs}, Nebius {nbis_w_abs}."
+   }
+  ],
   "means": [
    [
     "For markets.",
-    "The ECB and the Bank of Japan decide on Thursday and Friday; rises are expected. The test is Oracle, on Monday: last quarter it invested $5bn more than its business brought in. If it cuts investment, the doubt reaches the chip sellers. We are wrong if Oracle and Micron report as expected and AI stocks still fall."
+    "The test is Oracle, on Monday: last quarter it invested $5bn more than its business brought in. If it cuts investment, the doubt reaches the chip sellers. The ECB and the Bank of Japan decide on Thursday and Friday; rises are expected. We are wrong if Oracle and Micron report as expected and AI stocks still fall."
    ],
    [
     "For investors.",
-    "On Thursday a plain index fund lost too: about 95% of S&amp;P 500 stocks fell. After the reports, option prices point to moves of about 14% in Oracle and in Micron."
+    "An S&amp;P 500 fund means 31% in seven big technology companies; yet on Thursday about 95% of the index's stocks fell."
    ]
-  ]
+  ],
+  "means_label": "What it means"
  },
  "cta": {
   "title": "On the EconoBeats platform",
@@ -63,7 +66,7 @@
   "button": "Explore the platform"
  },
  "footer": {
-  "note": "Prices to Friday 11 December 2026. Sources: Federal Reserve, BLS, Yahoo Finance, Cboe, CFTC, AAII, Bloomberg, Reuters, company reports. Not investment advice."
+  "note": "Prices to Friday 11 December 2026. Sources: Fed, BLS, Yahoo Finance, Cboe, CFTC, AAII, ING, State Street, Bloomberg, Reuters, companies. Not investment advice."
  },
  "layout": {
   "chart_height": 255

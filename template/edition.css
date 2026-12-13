@@ -83,6 +83,12 @@ figcaption { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
 .why p + p { margin-top: 2.6mm; }
 .why .sec { margin-bottom: 2.8mm; }
 .why b { color: var(--acc); }
+/* Bulls vs Bears: the two sides one under the other, each named in words and marked by a small arrow (up, blue; down, orange) */
+.sides p b::before { content: ""; display: inline-block; width: 0; height: 0; margin-right: 1.5mm;
+  border-left: 1.15mm solid transparent; border-right: 1.15mm solid transparent; }
+.sides p.bull b { color: var(--blue-d); }
+.sides p.bull b::before { border-bottom: 1.9mm solid currentColor; }
+.sides p.bear b::before { border-top: 1.9mm solid currentColor; }
 
 /* investor sentiment: the same slot every week; the EconoBeats Sentiment Index (.si), or a survey bar split in three (.meter) */
 .sent .meter { margin-top: 2.6mm; display: flex; gap: .6mm; }

@@ -31,31 +31,34 @@
  },
  "theme": {
   "question": "Mai sunt bani pentru centrele de date AI?",
-  "reasons": [
-   [
-    "Lipsesc cel puțin 30 de miliarde de dolari.",
-    "Atât are Nscale de strâns pentru campus. Garanțiile negociate cu Nvidia întârzie, iar Anthropic poate renunța la contractul de circa 45 de miliarde dacă Nscale nu livrează."
-   ],
-   [
-    "Nu e un caz izolat.",
-    "Nvidia scrie în raportul trimestrial că partenerii ei „au avut și pot avea în continuare întârzieri” la strângerea de capital."
-   ],
-   [
-    "Piața a ales, nu a vândut tot.",
-    "Broadcom a urcat cu {avgo_w_abs} după ce și-a ridicat estimarea vânzărilor de cipuri AI pentru 2027, de la 115 la 125 de miliarde de dolari. Nvidia, investitor în Nscale, a scăzut cu {nvda_w_abs}; constructorii de centre de date CoreWeave și Nebius, cu {crwv_w_abs} și {nbis_w_abs}."
-   ]
+  "context": [
+   "AI duce economia în spate.",
+   "Amazon, Alphabet, Microsoft și Meta și-au anunțat pentru 2026 investiții de circa 730 de miliarde de dolari. La jumătatea anului, circa o treime din creșterea economiei SUA venea din investițiile în tehnologie, calculează ING."
   ],
-  "means_label": "Ce înseamnă",
+  "sides_label": "Bulls vs Bears",
+  "sides": [
+   {
+    "side": "bull",
+    "lead": "Optimiștii: cererea e reală.",
+    "text": "Broadcom și-a ridicat estimarea vânzărilor de cipuri AI pentru 2027 de la 115 la 125 de miliarde de dolari și a urcat cu {avgo_w_abs}. Alphabet și Amazon anunță mai mult pentru 2027."
+   },
+   {
+    "side": "bear",
+    "lead": "Pesimiștii: banii nu țin pasul.",
+    "text": "Nscale mai are de strâns cel puțin 30 de miliarde de dolari. Nvidia avertizează în raportul trimestrial că partenerii ei „au avut și pot avea în continuare întârzieri” la strângerea de capital. Nvidia a pierdut {nvda_w_abs}, CoreWeave {crwv_w_abs}, Nebius {nbis_w_abs}."
+   }
+  ],
   "means": [
    [
     "Pentru piețe.",
-    "BCE și Banca Japoniei decid joi și vineri; majorările sunt așteptate. Testul e Oracle, luni: trimestrul trecut a investit cu 5 miliarde de dolari mai mult decât i-a adus activitatea. Dacă reduce investițiile, îndoiala ajunge la vânzătorii de cipuri. Ne înșelăm dacă Oracle și Micron raportează cât se așteaptă, iar acțiunile AI tot scad."
+    "Testul e Oracle, luni: trimestrul trecut a investit cu 5 miliarde de dolari mai mult decât i-a adus activitatea. Dacă reduce investițiile, îndoiala ajunge la vânzătorii de cipuri. Joi și vineri decid BCE și Banca Japoniei; majorările sunt așteptate. Ne înșelăm dacă Oracle și Micron raportează cât se așteaptă, iar acțiunile AI tot scad."
    ],
    [
     "Pentru investitor.",
-    "Joi a pierdut și cine are doar un fond pe indice: au scăzut circa 95% din acțiunile S&amp;P 500. După rapoarte, opțiunile arată mișcări așteptate de circa 14% la Oracle și Micron."
+    "Un fond pe S&amp;P 500 înseamnă 31% în șapte mari companii de tehnologie; joi au scăzut însă circa 95% din acțiunile indicelui."
    ]
-  ]
+  ],
+  "means_label": "Ce înseamnă"
  },
  "cta": {
   "title": "Pe platforma EconoBeats",
@@ -63,7 +66,7 @@
   "button": "Explorează platforma"
  },
  "footer": {
-  "note": "Prețuri la 11 decembrie 2026. Surse: Fed, BLS, Yahoo Finance, Cboe, CFTC, AAII, Bloomberg, Reuters, rapoartele companiilor. Nu este consultanță de investiții."
+  "note": "Prețuri la 11 decembrie 2026. Surse: Fed, BLS, Yahoo Finance, Cboe, CFTC, AAII, ING, State Street, Bloomberg, Reuters, companii. Nu este consultanță de investiții."
  },
  "layout": {
   "chart_height": 255

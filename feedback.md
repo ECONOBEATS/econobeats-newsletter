@@ -121,6 +121,13 @@ Apoi: „fa un indicator proprietar care sa fie foarte explicativ, poti folosi s
 | sub grafice doar sursa, foarte mică | „Sursa: Yahoo Finance.” și „Sursa: EconoBeats.”, la 7 pt | 7. Producția | aplicat, R23 |
 | „pune 5/100 direct” | scorul e scris „33/100” (cifra s-a schimbat odată cu metoda) | 7. Producția | aplicat, R23 |
 
+Apoi: „poti face o sectiune de bulls vs bears says. in a supimenta ceea ce vrei sa spui aici despre AI, este firesc sa spui cat de importanta e cresterea AI in ziua de azi cum a dus economia in carca si sa fie si cu facts”
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| o secțiune „Bulls vs Bears” | în cardul temei, sub capsula „Bulls vs Bears”: ce spun optimiștii (cererea e reală) și ce spun pesimiștii (banii nu țin pasul), fiecare cu faptele lui; a luat locul celor trei argumente, din care a păstrat faptele | 4. Analiza, 5. Redactarea, 7. Producția | aplicat, R24; de confirmat forma |
+| cât de importantă e creșterea AI, cum a dus economia în cârcă, cu fapte | paragraful de sub întrebare: investițiile anunțate pentru 2026 de Amazon, Alphabet, Microsoft și Meta (circa 730 mld. $) și partea din creșterea economiei SUA care vine din investițiile în tehnologie (circa o treime, ING); la „Pentru investitor”: 31% dintr-un fond pe S&P 500 sunt șapte companii | 1. Research, 4. Analiza | aplicat, R24 |
+
 ### Cititori
 
 Niciun feedback: ediția nu a fost încă trimisă.
@@ -153,6 +160,11 @@ Nu există: ediția nu a fost încă trimisă.
 - Indicele nu are un istoric publicat: e calculat acum, pe date trecute. Minimul din 20 noiembrie și maximul din august sunt recalculări, nu citiri publicate la vremea lor.
 - Cele cinci nume de pe pagină („Trend”, „VIX”, „Sectoare”, „Refugiu”, „Credit”) se înțeleg doar cu legenda de dedesubt. De urmărit dacă editorul sau cititorii întreabă ce înseamnă.
 - „Aceeași teamă, a doua oară: banii pentru construcția AI” e interpretarea noastră, acum fără etichetă pe pagină (cererea editorului); e notată ca interpretare în `sources.md`.
+- „AI duce economia în spate” e formularea mea pentru „a dus economia în cârcă”. Cifra de pe pagină („circa o treime din creșterea economiei SUA”, ING, date la trimestrul al doilea) e una dintre mai multe estimări: de la o cincime (J.P. Morgan) la două treimi (Apollo), după ce se numără și dacă se scad importurile de echipamente. Am ales-o pe cea citită direct la sursă, care scade importurile și e confirmată de un al doilea calcul (Atlas Analytics, 36,6% în trimestrul al treilea). Pe pagină nu e loc pentru interval; e în `sources.md`.
+- „Circa 730 de miliarde de dolari” adună estimările celor patru companii, care nu folosesc aceeași definiție (Microsoft și Meta includ leasingul financiar). Citit din două tabele care urmăresc rapoartele (Yield Theory, Luminix), nu din comunicatele companiilor.
+- Ca să încapă secțiunea nouă au ieșit de pe pagină: mișcarea dedusă din opțiuni („circa 14%”, câte o singură sursă secundară), clauza despre contractul Anthropic de circa 45 de miliarde și propoziția „Piața a ales, nu a vândut tot”. Editorul nu a cerut scoaterea lor; de spus la livrare.
+- Începutul „Optimiștii” e albastru, cu săgeată în sus; „Pesimiștii”, portocaliu, cu săgeată în jos. E o abatere de la „începuturile de paragraf din cardul negru sunt portocalii” (R15), făcută ca cele două părți să se deosebească dintr-o privire; cuvintele le numesc oricum.
+- Ponderea de 31% e la 10 decembrie, înaintea căderii de joi; la mijlocul lui octombrie era aproape 35% (SimianX, din același fișier al fondului). Nvidia a pierdut 43% între 14 octombrie și 10 decembrie (din datele noastre), de aici diferența.
 
 ### De comparat după 18 decembrie
 
