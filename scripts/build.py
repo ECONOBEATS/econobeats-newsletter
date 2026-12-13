@@ -173,8 +173,65 @@ def rows_svg(vals, labels, lang, caption, width_mm, theme, dark=()):
     return "\n".join(o)
 
 
+MONTHS = {"ro": ["ian.", "feb.", "mar.", "apr.", "mai", "iun.", "iul.", "aug.", "sept.", "oct.", "nov.", "dec."],
+          "en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]}
+
+
+def line_svg(dates, closes, week_from, lang, caption, width_mm, height, theme, high_word):
+    """One line of daily closes. The highest close and the last close are named on the chart; the part of the
+    line from `week_from` (the close the week is measured from) to the end is orange. Months along the bottom.
+    Text is drawn at the page's text size (--sm, 9.6 pt) for a figure `width_mm` wide."""
+    W, H, n = 660, int(height), len(closes)
+    fs = round(9.6 * W / (width_mm / 25.4 * 72), 1)
+    left, right = 4, 5 * fs * .6 + 22                     # room on the right for the last close, e.g. 7,066
+    top, bottom = fs + 22, H - (fs + 16)                  # room above for the name of the high, below for the months
+    lo, hi = min(closes), max(closes)
+    x = lambda i: left + i / (n - 1) * (W - left - right)
+    y = lambda v: top + (hi - v) / (hi - lo) * (bottom - top - 8)
+    pts = [(x(i), y(v)) for i, v in enumerate(closes)]
+    path = lambda pp: "M" + " L".join(f"{a:.1f},{b:.1f}" for a, b in pp)
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{caption}" '
+         f'font-family="Geist, Arial, sans-serif">']
+    o.append(f'<line x1="0" y1="{bottom:.1f}" x2="{W - right:.1f}" y2="{bottom:.1f}" stroke="{theme["zero"]}" stroke-width="1.5"/>')
+    seen = set()
+    for i, d in enumerate(dates):                         # a month's name where the month starts
+        m = d[:7]
+        if m in seen:
+            continue
+        seen.add(m)
+        if i == 0 and int(d[8:]) > 10:                    # the window starts late in a month: no room for its name
+            continue
+        o.append(f'<text x="{x(i):.1f}" y="{H - 6}" font-size="{fs}" fill="{theme["ink2"]}">{MONTHS[lang][int(d[5:7]) - 1]}</text>')
+    k = dates.index(week_from)
+    stroke = 'fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"'
+    o.append(f'<path d="{path(pts[:k + 1])}" stroke="{theme["bar"]}" {stroke}/>')
+    o.append(f'<path d="{path(pts[k:])}" stroke="{ACC}" {stroke}/>')
+    ih = closes.index(hi)                                 # the high: a dot and its name above it
+    hx, hy = pts[ih]
+    o.append(f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="6.5" fill="{theme["ink"]}" stroke="#fff" stroke-width="3"/>')
+    o.append(f'<text x="{hx:.1f}" y="{hy - 14:.1f}" text-anchor="middle" font-size="{fs}" fill="{theme["ink"]}">'
+             f'{high_word} <tspan font-weight="600">{fmt(hi, 0, lang)}</tspan></text>')
+    ex, ey = pts[-1]                                      # the last close: an orange dot and the level beside it
+    o.append(f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="6.5" fill="{ACC}" stroke="#fff" stroke-width="3"/>')
+    o.append(f'<text x="{ex + 13:.1f}" y="{ey + fs * .35:.1f}" font-size="{fs}" font-weight="600" fill="{theme["ink"]}">{fmt(closes[-1], 0, lang)}</text>')
+    o.append("</svg>")
+    return "\n".join(o)
+
+
+def index_chart(edition_dir, numbers, c, lang):
+    """Market Pulse: the S&P 500's daily closes over the last months, the week the edition is about in orange."""
+    ch = c["chart"]
+    end = dt.date.fromisoformat(numbers["week_end_close"])
+    start = (end - dt.timedelta(days=round(30.5 * ch.get("months", 6)))).isoformat()
+    rows = [(r["date"], float(r["close"])) for r in csv.DictReader(open(os.path.join(edition_dir, "data", "daily.csv")))
+            if r["symbol"] == "^GSPC" and start <= r["date"] <= end.isoformat()]
+    return line_svg([d for d, _ in rows], [v for _, v in rows], numbers["week_start_close"], lang, ch["caption"], COL_MM,
+                    c.get("layout", {}).get("chart_height", 300), LIGHT, ch["high_word"])
+
+
 def days_chart(numbers, c, lang):
-    """Market Pulse: the S&P 500's change on each day of the week; the day the edition is about is orange."""
+    """The S&P 500's change on each day of the week; the day the edition is about is orange.
+    Used when the content's chart has no "kind": "line" (the edition then shows the days, not the months)."""
     fri = dt.date.fromisoformat(numbers["week_end_close"])
     days = [(fri - dt.timedelta(days=4 - i)).isoformat() for i in range(5)]
     vals = [numbers["assets"]["^GSPC"]["days"][d]["pct"] for d in days]
@@ -208,7 +265,7 @@ def build(edition_dir, lang):
     os.makedirs(out_dir, exist_ok=True)
     rel = os.path.relpath(ROOT, out_dir)
     html = env.get_template("edition.html.j2").render(
-        lang=lang, c=c, chart_svg=days_chart(numbers, c, lang), week_svg=week_chart(numbers, c, lang), sent=numbers["sentiment"],
+        lang=lang, c=c, chart_svg=(index_chart(edition_dir, numbers, c, lang) if c["chart"].get("kind") == "line" else days_chart(numbers, c, lang)), week_svg=week_chart(numbers, c, lang), sent=numbers["sentiment"],
         css_href=f"{rel}/template/edition.css", logo_href=f"{rel}/brand/logo.png")
     # the stylesheet resolves fonts relative to itself (../brand/fonts)
     html_path = os.path.join(out_dir, f"market-outlook-{date}-{lang}.html")

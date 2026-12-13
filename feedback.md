@@ -85,6 +85,12 @@ Apoi, despre titlul din „Market Pulse”: „ce vrei să spui cu «below its r
 |---|---|---|---|
 | „below its record” / „sub record” nu se înțelege | titlul spune acum față de ce: „S&P 500 e cu 9,6% sub maximul din octombrie” (închiderea-record din 6 oct. 2026: 7.818,93) | 5. Redactarea (R2: afirmații clare, fără prescurtări de sens) | aplicat |
 
+Apoi: „pentru S&P 500 pune grafic serie de timp”.
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| S&P 500 ca serie de timp | linia închiderilor zilnice pe șase luni, cu maximul din octombrie și ultima închidere numite, săptămâna trecută în portocaliu; barele pe zile au ieșit | 3. Prelucrarea datelor | aplicat, R20; perioada aleasă de mine |
+
 ### Cititori
 
 Niciun feedback: ediția nu a fost încă trimisă.

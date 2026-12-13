@@ -44,6 +44,7 @@ Cifrele de piață vin din `data/` (descărcate cu `scripts/fetch_data.py`) și 
 | S&P 500 față de record | 9,6% sub închiderea-record din 6 oct. 2026 (7.818,93) | `numbers.json` | da, recalculat |
 | Dobânda SUA pe 10 ani în ziua deciziei Fed | 5,01% (marți) → 4,92% (miercuri) | Trezoreria SUA | da |
 | VIX | 20,7 (miercuri) → 26,2 (joi) | Yahoo Finance (^VIX) | da |
+| S&P 500, graficul seriei de timp | închiderile zilnice din 11 iunie până în 11 decembrie 2026; maximul perioadei: 7.818,93 (6 oct.), care e și închiderea-record; ultima închidere: 7.066,17 | Yahoo Finance (^GSPC), `data/daily.csv` | da |
 | Optimiștii față de media istorică | 41,5% față de 37,5% | tabelul AAII | da |
 | Oracle: consensul pentru trimestru | venituri circa 21,3 mld. $ (+32–33%) | Earnings Whispers prin Finviz (21,31); TipRanks prin Que (21,32); Financial Modeling Prep (21,30) | consens, trei surse secundare |
 | Oracle: bani după investiții, trimestrul trecut | −5 mld. $ (investiții de circa 28 mld. $) | comunicatul Oracle (copie de agenție), Earnings Whispers | da, două surse; pe pagină: „a investit cu 5 miliarde de dolari mai mult decât i-a adus activitatea” |
@@ -109,7 +110,7 @@ De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasu
 
 **Is there still money for AI data centres?**
 
-- **Rates did not scare the market.** On the day of the Fed's rise, the US 10-year interest rate fell from 5.01% to 4.92%. Thursday's inflation figure was no surprise.
+- **Rates did not scare the market.** On Fed day, stocks stood still and the US 10-year interest rate fell from 5.01% to 4.92%. On Thursday inflation matched forecasts and the S&P 500 lost 2.9%.
 - **At least $30bn is missing.** Nscale has yet to raise that much to finish the campus. Guarantee talks with Nvidia are dragging on, and Anthropic can drop the contract, worth about $45bn, if Nscale does not deliver.
 - **The market chose; it did not sell everything.** Broadcom rose after raising its 2027 forecast for AI chip sales from $115bn to $125bn. Nvidia, an investor in Nscale, fell; so did CoreWeave and Nebius, which build data centres. Our reading: the doubt is over who pays for the building, not over demand.
 
@@ -130,7 +131,7 @@ De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasu
 
 **Mai sunt bani pentru centrele de date AI?**
 
-- **Nu dobânzile au speriat piața.** În ziua majorării Fed, dobânda SUA pe 10 ani a scăzut de la 5,01% la 4,92%. Nici inflația de joi nu a surprins.
+- **Nu dobânzile au speriat piața.** În ziua majorării Fed, acțiunile au stat pe loc, iar dobânda SUA pe 10 ani a scăzut de la 5,01% la 4,92%. Joi, inflația a ieșit cât se aștepta, iar S&P 500 a pierdut 2,9%.
 - **Lipsesc cel puțin 30 de miliarde de dolari.** Atât are Nscale de strâns ca să termine campusul. Garanțiile negociate cu Nvidia întârzie, iar Anthropic poate renunța la contractul de circa 45 de miliarde dacă Nscale nu livrează.
 - **Piața a ales, nu a vândut tot.** Broadcom a urcat după ce și-a ridicat estimarea vânzărilor de cipuri AI pentru 2027, de la 115 la 125 de miliarde de dolari. Au căzut Nvidia, investitor în Nscale, și CoreWeave și Nebius, care construiesc centre de date. Lectura noastră: îndoiala e la cine plătește construcția, nu la cerere.
 

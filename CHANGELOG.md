@@ -4,6 +4,13 @@ Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la e
 
 ## 2026-12-13, noaptea (ediția din 14 decembrie 2026, varianta cu informație nouă)
 
+### R20. S&P 500 ca serie de timp
+- **Motiv:** feedbackul editorului (Robert, 13 dec. 2026): „pentru S&P 500 pune grafic serie de timp”, după ce întrebase ce înseamnă „below its record” din titlul de deasupra graficului.
+- **Schimbare:** `line_svg()` și `index_chart()` în `scripts/build.py` (închiderile zilnice din `data/daily.csv`, șase luni; maximul și ultima închidere numite pe grafic; săptămâna ediției în portocaliu); `"kind": "line"` în `content.*.json`. Barele pe zile (`days_chart()`) rămân în script pentru o ediție care are nevoie de ele. Titlul spune „sub maximul din octombrie”. Cifra de joi (−2,9%) și ziua fără mișcare a deciziei Fed au trecut în primul argument. Pasul 3 din `WORKFLOW.md`.
+- **Criteriu de reușită:** cititorul vede pe grafic de unde vine „9,6% sub maxim” fără să citească textul; editorul nu cere înapoi barele pe zile.
+- **Verificare la ediția următoare:** de făcut.
+- **Neconfirmat:** perioada de șase luni e alegerea mea (arată maximul din octombrie, căderea din noiembrie și săptămâna trecută); editorul nu a spus ce perioadă vrea.
+
 ### R19. Cardul negru fără albastru în colțul din dreapta sus
 - **Motiv:** feedbackul editorului (Robert, 13 dec. 2026): „cardul negru din mijloc dreapta: scoate albastrul din colțul dreapta sus”. La „scoate nuanța din colțul de sus stânga al cardului negru” păstrasem lumina din dreapta sus, ca interpretare a mea; nu o voia nici pe aceea.
 - **Schimbare:** `.card::before` în `template/edition.css` are doar lumina de la mijlocul marginii stângi în jos; pasul 7 din `WORKFLOW.md`.

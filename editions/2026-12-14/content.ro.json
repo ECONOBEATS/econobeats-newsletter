@@ -20,32 +20,17 @@
   "title": "Joi au scăzut toate sectoarele. S&amp;P 500 e cu {spx_dd_abs} sub maximul din octombrie."
  },
  "chart": {
-  "caption": "S&amp;P 500, variația din fiecare zi, 7–11 decembrie 2026. Sursa: Yahoo Finance.",
-  "day_labels": [
-   "Luni",
-   "Marți",
-   "Miercuri",
-   "Joi",
-   "Vineri"
-  ],
-  "highlight": 3,
-  "notes": [
-   {
-    "day": 2,
-    "text": "Fed urcă|dobânda"
-   },
-   {
-    "day": 3,
-    "text": "Inflație|3,7%"
-   }
-  ]
+  "kind": "line",
+  "months": 6,
+  "high_word": "Maxim",
+  "caption": "S&amp;P 500, închideri zilnice, iunie–decembrie 2026. Portocaliu: săptămâna 7–11 decembrie. Sursa: Yahoo Finance."
  },
  "theme": {
   "question": "Mai sunt bani pentru centrele de date AI?",
   "reasons": [
    [
     "Nu dobânzile au speriat piața.",
-    "În ziua majorării Fed, dobânda SUA pe 10 ani a scăzut de la {ust10_tue} la {ust10_wed}. Nici inflația de joi nu a surprins."
+    "În ziua majorării Fed, acțiunile au stat pe loc, iar dobânda SUA pe 10 ani a scăzut de la {ust10_tue} la {ust10_wed}. Joi, inflația a ieșit cât se aștepta, iar S&amp;P 500 a pierdut {spx_thu_abs}."
    ],
    [
     "Lipsesc cel puțin 30 de miliarde de dolari.",
@@ -77,7 +62,7 @@
   "note": "Prețuri la 11 decembrie 2026. Surse: Fed, BLS, Trezoreria SUA, Yahoo Finance, Bloomberg, Reuters, rapoartele companiilor. Nu este consultanță de investiții."
  },
  "layout": {
-  "chart_height": 300
+  "chart_height": 290
  },
  "week_chart": {
   "symbols": [

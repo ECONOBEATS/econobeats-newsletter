@@ -20,32 +20,17 @@
   "title": "Every sector fell on Thursday. The S&amp;P 500 is {spx_dd_abs} below its October high."
  },
  "chart": {
-  "caption": "S&amp;P 500, change on each day, 7–11 December 2026. Source: Yahoo Finance.",
-  "day_labels": [
-   "Mon",
-   "Tue",
-   "Wed",
-   "Thu",
-   "Fri"
-  ],
-  "highlight": 3,
-  "notes": [
-   {
-    "day": 2,
-    "text": "Fed raises|rates"
-   },
-   {
-    "day": 3,
-    "text": "Inflation|3.7%"
-   }
-  ]
+  "kind": "line",
+  "months": 6,
+  "high_word": "High",
+  "caption": "S&amp;P 500, daily closes, June–December 2026. Orange: the week of 7–11 December. Source: Yahoo Finance."
  },
  "theme": {
   "question": "Is there still money for AI data centres?",
   "reasons": [
    [
     "Rates did not scare the market.",
-    "On the day of the Fed's rise, the US 10-year interest rate fell from {ust10_tue} to {ust10_wed}. Thursday's inflation figure was no surprise."
+    "On Fed day, stocks stood still and the US 10-year interest rate fell from {ust10_tue} to {ust10_wed}. On Thursday inflation matched forecasts and the S&amp;P 500 lost {spx_thu_abs}."
    ],
    [
     "At least $30bn is missing.",
@@ -77,7 +62,7 @@
   "note": "Prices to Friday 11 December 2026. Sources: Federal Reserve, BLS, US Treasury, Yahoo Finance, Bloomberg, Reuters, company reports. Not investment advice."
  },
  "layout": {
-  "chart_height": 300
+  "chart_height": 290
  },
  "week_chart": {
   "symbols": [
