@@ -6,35 +6,21 @@
   {
    "label": "Săptămâna trecută",
    "title": "Decizia Fed",
-   "text": "Dobânda a urcat, cum se așteptau investitorii. Acțiunile nu au reacționat."
+   "text": "Dobânda a urcat la 4,00–4,25%, cum se așteptau investitorii. Acțiunile nu au reacționat."
   },
   {
    "label": "Săptămâna trecută",
    "title": "Centrele de date AI",
-   "text": "Un proiect mare a fost oprit până se asigură finanțarea. A doua zi, acțiunile au căzut."
+   "text": "Nscale a oprit un centru de date pentru Anthropic până se asigură finanțarea. A doua zi, acțiunile au căzut."
   },
   {
    "label": "Săptămâna aceasta",
    "title": "Oracle și Micron",
-   "text": "Raportează luni și joi. Arată dacă banii pentru AI se găsesc mai greu."
+   "text": "Raportează luni și joi. Dacă Oracle taie investițiile sau marja de profit a Micron scade sub 86%, acțiunile AI pot scădea."
   }
  ],
  "pulse": {
-  "title": "Acțiunile au ignorat Fed. Au căzut a doua zi.",
-  "points": [
-   [
-    "Miercuri.",
-    "Fed a majorat dobânda la 4,00–4,25%. Acțiunile nu s-au mișcat."
-   ],
-   [
-    "În aceeași zi.",
-    "Nscale a oprit lucrările la un centru de date AI pentru Anthropic. Banii pentru construcție nu sunt încă asigurați."
-   ],
-   [
-    "Joi.",
-    "Acțiunile au scăzut cu {spx_thu_abs}. Pe săptămână, companiile de centre de date AI au pierdut mult mai mult."
-   ]
-  ]
+  "title": "Acțiunile au ignorat Fed. Au căzut a doua zi."
  },
  "chart": {
   "caption": "S&amp;P 500, variația din fiecare zi, 7–11 decembrie 2026. Sursa: Yahoo Finance.",
@@ -53,38 +39,33 @@
    }
   ]
  },
- "also": {
-  "title": "Tot săptămâna aceasta.",
-  "text": "Joi, Banca Centrală Europeană ar urma să majoreze dobânda la 2,75%. Vineri, Banca Japoniei, la 1,50%."
- },
  "theme": {
   "question": "Mai sunt bani pentru centrele de date AI?",
-  "companies": [
-   {
-    "name": "Oracle",
-    "when": "raportează luni",
-    "figure": "28,5 mld. $",
-    "text": "Construiește centre de date AI cu bani împrumutați. A investit 28,5 mld. $ în ultimul trimestru."
-   },
-   {
-    "name": "Micron",
-    "when": "raportează joi",
-    "figure": "86%",
-    "text": "Vinde cipurile de memorie din centrele de date. Estimează că păstrează circa 86% din vânzări ca profit brut."
-   }
-  ],
-  "watch_label": "Ce urmărești",
-  "watch": [
+  "reasons": [
    [
-    "Oracle, luni după 23:00.",
-    "Dacă își menține investițiile, săptămâna trecută a fost un caz izolat. Dacă le taie, banii se găsesc mai greu, iar acțiunile furnizorilor AI pot scădea din nou."
+    "Nu dobânzile au speriat piața.",
+    "Majorarea Fed era așteptată; în ziua deciziei, acțiunile nu s-au mișcat. Dobânda SUA pe 10 ani a scăzut pe săptămână de la {ust10_prev} la {ust10}."
    ],
    [
-    "Micron, joi după 23:00.",
-    "Dacă marja rămâne aproape de 86%, cererea de cipuri rezistă. Dacă e clar mai mică, acțiunile de cipuri pot scădea."
+    "A speriat-o o veste despre bani.",
+    "Tot miercuri, Nscale a oprit un centru de date pentru Anthropic până se asigură finanțarea. Joi a fost a treia cea mai slabă zi a anului pentru acțiuni."
+   ],
+   [
+    "Nu a căzut tot ce înseamnă AI.",
+    "CoreWeave și Nebius construiesc și închiriază centre de date: au scăzut cu {crwv_w_abs} și {nbis_w_abs}. Micron vinde cipuri: a urcat. Citim asta așa: îndoiala e la banii pentru construcție, nu la cererea de cipuri."
    ]
   ],
-  "wrong": "Ne înșelăm dacă Oracle și Micron raportează conform estimărilor, iar aceste acțiuni continuă să scadă."
+  "means_label": "Ce înseamnă",
+  "means": [
+   [
+    "Pentru piețe.",
+    "Deciziile așteptate ale băncilor centrale nu mai mișcă prețurile, iar cele de joi și vineri (BCE, Banca Japoniei) sunt așteptate. Le mișcă știrile despre banii pentru AI."
+   ],
+   [
+    "Pentru investitor.",
+    "Joi au scăzut circa 95% din acțiunile din S&amp;P 500: a pierdut și cine are doar un fond pe indice. Pe săptămână, CoreWeave și Nebius au pierdut de circa cinci ori mai mult decât indicele. Contează cât AI ai în portofoliu."
+   ]
+  ]
  },
  "cta": {
   "title": "Pe platforma EconoBeats",
@@ -95,7 +76,7 @@
   "note": "Prețuri la 11 decembrie 2026. Surse: Fed, Trezoreria SUA, Yahoo Finance, Bloomberg, Reuters, rapoartele companiilor. Nu este consultanță de investiții."
  },
  "layout": {
-  "chart_height": 380
+  "chart_height": 300
  },
  "week_chart": {
   "symbols": [
@@ -113,6 +94,22 @@
    "Nebius"
   ],
   "caption": "Variația din săptămâna 7–11 decembrie 2026. Sursa: Yahoo Finance.",
-  "height": 280
+  "height": 230
+ },
+ "sentiment": {
+  "title": "Sentimentul investitorilor",
+  "labels": [
+   "Optimiști",
+   "Neutri",
+   "Pesimiști"
+  ],
+  "caption": "Sondajul AAII printre investitorii individuali din SUA, săptămâna încheiată miercuri, 9 decembrie 2026.",
+  "lead": "Optimism chiar înaintea căderii.",
+  "text": "În patru săptămâni, pesimiștii au scăzut de la {sent_bear_4w0} la {sent_bear0}, deși Fed urma să majoreze dobânda: dobânzile nu i-au speriat. Răspunsurile au fost strânse până miercuri; căderea de joi apare abia în cifra de joia aceasta.",
+  "shares": [
+   "{sent_bull}",
+   "{sent_neutral}",
+   "{sent_bear}"
+  ]
  }
 }

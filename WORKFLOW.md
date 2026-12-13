@@ -11,11 +11,12 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 - Datele și deciziile se iau din sursa primară (banca centrală, institutul de statistică, comunicatul companiei). Presa se folosește pentru context și pentru consens.
 - Se fixează o oră-limită a cercetării și se scrie în `sources.md`. Nimic apărut după ea nu intră în ediție. Pe pagină apare doar data până la care sunt prețurile.
 - Mișcarea de vineri nu se explică prin știri apărute în weekend.
+- **[R14]** Indicatorul de sentiment al investitorilor are un loc fix în fiecare ediție. Se folosește sondajul săptămânal AAII (investitori individuali din SUA; apare joia, pentru săptămâna încheiată miercuri). Cifrele se copiază din tabelul AAII în `editions/<data>/data/sentiment.json`, cu sursa, săptămâna dinainte, cifra de acum patru săptămâni și media istorică. Se notează până în ce zi s-au strâns răspunsurile: ce s-a întâmplat după acea zi nu e în sondaj.
 
 ## 2. Alegerea subiectelor
 
 - **Market Pulse**: una sau două evoluții importante, pentru care există suficiente dovezi.
-- **Theme of the Week**: se compară trei până la cinci teme pe patru întrebări (de ce săptămâna aceasta; ce așteaptă deja investitorii; ce ar putea surprinde; ce active ar reacționa și de ce). Se alege una și se formulează ca întrebare care poate fi verificată. Comparația se păstrează în `sources.md`.
+- **Theme of the Week**: se compară trei până la cinci teme pe patru întrebări (de ce săptămâna aceasta; ce așteaptă deja investitorii; ce ar putea surprinde; ce active ar reacționa și de ce). Se alege una și se formulează ca întrebare care poate fi verificată. Comparația se păstrează în `sources.md`. **[R13]** Pe pagină, cardul temei conține raționamentul care susține ideea ediției și graficele din stânga, nu prezentarea evenimentelor care urmează; acestea stau, pe scurt, în cardul de sticlă „Săptămâna aceasta”.
 
 ## 3. Prelucrarea datelor
 
@@ -33,6 +34,9 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 - Dacă atribuirea nu se poate face, pagina spune doar ce se poate susține (ordinea evenimentelor, cine a scăzut și cu cât), fără să numească o cauză. Rezerva și motivul ei se notează în `sources.md`, nu într-o casetă pe pagină.
 - Tema: scenariul de bază și fiecare surpriză cu declanșatorul, așteptarea care s-ar schimba, activul și mecanismul. Se spune ce ar contrazice teza. Fără probabilități inventate.
 - **[R4]** O afirmație de tipul „piața se aștepta deja” rămâne în text doar cu un indicator observabil lângă ea (de exemplu dobânda dedusă din contractele futures, cu data); altfel se reformulează sau se scoate.
+- **[R12]** Analiza se încheie cu implicația: ce înseamnă faptele pentru piețe și ce înseamnă pentru investitor. Două paragrafe scurte, sprijinite pe cifre din ediție, fără recomandări (se spune ce se schimbă pentru cititor, nu ce să facă).
+- **[R13]** Raționamentul din cardul temei: cel mult trei argumente, fiecare cu afirmația în față și dovada după ea (o cifră din grafice sau un fapt cu sursă). O interpretare se anunță ca interpretare („Citim asta așa: …”).
+- **[R14]** Sub indicatorul de sentiment se scrie legătura cu partea economică. Nu legătura evidentă (acțiunile scad, pesimismul crește), ci ce adaugă sondajul: ce spune despre frica de dobânzi, de inflație sau de recesiune, ce s-a schimbat în ultimele săptămâni față de datele economice, ce nu putea să prindă din cauza zilei în care s-a încheiat.
 
 ## 5. Redactarea
 
@@ -57,7 +61,7 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 ## 7. Producția documentului
 
 - O pagină A4, din șablonul `template/` (`python3 scripts/build.py editions/<data>`).
-- **[R1]** Aspect de broșură, comercial: copertă neagră cu titlul mare și o propoziție, sub ea cardurile de sticlă; pe pagina albă „Market Pulse” în stânga și tema într-un card negru în dreapta; jos, un subsol mic.
+- **[R1]** Aspect de broșură, comercial: copertă neagră cu titlul mare și o propoziție, sub ea cardurile de sticlă; pe pagina albă, în stânga, „Market Pulse” (cele două grafice) și sentimentul investitorilor; în dreapta, tema într-un card negru (raționamentul, apoi „Ce înseamnă”); jos, un subsol mic.
 - **[R10]** Subsolul nu cere abonarea: cine primește ediția e deja abonat. Trimite spre platformă, într-o singură propoziție: acolo se publică indicatorii de monitorizare și rapoartele concrete cu oportunități de investiții. Butonul poartă textul de pe site („Explore the platform” / „Explorează platforma”). Subsolul rămâne mic: propoziția, butonul și nota pe un rând.
 - **[R7]** Pagina e simplă. Limitele se verifică la construire acolo unde se pot număra:
   - un singur font, Geist (fontul site-ului și al platformei), în trei grosimi: 300 titluri și cifre, 400 text, 600 accent. Fără majuscule spațiate;
@@ -65,11 +69,11 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
   - patru culori: negru, alb, albastrul siglei și un portocaliu neon de accent, `#FF6A00` (**[R9]**; mai aprins decât `#F5871E` al platformei, la cererea editorului), cu o lumină discretă în jurul titlului portocaliu și al butonului de pe fondul negru. Griurile sunt doar tonuri de text;
   - două feluri de carduri: de sticlă pe copertă, negru pe pagina albă. Niciun card de altă culoare;
   - fără linii între blocuri, fără numerotarea ideilor: blocurile se despart prin spațiu;
-  - **[R11]** cel mult trei carduri de sticlă, câte unul pentru fiecare temă discutată în ediție: când (săptămâna trecută / aceasta), numele temei, o propoziție sau două. Fără cifre de randament în ele;
+  - **[R11]** cel mult trei carduri de sticlă, câte unul pentru fiecare temă discutată în ediție: când (săptămâna trecută / aceasta), numele temei, o propoziție sau două. Fără cifre de randament în ele. Cardul „Săptămâna aceasta” spune ce urmează și ce rezultat ar schimba așteptările;
   - cardurile sunt de sticlă lichidă, transparente: prin ele se văd lumina albastră și rețeaua copertei; doar marginea prinde lumină. Marginea se face cu chenar și umbre interioare, nu cu mască (masca dispare la tipărirea în PDF);
   - lumina albastră: colțul din dreapta sus al copertei, în spatele cardurilor de sticlă, colțul din dreapta sus al cardului negru, apoi de la mijlocul marginii lui stângi în jos și mai departe în subsol. Nimic în colțul din stânga sus al cardului negru;
-  - cel mult două companii în tema săptămânii, fiecare cu o singură cifră;
-  - date calendaristice: ziua din săptămână pentru ce urmează (și ora, dacă e confirmată), cel mult patru momente pe toată pagina. Fără calendar separat; celelalte evenimente ale săptămânii stau într-un singur paragraf, la sfârșitul cardului negru;
+  - **[R15]** numele secțiunilor stau într-o capsulă mică: neagră pe pagina albă, de sticlă pe cardul negru. Fără liniuța portocalie din fața titlurilor. Începuturile de paragraf din cardul negru sunt portocalii;
+  - date calendaristice: ziua din săptămână pentru ce urmează, cel mult patru momente pe toată pagina. Fără calendar separat;
   - sursele pe un singur rând, în nota de jos: doar numele lor. Lista completă e în `sources.md`.
 - Identitatea vine doar din ce există deja: fontul Geist, sigla albă din `brand/`, negrul platformei cu lumina albastră și rețeaua fină, albastrul platformei (valorile și locul din care au fost luate sunt notate la începutul `template/edition.css`). Singura abatere e portocaliul neon, hotărât de editor (R9). Altfel nu se inventează fonturi, culori sau variante ale siglei.
 - Direcția unei variații se arată prin semn, nu doar prin culoare. Prețurile au data lor în nota de jos.

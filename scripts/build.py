@@ -4,7 +4,7 @@
     python3 scripts/build.py editions/2026-12-14            # every content.<lang>.json found
     python3 scripts/build.py editions/2026-12-14 ro
 
-Reads   <edition>/content.<lang>.json, <edition>/data/numbers.json, <edition>/data/intraday.csv
+Reads   <edition>/content.<lang>.json, <edition>/data/numbers.json, <edition>/data/sentiment.json
 Writes  <edition>/build/market-outlook-<date>-<lang>.html
         <edition>/market-outlook-<date>-<lang>.pdf   (through scripts/render.mjs, Chromium)
 
@@ -59,9 +59,17 @@ def figures(numbers, lang):
         "brent_close": fmt(a["BZ=F"]["close"], 0, lang),
         "spx_thu_abs": fmt(abs(a["^GSPC"]["days"][thu]["pct"]), 1, lang) + "%",
     }
+    s = numbers.get("sentiment")
+    if s:                                                 # the week's investor sentiment reading (data/sentiment.json)
+        for k in ("bull", "neutral", "bear"):
+            f["sent_" + k] = fmt(s[k], 1, lang) + "%"
+            f["sent_" + k + "_avg"] = fmt(s["historical_average"][k], 1, lang) + "%"
+        f["sent_bear0"] = fmt(s["bear"], 0, lang) + "%"
+        f["sent_bear_4w0"] = fmt(s["four_weeks_ago"]["bear"], 0, lang) + "%"
     for sym in ("NBIS", "CRWV", "VRT", "MU", "ORCL", "NVDA", "CAT"):
         if sym in a:
             f[sym.lower() + "_w"] = pct(a[sym]["week_pct"])
+            f[sym.lower() + "_w_abs"] = fmt(abs(a[sym]["week_pct"]), 0, lang) + "%"
             f[sym.lower() + "_ytd"] = pct(a[sym]["ytd_pct"])
     return f
 
@@ -142,6 +150,8 @@ def build(edition_dir, lang):
     edition_dir = os.path.abspath(edition_dir)
     date = os.path.basename(edition_dir)
     numbers = json.load(open(os.path.join(edition_dir, "data", "numbers.json")))
+    sent_path = os.path.join(edition_dir, "data", "sentiment.json")
+    numbers["sentiment"] = json.load(open(sent_path)) if os.path.exists(sent_path) else None
     c = fill(json.load(open(os.path.join(edition_dir, f"content.{lang}.json"))), figures(numbers, lang))
     env = Environment(loader=FileSystemLoader(os.path.join(ROOT, "template")), autoescape=False,
                       trim_blocks=True, lstrip_blocks=True)
@@ -149,7 +159,7 @@ def build(edition_dir, lang):
     os.makedirs(out_dir, exist_ok=True)
     rel = os.path.relpath(ROOT, out_dir)
     html = env.get_template("edition.html.j2").render(
-        lang=lang, c=c, chart_svg=days_chart(numbers, c, lang), week_svg=week_chart(numbers, c, lang),
+        lang=lang, c=c, chart_svg=days_chart(numbers, c, lang), week_svg=week_chart(numbers, c, lang), sent=numbers["sentiment"],
         css_href=f"{rel}/template/edition.css", logo_href=f"{rel}/brand/logo.png")
     # the stylesheet resolves fonts relative to itself (../brand/fonts)
     html_path = os.path.join(out_dir, f"market-outlook-{date}-{lang}.html")

@@ -28,13 +28,20 @@
         {{ chart_svg }}
         <figcaption>{{ c.chart.caption }}</figcaption>
       </figure>
-      <div class="pts">
-        {% for p in c.pulse.points %}<p><b>{{ p[0] }}</b> {{ p[1] }}</p>{% endfor %}
-      </div>
       <figure>
         {{ week_svg }}
         <figcaption>{{ c.week_chart.caption }}</figcaption>
       </figure>
+      <div class="sent">
+        <div class="sec">{{ c.sentiment.title }}</div>
+        <div class="meter">
+          <div style="flex: {{ sent.bull }}"><span>{{ c.sentiment.labels[0] }} <b>{{ c.sentiment.shares[0] }}</b></span><i class="a"></i></div>
+          <div style="flex: {{ sent.neutral }}"><span>{{ c.sentiment.labels[1] }} <b>{{ c.sentiment.shares[1] }}</b></span><i class="b"></i></div>
+          <div style="flex: {{ sent.bear }}"><span>{{ c.sentiment.labels[2] }} <b>{{ c.sentiment.shares[2] }}</b></span><i class="c"></i></div>
+        </div>
+        <div class="cap">{{ c.sentiment.caption }}</div>
+        <p><b>{{ c.sentiment.lead }}</b> {{ c.sentiment.text }}</p>
+      </div>
     </section>
 
     <section class="card fit">
@@ -42,19 +49,12 @@
         <div class="sec">Theme of the Week</div>
         <h2>{{ c.theme.question }}</h2>
       </div>
-      <div>
-        {% for co in c.theme.companies %}
-        <div class="co">
-          <div class="h"><div class="n">{{ co.name }} <span>{{ co.when }}</span></div><div class="fig">{{ co.figure }}</div></div>
-          <p class="quiet">{{ co.text }}</p>
-        </div>
-        {% endfor %}
+      <div class="why">
+        {% for w in c.theme.reasons %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
       </div>
-      <div class="watch">
-        <div class="sec">{{ c.theme.watch_label }}</div>
-        {% for w in c.theme.watch %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
-        <p class="quiet">{{ c.theme.wrong }}</p>
-        <p><b>{{ c.also.title }}</b> {{ c.also.text }}</p>
+      <div class="why">
+        <div class="sec">{{ c.theme.means_label }}</div>
+        {% for w in c.theme.means %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
       </div>
     </section>
   </main>

@@ -1,0 +1,26 @@
+{
+ "indicator": "AAII Investor Sentiment Survey",
+ "source": "https://www.aaii.com/sentimentsurvey/sent_results ; article 'AAII Sentiment Survey: Optimism Lags', 10 Dec 2026",
+ "week_end": "2026-12-09",
+ "published": "2026-12-10",
+ "bull": 41.5,
+ "neutral": 22.6,
+ "bear": 35.8,
+ "prev": {
+  "week_end": "2026-12-02",
+  "bull": 42.7,
+  "neutral": 22.6,
+  "bear": 34.7
+ },
+ "four_weeks_ago": {
+  "week_end": "2026-11-11",
+  "bull": 30.8,
+  "neutral": 17.8,
+  "bear": 51.4
+ },
+ "historical_average": {
+  "bull": 37.5,
+  "neutral": 31.0,
+  "bear": 31.5
+ }
+}

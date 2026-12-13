@@ -5,7 +5,7 @@
    - four colours only: black, white, the blue of the logo and a neon orange accent (#FF6A00; the editor asked for a brighter orange than the platform's #F5871E, 13 Dec 2026); greys are text tones
    - two kinds of card only: liquid glass on the black cover (see-through, the blue light shows behind it), black on the white page
    - the blue light: top right corner of the cover, behind the glass cards, then on the black card from the middle of its left edge down, and on into the base
-   - no rules between blocks, no uppercase labels, no numbering: space separates things */
+   - no rules between blocks, no uppercase labels, no numbering, no tick in front of titles: space separates things */
 
 @font-face { font-family: "Geist"; font-weight: 300; src: url("../brand/fonts/Geist-Light.ttf"); }
 @font-face { font-family: "Geist"; font-weight: 400; src: url("../brand/fonts/Geist-Regular.ttf"); }
@@ -34,9 +34,12 @@ p { margin: 0; }
 b { font-weight: 600; }
 h1, h2 { margin: 0; font-weight: 300; letter-spacing: -.012em; }
 
-/* section name with the orange tick (the platform's title signature) */
-.sec { display: flex; align-items: center; gap: 2mm; font-size: var(--sm); font-weight: 600; }
-.sec::before { content: ""; width: 1.1mm; height: 3.6mm; background: var(--acc); border-radius: .3mm; }
+/* section name: a small capsule that repeats the page's two cards, black on the white page and clear glass on the black card
+   (the editor asked for the orange tick in front of titles to go, 13 Dec 2026) */
+.sec { display: block; width: fit-content; padding: .9mm 3.2mm 1mm; border-radius: 99mm; background: var(--black); color: #fff;
+  font-size: var(--sm); font-weight: 600; line-height: 1.3; }
+.card .sec { border: .2mm solid rgba(255, 255, 255, .2); background: rgba(255, 255, 255, .05);
+  box-shadow: inset .25mm .25mm .25mm -.1mm rgba(255, 255, 255, .45), inset -.2mm -.2mm .25mm -.1mm rgba(255, 255, 255, .18); }
 
 /* ---------- cover: black, blue light, glass cards ---------- */
 .hero, .card, .base { position: relative; background: var(--black); color: #fff; overflow: hidden; }
@@ -59,7 +62,7 @@ h1 em { font-style: normal; color: var(--acc); text-shadow: 0 0 4.5mm var(--glow
 .glass { margin-top: 7mm; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3mm; }
 /* liquid glass: clear, nothing behind it is hidden; only the rim catches the light (bright top left, fainter bottom right).
    The rim is a border and inset shadows, not a masked gradient: Chromium drops the mask when it prints to PDF. */
-.gc { position: relative; padding: 4.4mm 5mm 4.6mm; border-radius: 4.6mm; border: .2mm solid rgba(255, 255, 255, .16);
+.gc { position: relative; padding: 4.2mm 4.2mm 4.4mm; border-radius: 4.6mm; border: .2mm solid rgba(255, 255, 255, .16);
   background: linear-gradient(150deg, rgba(255, 255, 255, .07) 0%, rgba(255, 255, 255, 0) 30%, rgba(255, 255, 255, 0) 74%, rgba(255, 255, 255, .035) 100%);
   box-shadow: inset .35mm .35mm .3mm -.15mm rgba(255, 255, 255, .5), inset -.3mm -.3mm .3mm -.15mm rgba(255, 255, 255, .22); }
 .gc .gl { color: var(--d2); }
@@ -70,25 +73,32 @@ h1 em { font-style: normal; color: var(--acc); text-shadow: 0 0 4.5mm var(--glow
 .body { padding: 8mm var(--side) 7mm; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8mm; min-height: 0; }
 .fit { display: flex; flex-direction: column; justify-content: space-between; min-height: 0; }
 .fit > * { flex: none; }
-h2 { margin-top: 2mm; font-size: var(--lg); line-height: 1.16; }
+h2 { margin-top: 3mm; font-size: var(--lg); line-height: 1.16; }
 figure { margin: 0; }
 figure svg { display: block; width: 100%; height: auto; }
 figcaption { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
-.pts p + p, .watch p + p { margin-top: 2.6mm; }
 
-.card { border-radius: 3mm; padding: 6.5mm 6.5mm 6.5mm; }
+.card { border-radius: 3mm; padding: 6mm 6mm 6mm; }
 .card::before { background:
   radial-gradient(90mm 60mm at 100% 0%, rgba(16, 96, 208, .55), rgba(16, 96, 208, 0) 72%),
   radial-gradient(64mm 112mm at -8% 108%, rgba(16, 96, 208, .8), rgba(16, 96, 208, 0) 78%); }   /* from the middle of the left edge down; nothing in the top left corner */
-.co + .co { margin-top: 5.5mm; }
-.co .h { display: flex; align-items: baseline; justify-content: space-between; gap: 3mm; }
-.co .fig { font-size: var(--lg); line-height: 1.1; font-weight: 300; color: var(--blue-d); white-space: nowrap; }
-.co .n { font-size: var(--md); font-weight: 600; line-height: 1.2; white-space: nowrap; }
-.co .n span { font-size: var(--sm); font-weight: 400; color: var(--d2); }
-.co p { margin-top: 1.2mm; }
-.watch .sec { margin-bottom: 2mm; }
-.watch b { color: var(--acc); }
-.card .quiet { color: var(--d2); }
+.why p + p { margin-top: 2.6mm; }
+.why .sec { margin-bottom: 2.8mm; }
+.why b { color: var(--acc); }
+
+/* investor sentiment: the same slot every week; one bar split in three, the shares written above it */
+.sent .meter { margin-top: 2.6mm; display: flex; gap: .6mm; }
+.sent .meter > div { min-width: 0; }
+.sent .meter span { display: block; white-space: nowrap; line-height: 1.25; }
+.sent .meter span b { display: block; }
+.sent .meter i { display: block; margin-top: 1mm; height: 2.6mm; }
+.sent .meter div:first-child i { border-radius: 1.3mm 0 0 1.3mm; }
+.sent .meter div:last-child i { border-radius: 0 1.3mm 1.3mm 0; }
+.sent .meter .a { background: var(--blue); }
+.sent .meter .b { background: #C9CDD3; }
+.sent .meter .c { background: var(--black); }
+.sent .cap { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
+.sent p { margin-top: 2.2mm; }
 
 /* ---------- base: the way to the platform (the reader is already subscribed); kept small ---------- */
 .base { padding: 3.6mm var(--side) 3mm; }

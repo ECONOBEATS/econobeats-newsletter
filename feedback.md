@@ -47,6 +47,16 @@ La varianta cu portocaliu neon, tot pe 13 dec. 2026, cu o imagine-reper (un card
 | subsolul nu cere abonarea, trimite spre platformă | o propoziție despre indicatori și rapoarte, buton „Explorează platforma” | 7. Producția | aplicat, R10 |
 | subsolul mai mic | circa 22 mm în loc de 30 | 7. Producția | aplicat, R10 |
 
+La varianta cu teme pe carduri, tot pe 13 dec. 2026: „ce nu ai inclus până acum este să explici implicația pe care o au informațiile pe care tu le-ai expus asupra piețelor financiare și a investitorului. Design: scoate linia verticală mică portocalie din fața titlurilor și introdu altă metodă de afișare a titlului.” Apoi, în timp ce lucram: „raportarea Oracle și Micron este într-adevăr importantă, dar nu este de pus pe cardul din dreapta. Acolo trebuie să avem un reasoning, cel mai punctual, care susține ideea și graficele prezentate în stânga. Tot în stânga introdu un spațiu unde vom pune în fiecare săptămână indicatorul de sentiment al investitorilor și sub care vom argumenta legătura dintre partea economică și sentimentul indicatorilor (nu ceva ce e evident, ci ceva în plus față de legătura evidentă).”
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| lipsește implicația pentru piețe și pentru investitor | blocul „Ce înseamnă”, două paragrafe | 4. Analiza | aplicat, R12 |
+| fără liniuța portocalie din fața titlurilor; altă formă de titlu | titlurile de secțiune sunt capsule (negre pe alb, de sticlă pe negru) | 7. Producția | aplicat, R15 |
+| raportarea Oracle și Micron nu stă pe cardul din dreapta | mutată, pe scurt, în cardul de sticlă „Săptămâna aceasta” | 2. Alegerea subiectelor, 7. Producția | aplicat, R13 |
+| cardul din dreapta: raționamentul care susține ideea și graficele | trei argumente, fiecare cu dovada lui | 4. Analiza | aplicat, R13 |
+| loc săptămânal pentru indicatorul de sentiment, cu legătura neevidentă cu partea economică | blocul „Sentimentul investitorilor” (sondajul AAII) și un paragraf | 1. Research, 4. Analiza | aplicat, R14; indicatorul ales de mine, de confirmat |
+
 ### Cititori
 
 Niciun feedback: ediția nu a fost încă trimisă.
@@ -61,9 +71,13 @@ Nu există: ediția nu a fost încă trimisă.
 - Primele două variante au fost respinse pentru același motiv de fond: am adăugat (casete, cifre, rezerve, explicații) în loc să aleg. De urmărit la ediția următoare dacă prima variantă trece fără tăieri; dacă nu, limita de cuvinte coboară din nou.
 - Graficul pe săptămână arată că Oracle (−0,4%) și Micron (+4,1%) nu au scăzut odată cu CoreWeave și Nebius. Le-am lăsat în grafic, pentru că sunt companiile temei; cititorul vede astfel că vânzările au fost concentrate la cei care construiesc și închiriază centre de date, nu la toți furnizorii AI. Textul nu comentează diferența; de văzut dacă cititorii o întreabă.
 - Fără cardurile cu cifre, scăderea petrolului (−9,4%) și a dobânzii pe 10 ani nu mai apar nicăieri pe pagină, deși au fost mișcări mari ale săptămânii. E o alegere a editorului („temele discutate în newsletter”); de urmărit dacă lipsesc cititorilor.
+- Am ales sondajul AAII ca indicator de sentiment fără să-l întreb pe editor care indicator îl vrea. Alternative verificate în aceeași seară: indicele Fear & Greed al CNN (nu am găsit valoarea de vineri la sursă) și VIX (îl avem în date: 20,7 în ziua deciziei Fed, 26,2 joi, 23,3 vineri), care măsoară însă prețul protecției, nu părerea investitorilor.
+- Sondajul AAII s-a încheiat miercuri, înainte de căderea de joi. Paragraful spune asta; riscul e ca cititorul să citească bara ca pe starea de azi.
+- „Ne înșelăm dacă…” (ce ar contrazice teza) a ieșit de pe pagină odată cu mutarea raportărilor din cardul negru. A rămas doar condiția din cardul „Săptămâna aceasta”. Brieful cere să spunem ce ar contrazice teza: de repus dacă editorul e de acord cu un rând în plus.
+- Ediția are acum 387 de cuvinte în engleză și 388 în română, aproape de limita de 400, după ce editorul ceruse mai puțin text. Adaosurile sunt cele cerute de el (implicația, raționamentul, sentimentul); de urmărit dacă pagina i se pare din nou încărcată.
 - Cele două limbi au acum aceeași mărime de literă; reducerea de 3% a textului în română a dispărut odată cu scurtarea.
 - Cifrele Oracle și Micron vin din copii ale comunicatelor de presă, nu direct de pe site-urile companiilor. De verificat la sursă la ediția următoare care le folosește.
 
 ### De comparat după 18 decembrie
 
-Condițiile publicate („Ce urmărești” și „Ne înșelăm dacă…”) sunt copiate în `editions/2026-12-14/sources.md`. După rezultatele Oracle (14 dec.) și Micron (17 dec.) se notează aici care condiție s-a produs și cum au reacționat activele numite, fără a modifica textul publicat.
+Condiția publicată în cardul „Săptămâna aceasta”, argumentele și implicațiile sunt copiate în `editions/2026-12-14/sources.md`. După rezultatele Oracle (14 dec.) și Micron (17 dec.) se notează aici care condiție s-a produs și cum au reacționat activele numite, fără a modifica textul publicat.

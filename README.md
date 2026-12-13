@@ -11,7 +11,7 @@ Ediția de luni a newsletterului **EconoBeats — Market Outlook**: o pagină A4
 | Loc | Ce conține |
 |---|---|
 | `editions/<data>/content.<limbă>.json` | textele ediției; cifrele de piață apar ca `{nume}` și se calculează la construire |
-| `editions/<data>/data/` | datele descărcate (închideri zilnice, date la 30 de minute, randamente oficiale) și `numbers.json` |
+| `editions/<data>/data/` | datele descărcate (închideri zilnice, date la 30 de minute, randamente oficiale), `numbers.json` și `sentiment.json` (sondajul AAII al săptămânii, copiat de mână, cu sursa) |
 | `editions/<data>/sources.md` | ora-limită, sursa fiecărei cifre, temele comparate, textul temei așa cum a fost publicat |
 | `editions/<data>/market-outlook-<data>-<limbă>.pdf` | documentul final |
 | `template/` | șablonul paginii (`edition.html.j2`, `edition.css`) |

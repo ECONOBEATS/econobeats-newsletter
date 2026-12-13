@@ -38,6 +38,30 @@ Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la e
 - **Criteriu de reușită:** editorul acceptă cardurile și graficele fără altă schimbare de formă; un cititor poate spune din grafice cu cât au scăzut acțiunile și cine a scăzut mai mult.
 - **Verificare la ediția următoare:** de făcut.
 
+### R12. Implicația pentru piețe și pentru investitor
+- **Motiv:** feedbackul editorului (Robert, 13 dec. 2026): „ce nu ai inclus până acum este să explici implicația pe care o au informațiile pe care tu le-ai expus asupra piețelor financiare și a investitorului”. Ediția spunea ce s-a întâmplat și ce urmează, dar nu ce înseamnă.
+- **Schimbare:** pasul 4 din `WORKFLOW.md`; în cardul temei, blocul „Ce înseamnă”, cu două paragrafe („Pentru piețe.”, „Pentru investitor.”).
+- **Criteriu de reușită:** editorul nu mai cere implicația; un cititor poate spune, după lectură, ce se schimbă pentru el. Fără nicio formulare care să poată fi citită ca recomandare.
+- **Verificare la ediția următoare:** de făcut.
+
+### R13. Cardul temei conține raționamentul, nu prezentarea raportărilor
+- **Motiv:** feedbackul editorului (Robert, 13 dec. 2026): „raportarea Oracle și Micron este într-adevăr importantă, dar nu este de pus pe cardul din dreapta. Acolo trebuie să avem un reasoning, cel mai punctual, care susține ideea și graficele prezentate în stânga”.
+- **Schimbare:** pașii 2 și 4 din `WORKFLOW.md`; cardul negru are trei argumente cu afirmația în față („Nu dobânzile au speriat piața.”, „A speriat-o o veste despre bani.”, „Nu a căzut tot ce înseamnă AI.”), fiecare cu dovada lui. Fișele Oracle și Micron (28,5 mld. $, 86%), „Ce urmărești” și „Ne înșelăm dacă…” au ieșit din card; ce urmează și ce rezultat ar schimba așteptările stau în cardul de sticlă „Săptămâna aceasta”.
+- **Criteriu de reușită:** fiecare argument din card are o cifră din graficele din stânga sau un fapt cu sursă în `sources.md`; editorul nu mai cere mutări între card și restul paginii.
+- **Verificare la ediția următoare:** de făcut.
+
+### R14. Loc fix pentru sentimentul investitorilor
+- **Motiv:** feedbackul editorului (Robert, 13 dec. 2026): „tot în stânga introdu un spațiu unde vom pune în fiecare săptămână indicatorul de sentiment al investitorilor și sub care vom argumenta legătura dintre partea economică și sentiment (nu ceva ce e evident, ci ceva în plus față de legătura evidentă)”.
+- **Schimbare:** pașii 1 și 4 din `WORKFLOW.md`; blocul „Sentimentul investitorilor” din `template/edition.html.j2` (o bară împărțită în trei, cu procentele deasupra, și un paragraf); cifrele vin din `data/sentiment.json`. Indicatorul ales de mine, neconfirmat de editor: sondajul săptămânal AAII, pentru că apare în fiecare săptămână și are sursă publică.
+- **Criteriu de reușită:** blocul apare în fiecare ediție, cu cifrele săptămânii; paragraful de sub el spune ceva ce nu reiese din graficele de preț.
+- **Verificare la ediția următoare:** de făcut; de confirmat cu editorul indicatorul.
+
+### R15. Titlurile de secțiune fără liniuța portocalie
+- **Motiv:** feedbackul editorului (Robert, 13 dec. 2026): „scoate linia verticală mică portocalie din fața titlurilor și introdu altă metodă de afișare a titlului”.
+- **Schimbare:** pasul 7 din `WORKFLOW.md`; `.sec` în `template/edition.css` e o capsulă: neagră pe alb, de sticlă pe cardul negru (aceleași două feluri de carduri ale paginii, în mic).
+- **Criteriu de reușită:** editorul acceptă forma titlurilor.
+- **Verificare la ediția următoare:** de făcut.
+
 ### R1, R2: starea după a treia variantă
 - **R1 (aspect de broșură):** păstrat ca idee (copertă, carduri, îndemn la abonare), dar varianta cu multe fișe colorate, cifre mari în trei culori și scenarii numerotate nu a trecut de editor. Detaliile sunt acum în R7.
 - **R2 (cinci minute):** criteriul nu a fost îndeplinit la 630 de cuvinte („ai prea mult text, nu se înțelege mare lucru”). Limita e acum 400.
