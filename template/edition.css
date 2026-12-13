@@ -97,6 +97,8 @@ figcaption { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
 .sent .meter .c { background: var(--black); }
 .sent .cap { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
 .sent p { margin-top: 2.2mm; }
+.explain p + p { margin-top: 2.2mm; }   /* the explanation built under the index chart */
+.explain b { color: var(--ink); }
 
 /* ---------- base: the way to the platform (the reader is already subscribed); kept small ---------- */
 .base { padding: 3.6mm var(--side) 3mm; }

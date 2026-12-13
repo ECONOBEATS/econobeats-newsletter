@@ -17,7 +17,21 @@
   }
  ],
  "pulse": {
-  "title": "Every sector fell on Thursday. The S&amp;P 500 is {spx_dd_abs} below its October high."
+  "title": "Every sector fell on Thursday. The S&amp;P 500 is {spx_dd_abs} below its October high.",
+  "explain": [
+   [
+    "November.",
+    "AI stocks were sold heavily, on fears that too much is being spent and that costly borrowing will slow data-centre building. On 20 November the index was {spx_trough_abs} below its high."
+   ],
+   [
+    "December.",
+    "The Fed and inflation held no surprise; on Wednesday stocks stood still. On Thursday, after the news from Nscale, the S&amp;P 500 lost {spx_thu_abs}."
+   ],
+   [
+    "Our reading.",
+    "Twice, the same reason: money for building AI. In November, its price; now, its absence."
+   ]
+  ]
  },
  "chart": {
   "kind": "line",
@@ -29,16 +43,16 @@
   "question": "Is there still money for AI data centres?",
   "reasons": [
    [
-    "Rates did not scare the market.",
-    "On Fed day, stocks stood still and the US 10-year interest rate fell from {ust10_tue} to {ust10_wed}. On Thursday inflation matched forecasts and the S&amp;P 500 lost {spx_thu_abs}."
-   ],
-   [
     "At least $30bn is missing.",
     "Nscale has yet to raise that much to finish the campus. Guarantee talks with Nvidia are dragging on, and Anthropic can drop the contract, worth about $45bn, if Nscale does not deliver."
    ],
    [
+    "It is not a one-off.",
+    "Nvidia's quarterly report says its partners building data centres “have experienced, and may continue to experience, delays” in raising capital."
+   ],
+   [
     "The market chose; it did not sell everything.",
-    "Broadcom rose after raising its 2027 forecast for AI chip sales from $115bn to $125bn. Nvidia, an investor in Nscale, fell; so did CoreWeave and Nebius, which build data centres. Our reading: the doubt is over who pays for the building, not over demand."
+    "Broadcom rose {avgo_w_abs} after raising its 2027 forecast for AI chip sales from $115bn to $125bn. Nvidia, an investor in Nscale, fell {nvda_w_abs}; CoreWeave and Nebius, which build data centres, fell {crwv_w_abs} and {nbis_w_abs}."
    ]
   ],
   "means_label": "What it means",
@@ -64,27 +78,6 @@
  "layout": {
   "chart_height": 290
  },
- "week_chart": {
-  "symbols": [
-   "AVGO",
-   "MU",
-   "ORCL",
-   "^GSPC",
-   "NVDA",
-   "CRWV",
-   "NBIS"
-  ],
-  "labels": [
-   "Broadcom",
-   "Micron",
-   "Oracle",
-   "S&amp;P 500",
-   "Nvidia",
-   "CoreWeave",
-   "Nebius"
-  ],
-  "caption": "Change over the week of 7–11 December 2026. Source: Yahoo Finance."
- },
  "sentiment": {
   "title": "Investor sentiment",
   "labels": [
@@ -94,7 +87,7 @@
   ],
   "caption": "AAII survey of US individual investors, week ending Wednesday 9 December 2026.",
   "lead": "Optimism just before the fall.",
-  "text": "The survey closed on Wednesday with bulls above their {sent_bull_avg} long-run average. Bears had fallen from {sent_bear_4w0} to {sent_bear0} in four weeks, even though a rate rise was coming. Thursday's fall only shows in the next reading; the VIX, the cost of protection against falls, did jump on Thursday, from {vix_wed} to {vix_thu}.",
+  "text": "The survey closed on Wednesday: bulls were above their {sent_bull_avg} long-run average, and bears had fallen from {sent_bear_4w0} to {sent_bear0} in four weeks. On Thursday the VIX, the cost of protection against falls, rose from {vix_wed} to {vix_thu}.",
   "shares": [
    "{sent_bull}",
    "{sent_neutral}",

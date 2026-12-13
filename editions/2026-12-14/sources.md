@@ -50,6 +50,11 @@ Cifrele de piață vin din `data/` (descărcate cu `scripts/fetch_data.py`) și 
 | Oracle: bani după investiții, trimestrul trecut | −5 mld. $ (investiții de circa 28 mld. $) | comunicatul Oracle (copie de agenție), Earnings Whispers | da, două surse; pe pagină: „a investit cu 5 miliarde de dolari mai mult decât i-a adus activitatea” |
 | Micron: consensul pentru trimestru | venituri circa 61,8 mld. $ (estimarea companiei: 61,5 ± 1,5) | Benzinga (61,81), Chip Dispatch și MarketBeat (61,83) | consens, trei surse secundare |
 | Mișcarea dedusă din opțiuni după rapoarte | Oracle: circa 14%; Micron: 13,54% (media pe zece ani: 7,3%) | Que (11 dec.); Chip Dispatch (13 dec.) | câte o singură sursă secundară; pe pagină „circa 14%” |
+| S&P 500, căderea din noiembrie: cauza relatată | 5 nov.: −4,4%, cea mai slabă zi din aprilie 2025, „condusă de acțiunile legate de construcția centrelor de date AI”, de teamă că împrumuturile scumpe o încetinesc (AP); 20 nov.: −3,7%, a șaptea ședință de scădere la rând, „temeri că valorile mari și cheltuielile mari ale companiilor AI nu se justifică” (NPR) | AP prin KPTV (5 nov.), NPR prin STLPR (20 nov.), Reuters prin Fortune (20 nov.) | sursă secundară, trei publicații. Alte cauze relatate, care nu sunt pe pagină: rezultatul alegerilor din SUA și discuția despre o bulă (AP), plecarea lui Jensen Huang de la Nvidia (Reuters prin Fortune); 24/7 Wall St: „nicio cauză unică nu explică luna” |
+| S&P 500, minimul de după maxim | 6.910,39 pe 20 nov. 2026, cu 11,6% sub închiderea din 6 oct. (7.818,93); ziua de 5 nov.: −4,36% în datele noastre | Yahoo Finance (^GSPC), `data/daily.csv`; NPR dă aceeași închidere și „11,6% sub record” | da, recalculat (`{spx_trough_abs}`) |
+| „De două ori, același motiv: banii pentru construcția AI” | legătura dintre căderea din noiembrie și cea de joi | lectura noastră, anunțată ca atare pe pagină | interpretare, nu fapt relatat |
+| Nvidia: avertismentul din raportul trimestrial | partenerii ei care închiriază putere de calcul („neocloud”) „have experienced, and may continue to experience, delays or changes in planned capital raising”; pe pagină: „partenerii ei care construiesc centre de date «au avut și pot avea în continuare întârzieri» la strângerea de capital” | TechCrunch (10 dec.), care citează raportul | sursă secundară, o publicație; raportul Nvidia nu a fost citit direct |
+| Broadcom, Nvidia, CoreWeave, Nebius, pe săptămână | +11%, −8%, −15%, −17% (rotunjite; fără graficul pe companii, cifrele stau în al treilea argument) | Yahoo Finance, `numbers.json` | da, recalculat |
 
 ## Ce nu a intrat în ediție
 
@@ -80,7 +85,7 @@ Citite pe 13 dec. 2026 pentru a vedea ce fapte lipseau din ediție; niciun fapt 
 - SiliconANGLE, Stocktwits, investingLive, Finviz (9–10 dec.): Broadcom.
 - Căutate și negăsite: Unhedged (FT), Points of Return (Bloomberg), Axios Markets, raportul săptămânal de fluxuri al BofA. Pagina preia de la ele doar forma (de ce contează, în cifre, ce urmărești, ce ne-ar contrazice), nu conținut.
 
-Verificate și nefolosite din această rundă: Broadcom garantează contracte de închiriere de putere de calcul pentru doi clienți, circa 50 mld. $ la finalul anului fiscal 2027 (Stocktwits); veniturile anualizate ale OpenAI, circa 50 mld. $ la final de noiembrie, cu aproape 20% sub ținta internă (Beinsure, „reportedly”); Nvidia scrie în raportul trimestrial că partenerii ei „au avut și pot avea în continuare întârzieri” la strângerea de capital (TechCrunch); randamentul obligațiunilor CoreWeave, 15% la mijlocul lui octombrie (Bloomberg, 17 oct.; nicio cifră pentru săptămâna aceasta); vânzările cu amănuntul din SUA, miercuri, consens 0,0% (CMC Markets prin MLQ); Banca Angliei, joi; cina Trump–Xi, marți; expirarea trimestrială a opțiunilor, vineri. Pentru Banca Angliei așteptările rămân contradictorii între surse, de aceea pagina numește doar BCE și Banca Japoniei.
+Verificate și nefolosite din această rundă: Broadcom garantează contracte de închiriere de putere de calcul pentru doi clienți, circa 50 mld. $ la finalul anului fiscal 2027 (Stocktwits); veniturile anualizate ale OpenAI, circa 50 mld. $ la final de noiembrie, cu aproape 20% sub ținta internă (Beinsure, „reportedly”); randamentul obligațiunilor CoreWeave, 15% la mijlocul lui octombrie (Bloomberg, 17 oct.; nicio cifră pentru săptămâna aceasta); vânzările cu amănuntul din SUA, miercuri, consens 0,0% (CMC Markets prin MLQ); Banca Angliei, joi; cina Trump–Xi, marți; expirarea trimestrială a opțiunilor, vineri. Pentru Banca Angliei așteptările rămân contradictorii între surse, de aceea pagina numește doar BCE și Banca Japoniei.
 
 ## Temele comparate
 
@@ -96,7 +101,7 @@ A a fost aleasă pentru că explică cea mai mare mișcare a săptămânii, rezu
 
 ## Ce s-a publicat, cuvânt cu cuvânt
 
-De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasul 8). Aceasta e varianta trimisă editorului pe 13 dec. 2026 noaptea, după feedbackul „nu e suficientă informație nouă”.
+De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasul 8). Aceasta e varianta trimisă editorului pe 13 dec. 2026 noaptea, după feedbackul „după grafic trebuie să construim explicația scăderii” (R21).
 
 ### Engleză
 
@@ -108,16 +113,20 @@ De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasu
 
 **Market Pulse. Every sector fell on Thursday. The S&P 500 is 9.6% below its October high.**
 
+- **November.** AI stocks were sold heavily, on fears that too much is being spent and that costly borrowing will slow data-centre building. On 20 November the index was 11.6% below its high.
+- **December.** The Fed and inflation held no surprise; on Wednesday stocks stood still. On Thursday, after the news from Nscale, the S&P 500 lost 2.9%.
+- **Our reading.** Twice, the same reason: money for building AI. In November, its price; now, its absence.
+
+- **Investor sentiment. Optimism just before the fall.** The survey closed on Wednesday: bulls were above their 37.5% long-run average, and bears had fallen from 51% to 36% in four weeks. On Thursday the VIX, the cost of protection against falls, rose from 20.7 to 26.2.
+
 **Is there still money for AI data centres?**
 
-- **Rates did not scare the market.** On Fed day, stocks stood still and the US 10-year interest rate fell from 5.01% to 4.92%. On Thursday inflation matched forecasts and the S&P 500 lost 2.9%.
 - **At least $30bn is missing.** Nscale has yet to raise that much to finish the campus. Guarantee talks with Nvidia are dragging on, and Anthropic can drop the contract, worth about $45bn, if Nscale does not deliver.
-- **The market chose; it did not sell everything.** Broadcom rose after raising its 2027 forecast for AI chip sales from $115bn to $125bn. Nvidia, an investor in Nscale, fell; so did CoreWeave and Nebius, which build data centres. Our reading: the doubt is over who pays for the building, not over demand.
+- **It is not a one-off.** Nvidia's quarterly report says its partners building data centres “have experienced, and may continue to experience, delays” in raising capital.
+- **The market chose; it did not sell everything.** Broadcom rose 11% after raising its 2027 forecast for AI chip sales from $115bn to $125bn. Nvidia, an investor in Nscale, fell 8%; CoreWeave and Nebius, which build data centres, fell 15% and 17%.
 
 - **What it means. For markets.** The ECB and the Bank of Japan decide on Thursday and Friday; rises are expected. The test is Oracle, on Monday: last quarter it invested $5bn more than its business brought in. If it cuts investment, the doubt reaches the chip sellers. We are wrong if Oracle and Micron report as expected and AI stocks still fall.
 - **What it means. For investors.** On Thursday a plain index fund lost too: about 95% of S&P 500 stocks fell. After the reports, option prices point to moves of about 14% in Oracle and in Micron. Which kind of AI you hold matters.
-
-- **Investor sentiment. Optimism just before the fall.** The survey closed on Wednesday with bulls above their 37.5% long-run average. Bears had fallen from 51% to 36% in four weeks, even though a rate rise was coming. Thursday's fall only shows in the next reading; the VIX, the cost of protection against falls, did jump on Thursday, from 20.7 to 26.2.
 
 ### Română
 
@@ -129,16 +138,20 @@ De comparat cu ce s-a întâmplat, fără a modifica textul (`WORKFLOW.md`, pasu
 
 **Market Pulse. Joi au scăzut toate sectoarele. S&P 500 e cu 9,6% sub maximul din octombrie.**
 
+- **Noiembrie.** Acțiunile AI au fost vândute masiv, de teamă că se cheltuiește prea mult și că împrumuturile scumpe încetinesc construcția centrelor de date. Pe 20 noiembrie, indicele era cu 11,6% sub maxim.
+- **Decembrie.** Fed și inflația nu au surprins; miercuri, acțiunile au stagnat. Joi, după vestea de la Nscale, S&P 500 a pierdut 2,9%.
+- **Lectura noastră.** De două ori, același motiv: banii pentru construcția AI. În noiembrie, prețul lor; acum, lipsa lor.
+
+- **Sentimentul investitorilor. Optimism chiar înaintea căderii.** Sondajul s-a închis miercuri: optimiștii erau peste media istorică de 37,5%, iar pesimiștii scăzuseră în patru săptămâni de la 51% la 36%. Joi, VIX, costul protecției împotriva scăderilor, a urcat de la 20,7 la 26,2.
+
 **Mai sunt bani pentru centrele de date AI?**
 
-- **Nu dobânzile au speriat piața.** În ziua majorării Fed, acțiunile au stat pe loc, iar dobânda SUA pe 10 ani a scăzut de la 5,01% la 4,92%. Joi, inflația a ieșit cât se aștepta, iar S&P 500 a pierdut 2,9%.
-- **Lipsesc cel puțin 30 de miliarde de dolari.** Atât are Nscale de strâns ca să termine campusul. Garanțiile negociate cu Nvidia întârzie, iar Anthropic poate renunța la contractul de circa 45 de miliarde dacă Nscale nu livrează.
-- **Piața a ales, nu a vândut tot.** Broadcom a urcat după ce și-a ridicat estimarea vânzărilor de cipuri AI pentru 2027, de la 115 la 125 de miliarde de dolari. Au căzut Nvidia, investitor în Nscale, și CoreWeave și Nebius, care construiesc centre de date. Lectura noastră: îndoiala e la cine plătește construcția, nu la cerere.
+- **Lipsesc cel puțin 30 de miliarde de dolari.** Atât are Nscale de strâns pentru campus. Garanțiile negociate cu Nvidia întârzie, iar Anthropic poate renunța la contractul de circa 45 de miliarde dacă Nscale nu livrează.
+- **Nu e un caz izolat.** Nvidia scrie în raportul trimestrial că partenerii ei care construiesc centre de date „au avut și pot avea în continuare întârzieri” la strângerea de capital.
+- **Piața a ales, nu a vândut tot.** Broadcom a urcat cu 11% după ce și-a ridicat estimarea vânzărilor de cipuri AI pentru 2027, de la 115 la 125 de miliarde de dolari. Nvidia, investitor în Nscale, a scăzut cu 8%; constructorii de centre de date CoreWeave și Nebius, cu 15% și 17%.
 
 - **Ce înseamnă. Pentru piețe.** BCE și Banca Japoniei decid joi și vineri; majorările sunt așteptate. Testul e Oracle, luni: trimestrul trecut a investit cu 5 miliarde de dolari mai mult decât i-a adus activitatea. Dacă reduce investițiile, îndoiala ajunge la vânzătorii de cipuri. Ne înșelăm dacă Oracle și Micron raportează cât se așteaptă, iar acțiunile AI tot scad.
-- **Ce înseamnă. Pentru investitor.** Joi a pierdut și cine are doar un fond pe indice: au scăzut circa 95% din acțiunile din S&P 500. După rapoarte, opțiunile arată mișcări așteptate de circa 14% la Oracle și la Micron. Contează ce fel de AI deții.
-
-- **Sentimentul investitorilor. Optimism chiar înaintea căderii.** Sondajul s-a închis miercuri, cu optimiștii peste media istorică de 37,5%. În patru săptămâni, pesimiștii scăzuseră de la 51% la 36%, deși Fed urma să majoreze dobânda. Căderea de joi apare abia în cifra viitoare; VIX, costul protecției împotriva scăderilor, a urcat însă joi de la 20,7 la 26,2.
+- **Ce înseamnă. Pentru investitor.** Joi a pierdut și cine are doar un fond pe indice: au scăzut circa 95% din acțiunile S&P 500. După rapoarte, opțiunile arată mișcări așteptate de circa 14% la Oracle și Micron. Contează ce fel de AI deții.
 
 Raportările sunt „după închiderea bursei americane” (16:00 la New York, 23:00 în România), fără oră exactă anunțată; pe pagină apare doar ziua.
 

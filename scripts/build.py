@@ -44,7 +44,7 @@ def fmt(x, decimals, lang, sign=False):
 
 # ---------- figures quoted in the text: computed here, written in the content as {name} ----------
 
-def figures(numbers, lang):
+def figures(numbers, lang, series=()):
     a, t10 = numbers["assets"], numbers["treasury"]["10 Yr"]
     fri = dt.date.fromisoformat(numbers["week_end_close"])
     thu = (fri - dt.timedelta(days=1)).isoformat()
@@ -66,6 +66,10 @@ def figures(numbers, lang):
     vix = a.get("^VIX", {}).get("days", {})                # the VIX the day before the fall and on the day
     if wed in vix and thu in vix:
         f["vix_wed"], f["vix_thu"] = (fmt(vix[k]["close"], 1, lang) for k in (wed, thu))
+    if series:                                            # the lowest close after the high of the chart's period, against that high
+        closes = [v for _, v in series]
+        ih = closes.index(max(closes))
+        f["spx_trough_abs"] = fmt(abs(min(closes[ih:]) / closes[ih] - 1) * 100, 1, lang) + "%"
     rec = numbers.get("facts", {}).get("spx_record_close")
     if rec:                                               # how far the index closed below its record close
         f["spx_dd_abs"] = fmt(abs(rec["drawdown_pct"]), 1, lang) + "%"
@@ -218,13 +222,19 @@ def line_svg(dates, closes, week_from, lang, caption, width_mm, height, theme, h
     return "\n".join(o)
 
 
-def index_chart(edition_dir, numbers, c, lang):
-    """Market Pulse: the S&P 500's daily closes over the last months, the week the edition is about in orange."""
-    ch = c["chart"]
+def index_series(edition_dir, numbers, months=6):
+    """The S&P 500's daily closes over the last `months` months, up to the close the edition's prices run to."""
     end = dt.date.fromisoformat(numbers["week_end_close"])
-    start = (end - dt.timedelta(days=round(30.5 * ch.get("months", 6)))).isoformat()
-    rows = [(r["date"], float(r["close"])) for r in csv.DictReader(open(os.path.join(edition_dir, "data", "daily.csv")))
+    start = (end - dt.timedelta(days=round(30.5 * months))).isoformat()
+    return [(r["date"], float(r["close"])) for r in csv.DictReader(open(os.path.join(edition_dir, "data", "daily.csv")))
             if r["symbol"] == "^GSPC" and start <= r["date"] <= end.isoformat()]
+
+
+def index_chart(edition_dir, numbers, c, lang):
+    """Market Pulse, in every edition: the S&P 500's daily closes over the last months, with the last high and the
+    last close named and the week the edition is about in orange."""
+    ch = c["chart"]
+    rows = index_series(edition_dir, numbers, ch.get("months", 6))
     return line_svg([d for d, _ in rows], [v for _, v in rows], numbers["week_start_close"], lang, ch["caption"], COL_MM,
                     c.get("layout", {}).get("chart_height", 300), LIGHT, ch["high_word"])
 
@@ -258,14 +268,15 @@ def build(edition_dir, lang):
     numbers = json.load(open(os.path.join(edition_dir, "data", "numbers.json")))
     sent_path = os.path.join(edition_dir, "data", "sentiment.json")
     numbers["sentiment"] = json.load(open(sent_path)) if os.path.exists(sent_path) else None
-    c = fill(json.load(open(os.path.join(edition_dir, f"content.{lang}.json"))), figures(numbers, lang))
+    raw = json.load(open(os.path.join(edition_dir, f"content.{lang}.json")))
+    c = fill(raw, figures(numbers, lang, index_series(edition_dir, numbers, raw["chart"].get("months", 6))))
     env = Environment(loader=FileSystemLoader(os.path.join(ROOT, "template")), autoescape=False,
                       trim_blocks=True, lstrip_blocks=True)
     out_dir = os.path.join(edition_dir, "build")
     os.makedirs(out_dir, exist_ok=True)
     rel = os.path.relpath(ROOT, out_dir)
     html = env.get_template("edition.html.j2").render(
-        lang=lang, c=c, chart_svg=(index_chart(edition_dir, numbers, c, lang) if c["chart"].get("kind") == "line" else days_chart(numbers, c, lang)), week_svg=week_chart(numbers, c, lang), sent=numbers["sentiment"],
+        lang=lang, c=c, chart_svg=(index_chart(edition_dir, numbers, c, lang) if c["chart"].get("kind") == "line" else days_chart(numbers, c, lang)), week_svg=(week_chart(numbers, c, lang) if c.get("week_chart") else ""), sent=numbers["sentiment"],
         css_href=f"{rel}/template/edition.css", logo_href=f"{rel}/brand/logo.png")
     # the stylesheet resolves fonts relative to itself (../brand/fonts)
     html_path = os.path.join(out_dir, f"market-outlook-{date}-{lang}.html")

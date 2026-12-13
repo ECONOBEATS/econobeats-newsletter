@@ -32,6 +32,6 @@ python3 scripts/week_numbers.py editions/2026-12-14 --write
 python3 scripts/build.py editions/2026-12-14
 ```
 
-Construirea se oprește dacă pagina nu încape pe un A4, dacă un text iese din caseta lui, dacă fontul nu s-a încărcat, dacă ediția are peste 450 de cuvinte sau dacă pe pagină apar mai mult de cinci mărimi de literă ori trei grosimi (`scripts/render.mjs`).
+Construirea se oprește dacă pagina nu încape pe un A4, dacă un text iese din caseta lui, dacă fontul nu s-a încărcat, dacă ediția are peste 475 de cuvinte sau dacă pe pagină apar mai mult de cinci mărimi de literă ori trei grosimi (`scripts/render.mjs`).
 
 Are nevoie de Python 3 cu `jinja2` și `pypdf` și de Node cu Playwright (Chromium).

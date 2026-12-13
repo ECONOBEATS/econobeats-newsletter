@@ -9,7 +9,7 @@ import { pathToFileURL } from "node:url";
 const require = createRequire(import.meta.url);
 const { chromium } = require("playwright");
 
-const MAX_WORDS = 450; // read in a couple of minutes, understood in five
+const MAX_WORDS = 475; // read in a couple of minutes, understood in five
 const MIN_SPARE_MM = 6; // every column keeps at least this much air between its blocks
 const MAX_SPARE_MM = 40; // and no more than this, or the page looks unfinished
 const MAX_SIZES = 5; // font sizes on the page

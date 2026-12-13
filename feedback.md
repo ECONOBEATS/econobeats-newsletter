@@ -91,6 +91,15 @@ Apoi: „pentru S&P 500 pune grafic serie de timp”.
 |---|---|---|---|
 | S&P 500 ca serie de timp | linia închiderilor zilnice pe șase luni, cu maximul din octombrie și ultima închidere numite, săptămâna trecută în portocaliu; barele pe zile au ieșit | 3. Prelucrarea datelor | aplicat, R20; perioada aleasă de mine |
 
+Apoi: „Păstrează în fiecare newsletter grafic serie de timp cu sp500 și evidențiată ultima săptămână pe grafic, prețul curent și last high. Foarte bun titlul de la market pulse. După grafic trebuie să construim explicația scăderii. Graficul cu Broadcom Micron Oracle etc mi se pare inutil, scoate-l”.
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| seria de timp S&P 500 în fiecare ediție, cu ultima săptămână, prețul curent și ultimul maxim | regulă fixă în pasul 3; graficul rămâne cum e | 3. Prelucrarea datelor | aplicat, R21 |
+| titlul din „Market Pulse” e foarte bun | păstrat neschimbat („Joi au scăzut toate sectoarele. S&P 500 e cu 9,6% sub maximul din octombrie.”); modelul: ce s-a întâmplat + unde e indicele față de un reper numit | 5. Redactarea | confirmat de editor |
+| după grafic, explicația scăderii | trei paragrafe sub grafic: noiembrie, decembrie, lectura noastră | 4. Analiza, 5. Redactarea | aplicat, R21; textul e propunerea mea, de confirmat |
+| graficul cu Broadcom, Micron, Oracle e inutil | scos; cifrele companiilor au trecut în al treilea argument | 3. Prelucrarea datelor | aplicat, R21 |
+
 ### Cititori
 
 Niciun feedback: ediția nu a fost încă trimisă.
@@ -103,17 +112,19 @@ Nu există: ediția nu a fost încă trimisă.
 
 - Atribuirea scăderii de joi rămâne parțială: pauza Nscale a fost anunțată miercuri, vânzările au început joi dimineață și au cuprins aproape toate acțiunile (circa 95% din S&P 500, după AP). După scoaterea casetei „Ce nu putem spune sigur”, pagina spune ordinea evenimentelor și cine a scăzut mai mult, iar titlul spune doar că nu Fed a fost cauza (acțiunile nu s-au mișcat în ziua deciziei, iar dobânda pe 10 ani a scăzut). Cititorul va înțelege totuși că pauza Nscale e cauza: e riscul acestei forme scurte, de urmărit la reacțiile cititorilor.
 - Primele două variante au fost respinse pentru același motiv de fond: am adăugat (casete, cifre, rezerve, explicații) în loc să aleg. De urmărit la ediția următoare dacă prima variantă trece fără tăieri; dacă nu, limita de cuvinte coboară din nou.
-- Graficul pe săptămână arată că Oracle (−0,4%) și Micron (+4,1%) nu au scăzut odată cu CoreWeave și Nebius. Le-am lăsat în grafic, pentru că sunt companiile temei; cititorul vede astfel că vânzările au fost concentrate la cei care construiesc și închiriază centre de date, nu la toți furnizorii AI. De la R16, graficul are și Broadcom și Nvidia, iar al treilea argument comentează diferența.
+- (Înainte de R21, când graficul pe companii a fost scos la cererea editorului.) Graficul pe săptămână arată că Oracle (−0,4%) și Micron (+4,1%) nu au scăzut odată cu CoreWeave și Nebius. Le-am lăsat în grafic, pentru că sunt companiile temei; cititorul vede astfel că vânzările au fost concentrate la cei care construiesc și închiriază centre de date, nu la toți furnizorii AI. De la R16, graficul are și Broadcom și Nvidia, iar al treilea argument comentează diferența.
 - Fără cardurile cu cifre, scăderea petrolului (−9,4%) nu mai apare nicăieri pe pagină, deși a fost o mișcare mare a săptămânii (dobânda pe 10 ani a revenit, ca argument). E o alegere a editorului („temele discutate în newsletter”); de urmărit dacă lipsesc cititorilor.
 - Am ales sondajul AAII ca indicator de sentiment fără să-l întreb pe editor care indicator îl vrea. Alternative verificate în aceeași seară: indicele Fear & Greed al CNN (nu am găsit valoarea de vineri la sursă) și VIX (îl avem în date: 20,7 în ziua deciziei Fed, 26,2 joi, 23,3 vineri), care măsoară însă prețul protecției, nu părerea investitorilor.
 - Sondajul AAII s-a încheiat miercuri, înainte de căderea de joi. Paragraful spune asta; riscul e ca cititorul să citească bara ca pe starea de azi.
-- Ediția are acum 449 de cuvinte în engleză și 446 în română, după ce limita a urcat la 450 (R16). Editorul a cerut întâi mai puțin text, apoi mai multă informație: am scos repetările și am pus fapte în locul lor, dar pagina e mai plină decât cea pe care o acceptase. De urmărit dacă i se pare din nou încărcată.
+- Ediția are acum 470 de cuvinte în engleză și 475 în română, după ce limita a urcat la 475 (R21: explicația de sub grafic a luat locul graficului pe companii; 450 la R16). Editorul a cerut întâi mai puțin text, apoi mai multă informație: am scos repetările și am pus fapte în locul lor, dar pagina e mai plină decât cea pe care o acceptase. De urmărit dacă i se pare din nou încărcată.
 - Mișcările deduse din opțiuni („circa 14%” la Oracle și la Micron) au câte o singură sursă secundară (Que pentru Oracle, Chip Dispatch pentru Micron: 13,54%). Le-am publicat cu „circa”; nu le-am putut verifica într-un lanț de opțiuni.
 - „Lipsesc cel puțin 30 de miliarde de dolari” vine din Bloomberg (documentele de listare ale Nscale), citit prin două publicații care îl citează, nu direct.
 - Broadcom garantează contracte de închiriere de putere de calcul pentru doi clienți (circa 50 mld. $ la finalul anului fiscal 2027, după Stocktwits). Faptul nuanțează ideea „îndoiala e la cine plătește construcția”: și un vânzător de cipuri poartă o parte din risc. Nu a intrat pe pagină; e în `sources.md`.
 - „Ne înșelăm dacă…” a revenit pe pagină, la finalul paragrafului „Pentru piețe”.
 - Cele două limbi au acum aceeași mărime de literă; reducerea de 3% a textului în română a dispărut odată cu scurtarea.
 - Cifrele Oracle și Micron vin din copii ale comunicatelor de presă, nu direct de pe site-urile companiilor. De verificat la sursă la ediția următoare care le folosește.
+- Explicația de sub grafic spune o singură cauză pentru noiembrie (cheltuielile AI și împrumuturile scumpe), deși relatările zilei dau și altele (alegerile din SUA, plecarea lui Jensen Huang de la Nvidia; 24/7 Wall St: „nicio cauză unică”). E cauza din titlurile AP și NPR și se leagă de tema ediției; riscul e că pagina face povestea mai curată decât a fost. Celelalte cauze sunt în `sources.md`.
+- Avertismentul Nvidia („au avut și pot avea în continuare întârzieri”) e citat după TechCrunch, nu din raportul companiei; pe pagină, „neocloud” a devenit „parteneri care construiesc centre de date”.
 
 ### De comparat după 18 decembrie
 

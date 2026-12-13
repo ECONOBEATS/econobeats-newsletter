@@ -17,7 +17,21 @@
   }
  ],
  "pulse": {
-  "title": "Joi au scăzut toate sectoarele. S&amp;P 500 e cu {spx_dd_abs} sub maximul din octombrie."
+  "title": "Joi au scăzut toate sectoarele. S&amp;P 500 e cu {spx_dd_abs} sub maximul din octombrie.",
+  "explain": [
+   [
+    "Noiembrie.",
+    "Acțiunile AI au fost vândute masiv, de teamă că se cheltuiește prea mult și că împrumuturile scumpe încetinesc construcția centrelor de date. Pe 20 noiembrie, indicele era cu {spx_trough_abs} sub maxim."
+   ],
+   [
+    "Decembrie.",
+    "Fed și inflația nu au surprins; miercuri, acțiunile au stagnat. Joi, după vestea de la Nscale, S&amp;P 500 a pierdut {spx_thu_abs}."
+   ],
+   [
+    "Lectura noastră.",
+    "De două ori, același motiv: banii pentru construcția AI. În noiembrie, prețul lor; acum, lipsa lor."
+   ]
+  ]
  },
  "chart": {
   "kind": "line",
@@ -29,16 +43,16 @@
   "question": "Mai sunt bani pentru centrele de date AI?",
   "reasons": [
    [
-    "Nu dobânzile au speriat piața.",
-    "În ziua majorării Fed, acțiunile au stat pe loc, iar dobânda SUA pe 10 ani a scăzut de la {ust10_tue} la {ust10_wed}. Joi, inflația a ieșit cât se aștepta, iar S&amp;P 500 a pierdut {spx_thu_abs}."
+    "Lipsesc cel puțin 30 de miliarde de dolari.",
+    "Atât are Nscale de strâns pentru campus. Garanțiile negociate cu Nvidia întârzie, iar Anthropic poate renunța la contractul de circa 45 de miliarde dacă Nscale nu livrează."
    ],
    [
-    "Lipsesc cel puțin 30 de miliarde de dolari.",
-    "Atât are Nscale de strâns ca să termine campusul. Garanțiile negociate cu Nvidia întârzie, iar Anthropic poate renunța la contractul de circa 45 de miliarde dacă Nscale nu livrează."
+    "Nu e un caz izolat.",
+    "Nvidia scrie în raportul trimestrial că partenerii ei care construiesc centre de date „au avut și pot avea în continuare întârzieri” la strângerea de capital."
    ],
    [
     "Piața a ales, nu a vândut tot.",
-    "Broadcom a urcat după ce și-a ridicat estimarea vânzărilor de cipuri AI pentru 2027, de la 115 la 125 de miliarde de dolari. Au căzut Nvidia, investitor în Nscale, și CoreWeave și Nebius, care construiesc centre de date. Lectura noastră: îndoiala e la cine plătește construcția, nu la cerere."
+    "Broadcom a urcat cu {avgo_w_abs} după ce și-a ridicat estimarea vânzărilor de cipuri AI pentru 2027, de la 115 la 125 de miliarde de dolari. Nvidia, investitor în Nscale, a scăzut cu {nvda_w_abs}; constructorii de centre de date CoreWeave și Nebius, cu {crwv_w_abs} și {nbis_w_abs}."
    ]
   ],
   "means_label": "Ce înseamnă",
@@ -49,7 +63,7 @@
    ],
    [
     "Pentru investitor.",
-    "Joi a pierdut și cine are doar un fond pe indice: au scăzut circa 95% din acțiunile din S&amp;P 500. După rapoarte, opțiunile arată mișcări așteptate de circa 14% la Oracle și la Micron. Contează ce fel de AI deții."
+    "Joi a pierdut și cine are doar un fond pe indice: au scăzut circa 95% din acțiunile S&amp;P 500. După rapoarte, opțiunile arată mișcări așteptate de circa 14% la Oracle și Micron. Contează ce fel de AI deții."
    ]
   ]
  },
@@ -64,27 +78,6 @@
  "layout": {
   "chart_height": 290
  },
- "week_chart": {
-  "symbols": [
-   "AVGO",
-   "MU",
-   "ORCL",
-   "^GSPC",
-   "NVDA",
-   "CRWV",
-   "NBIS"
-  ],
-  "labels": [
-   "Broadcom",
-   "Micron",
-   "Oracle",
-   "S&amp;P 500",
-   "Nvidia",
-   "CoreWeave",
-   "Nebius"
-  ],
-  "caption": "Variația din săptămâna 7–11 decembrie 2026. Sursa: Yahoo Finance."
- },
  "sentiment": {
   "title": "Sentimentul investitorilor",
   "labels": [
@@ -94,7 +87,7 @@
   ],
   "caption": "Sondajul AAII printre investitorii individuali din SUA, săptămâna încheiată miercuri, 9 decembrie 2026.",
   "lead": "Optimism chiar înaintea căderii.",
-  "text": "Sondajul s-a închis miercuri, cu optimiștii peste media istorică de {sent_bull_avg}. În patru săptămâni, pesimiștii scăzuseră de la {sent_bear_4w0} la {sent_bear0}, deși Fed urma să majoreze dobânda. Căderea de joi apare abia în cifra viitoare; VIX, costul protecției împotriva scăderilor, a urcat însă joi de la {vix_wed} la {vix_thu}.",
+  "text": "Sondajul s-a închis miercuri: optimiștii erau peste media istorică de {sent_bull_avg}, iar pesimiștii scăzuseră în patru săptămâni de la {sent_bear_4w0} la {sent_bear0}. Joi, VIX, costul protecției împotriva scăderilor, a urcat de la {vix_wed} la {vix_thu}.",
   "shares": [
    "{sent_bull}",
    "{sent_neutral}",

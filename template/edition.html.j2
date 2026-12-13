@@ -28,10 +28,17 @@
         {{ chart_svg }}
         <figcaption>{{ c.chart.caption }}</figcaption>
       </figure>
+      {% if c.pulse.explain %}
+      <div class="explain">
+        {% for w in c.pulse.explain %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
+      </div>
+      {% endif %}
+      {% if week_svg %}
       <figure>
         {{ week_svg }}
         <figcaption>{{ c.week_chart.caption }}</figcaption>
       </figure>
+      {% endif %}
       <div class="sent">
         <div class="sec">{{ c.sentiment.title }}</div>
         <div class="meter">
