@@ -1,0 +1,156 @@
+/* EconoBeats Market Outlook, one A4 page, brochure layout.
+   Brand sources (nothing here is invented, see WORKFLOW.md step 7):
+   - font: Geist, the site and platform font (econobeats repo, src/app/layout.tsx); large titles light (300)
+   - logo: brand/logo.png, the white logo of the site header, on the near-black of the platform and report covers
+   - near-black #0C0C0E with a blue light and a fine grid that fades out: the background of the platform's
+     Account / Contact pages (.pstage), blue light only, no amber
+   - navy #102D43: the wordmark colour of brand/logo-navy.png and the title band of report covers
+   - blue #1060D0 and orange #F5871E: the value and accent colours of report covers; orange is --eb-acc
+   - orange tick left of a section title: the platform's title signature (docs/2-DESIGN-SYSTEM.md, section 4)
+   - "Market Outlook — Newsletter", "Subscribe Free" and the line under them: the site's own newsletter texts */
+
+@font-face { font-family: "Geist"; font-weight: 300; src: url("../brand/fonts/Geist-Light.ttf"); }
+@font-face { font-family: "Geist"; font-weight: 400; src: url("../brand/fonts/Geist-Regular.ttf"); }
+@font-face { font-family: "Geist"; font-weight: 500; src: url("../brand/fonts/Geist-Medium.ttf"); }
+@font-face { font-family: "Geist"; font-weight: 600; src: url("../brand/fonts/Geist-SemiBold.ttf"); }
+@font-face { font-family: "Geist"; font-weight: 700; src: url("../brand/fonts/Geist-Bold.ttf"); }
+
+:root {
+  --navy: #102D43;
+  --black: #0C0C0E;
+  --blue: #1060D0;
+  --acc: #F5871E;
+  --ink: #16212B;        /* body text */
+  --ink-2: #4A5560;      /* secondary text */
+  --ink-3: #6A6A6A;      /* labels, as on report covers */
+  --line: #D9DEE3;
+  --wash: #F3F6F9;
+  --on-dark-2: #C9D2DB;  /* secondary text on the dark surfaces */
+  --on-dark-3: #93A0AD;  /* small print on the dark surfaces */
+  --side: 13mm;
+}
+
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: "Geist", Arial, sans-serif; color: var(--ink); font-size: 8.1pt; line-height: 1.42;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 210mm; height: 297mm; display: grid; grid-template-rows: auto minmax(0, 1fr) auto auto; overflow: hidden; background: #fff; }
+p { margin: 0; }
+b, strong { font-weight: 600; }
+
+/* ---------- section label with the orange tick ---------- */
+.sec { display: flex; align-items: center; gap: 1.8mm; font-size: 6.9pt; font-weight: 600; letter-spacing: .13em;
+  text-transform: uppercase; color: var(--navy); }
+.sec::before { content: ""; width: 1.1mm; height: 3.2mm; background: var(--acc); border-radius: .3mm; }
+
+/* ---------- cover ---------- */
+.hero { position: relative; background: var(--black); color: #fff; padding: 7mm var(--side) 4.2mm; overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: 0;
+  background: radial-gradient(125mm 78mm at 88% -12%, rgba(16, 96, 208, .62), rgba(16, 96, 208, 0) 70%),
+              radial-gradient(90mm 60mm at -8% 118%, rgba(16, 45, 67, .95), rgba(16, 45, 67, 0) 72%); }
+.hero::after { content: ""; position: absolute; inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, .085) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(255, 255, 255, .085) 1px, transparent 1px);
+  background-size: 7mm 7mm;
+  -webkit-mask-image: radial-gradient(120mm 80mm at 82% 0%, #000 0%, transparent 78%);
+          mask-image: radial-gradient(120mm 80mm at 82% 0%, #000 0%, transparent 78%); }
+.hero > * { position: relative; z-index: 1; }
+.hero-top { display: flex; align-items: center; justify-content: space-between; }
+.hero-top img { height: 5.6mm; display: block; }
+.hero-top .tag { display: flex; align-items: center; gap: 2.4mm; font-size: 7pt; color: var(--on-dark-2); }
+.hero-top .tag b { color: #fff; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+  padding: 1.1mm 2.6mm; border: 1px solid rgba(255, 255, 255, .28); border-radius: 1.2mm; }
+h1 { margin: 6.4mm 0 0; font-size: 21.6pt; line-height: 1.09; font-weight: 300; letter-spacing: -.012em; white-space: nowrap; }
+h1 em { font-style: normal; color: var(--acc); }
+.deck { margin-top: 2.6mm; font-size: 9.6pt; line-height: 1.38; font-weight: 300; color: #E6EBF0; max-width: 150mm; }
+.stats { margin-top: 4.6mm; display: grid; grid-template-columns: repeat(6, 1fr); gap: 2mm; }
+.stat { padding: 2mm 2.5mm 1.9mm; border: 1px solid rgba(255, 255, 255, .14); border-radius: 1.8mm;
+  background: rgba(255, 255, 255, .055); min-width: 0; }
+.stat .l { font-size: 5.5pt; letter-spacing: .04em; text-transform: uppercase; color: var(--on-dark-2); white-space: nowrap; overflow: hidden; }
+.stat .v { margin-top: .4mm; font-size: 14pt; line-height: 1.15; font-weight: 500; white-space: nowrap; overflow: hidden; }
+.stat .d { margin-top: .3mm; font-size: 7.6pt; color: #fff; display: flex; align-items: center; gap: 1.1mm; }
+.stat .d svg { width: 2.1mm; height: 2.1mm; flex: none; }
+.statnote { margin-top: 1.7mm; font-size: 5.7pt; color: var(--on-dark-3); }
+
+/* ---------- body: two columns ---------- */
+.body { padding: 5mm var(--side) 4.2mm; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 7mm; min-height: 0; }
+.col { display: flex; flex-direction: column; justify-content: space-between; min-height: 0; }
+.col > * { flex: none; }
+h2 { margin: 1.3mm 0 0; font-size: 13.4pt; line-height: 1.16; font-weight: 600; color: var(--navy); letter-spacing: -.005em; }
+
+/* Market Pulse: three figures */
+.fact { padding-top: 2.3mm; margin-top: 2.3mm; border-top: 1px solid var(--line); }
+.fact .fh { display: flex; align-items: center; gap: 3.2mm; }
+.fact .fig { flex: none; min-width: 21mm; font-size: 18pt; line-height: 1; font-weight: 300; color: var(--blue); letter-spacing: -.02em; white-space: nowrap; }
+.fact .fl { font-size: 7.5pt; font-weight: 600; color: var(--navy); line-height: 1.28; }
+.fact p { margin-top: 1.3mm; font-size: 7.8pt; line-height: 1.42; }
+.open { margin-top: 2.6mm; padding: 2mm 2.8mm; background: var(--wash); border-radius: 1.8mm; font-size: 7.5pt; line-height: 1.4;
+  color: var(--ink-2); }
+.open b { color: var(--navy); }
+
+figure { margin: 2.6mm 0 0; padding: 2.4mm 2.8mm 1.9mm; border: 1px solid var(--line); border-radius: 2.2mm; }
+figure .ft { font-size: 8.4pt; font-weight: 600; color: var(--navy); line-height: 1.25; }
+figure .fs { font-size: 6.3pt; color: var(--ink-3); margin: .3mm 0 1.6mm; }
+figure svg { display: block; width: 100%; height: auto; }
+figcaption { font-size: 5.6pt; color: var(--ink-3); margin-top: .8mm; }
+
+/* Theme of the Week */
+.q { background: var(--navy); color: #fff; border-radius: 2.4mm; padding: 3.3mm 4.2mm 3.7mm; }
+.q .sec { color: #fff; }
+.q h2 { color: #fff; font-weight: 300; font-size: 13.4pt; line-height: 1.17; margin-top: 1.8mm; }
+.cos { margin-top: 2.4mm; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.4mm; }
+.co { border: 1px solid var(--line); border-radius: 2.2mm; padding: 2.5mm 2.9mm 2.6mm; }
+.co .h { display: flex; align-items: center; justify-content: space-between; gap: 1.8mm; }
+.co .n { font-size: 11.5pt; font-weight: 600; color: var(--navy); line-height: 1.1; }
+.co .r { font-size: 5.4pt; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-2);
+  background: var(--wash); border-radius: .9mm; padding: .5mm 1.4mm; white-space: nowrap; }
+.co .w { margin-top: .8mm; font-size: 6.5pt; color: var(--ink-3); line-height: 1.28; }
+.co .big { margin-top: 2.2mm; font-size: 17pt; line-height: 1; font-weight: 300; color: var(--blue); letter-spacing: -.02em; white-space: nowrap; }
+.co .bl { margin-top: .9mm; font-size: 7pt; font-weight: 600; color: var(--navy); line-height: 1.3; }
+.co p { margin-top: 1.2mm; padding-top: 1.2mm; border-top: 1px solid var(--line); font-size: 7pt; line-height: 1.38; color: var(--ink-2); }
+
+.scn { margin-top: 2.6mm; }
+.scn .sh { font-size: 8.4pt; font-weight: 600; color: var(--navy); }
+.sc { display: grid; grid-template-columns: 5mm minmax(0, 1fr); padding: 1.35mm 0; border-top: 1px solid var(--line); font-size: 7.3pt; line-height: 1.36; }
+.scn .sh + .sc { margin-top: 1.1mm; }
+.sc .i { font-size: 7pt; font-weight: 600; color: var(--acc); }
+.sc .nm { font-weight: 600; color: var(--navy); font-size: 7.7pt; }
+.sc .k { font-weight: 600; color: var(--ink); }
+.sc .then { color: var(--ink-2); }
+.wrong { padding-top: 1.9mm; border-top: 1px solid var(--line); font-size: 7.5pt; line-height: 1.4; }
+.wrong b { color: var(--navy); }
+
+.watch { margin-top: 2.4mm; background: var(--black); color: #fff; border-radius: 2.2mm; border-left: 1.3mm solid var(--acc);
+  padding: 2.4mm 3.4mm 2.5mm 3.2mm; }
+.watch .t { font-size: 6.9pt; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; color: var(--acc); }
+.watch .it { margin-top: 1.2mm; font-size: 7.5pt; line-height: 1.38; color: #E6EBF0; }
+.watch .it b { color: #fff; }
+.watch .rd { margin-top: 1.5mm; padding-top: 1.4mm; border-top: 1px solid rgba(255, 255, 255, .2); font-size: 7.4pt; line-height: 1.38;
+  color: #E6EBF0; }
+
+/* ---------- the week ahead ---------- */
+.cal { background: var(--wash); padding: 2.8mm var(--side) 2.9mm; }
+.days { margin-top: 1.6mm; display: grid; grid-template-columns: 1fr 1fr 1fr 1.25fr 1.25fr; gap: 2mm; }
+.day { background: #fff; border-radius: 1.8mm; padding: 1.5mm 2.4mm 1.6mm; font-size: 6.6pt; line-height: 1.33; color: var(--ink); min-width: 0; }
+.day b { display: block; font-size: 7.3pt; color: var(--navy); padding-bottom: .7mm; margin-bottom: .2mm; border-bottom: .5mm solid var(--acc); }
+.day span { display: block; margin-top: .8mm; }
+
+/* ---------- base: subscribe + small print ---------- */
+.base { background: var(--black); color: #fff; padding: 2.9mm var(--side) 2.7mm; position: relative; overflow: hidden; }
+.base::before { content: ""; position: absolute; inset: 0;
+  background: radial-gradient(90mm 40mm at 100% 0%, rgba(16, 96, 208, .5), rgba(16, 96, 208, 0) 72%); }
+.base > * { position: relative; }
+.cta { display: flex; align-items: center; justify-content: space-between; gap: 6mm; }
+.cta .a { flex: none; }
+.cta .a .t { font-size: 12pt; font-weight: 300; line-height: 1.15; }
+.cta .a .s { margin-top: .5mm; font-size: 7.3pt; color: var(--on-dark-2); }
+.cta .m { flex: 1; font-size: 7.2pt; line-height: 1.38; color: var(--on-dark-2); padding-left: 5mm; border-left: 1px solid rgba(255, 255, 255, .2); }
+.cta .m b { color: #fff; }
+.cta .b { flex: none; text-align: center; }
+.cta .btn { display: inline-block; background: var(--acc); color: var(--black); font-size: 8.6pt; font-weight: 600;
+  padding: 1.6mm 5mm; border-radius: 1.4mm; text-decoration: none; }
+.cta .u { margin-top: .7mm; font-size: 6.8pt; color: #fff; letter-spacing: .02em; }
+.fine { margin-top: 2mm; padding-top: 1.6mm; border-top: 1px solid rgba(255, 255, 255, .16); font-size: 5.35pt; line-height: 1.38;
+  color: var(--on-dark-3); }
+.fine .c { color: var(--on-dark-2); }
