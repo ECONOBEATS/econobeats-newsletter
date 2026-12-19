@@ -89,11 +89,41 @@ def figures(numbers, lang, series=()):
         f["si_gap_narrowed"] = str(g["gap_narrower_after_21d"])
         f["si_gap_by_prices"] = str(g["closed_mostly_by_prices_rising"])
         f["si_gap_by_words"] = str(g["gap_narrower_after_21d"] - g["closed_mostly_by_prices_rising"])
+    if si and si["analysis"].get("options_minus_prices"):  # protection cheap while prices are weak: how it ended before
+        o = si["analysis"]["options_minus_prices"]
+        f["si_op_cases"], f["si_op_narrowed"] = str(o["episodes_with_21d_known"]), str(o["gap_narrower_after_21d"])
+        f["si_op_by_prices"], f["si_op_spx_up"] = str(o["closed_mostly_by_prices_rising"]), str(o["spx_higher_after_21d"])
     for sym in ("NBIS", "CRWV", "VRT", "MU", "ORCL", "NVDA", "CAT", "AVGO", "META"):
         if sym in a:
             f[sym.lower() + "_w"] = pct(a[sym]["week_pct"])
             f[sym.lower() + "_w_abs"] = fmt(abs(a[sym]["week_pct"]), 0, lang) + "%"
             f[sym.lower() + "_ytd"] = pct(a[sym]["ytd_pct"])
+            for day, r in a[sym]["days"].items():        # one day's move: {mu_fri_abs}, {nvda_thu_abs}
+                wd = ("mon", "tue", "wed", "thu", "fri")[dt.date.fromisoformat(day).weekday()]
+                f["%s_%s_abs" % (sym.lower(), wd)] = fmt(abs(r["pct"]), 0, lang) + "%"
+                f["%s_%s_abs1" % (sym.lower(), wd)] = fmt(abs(r["pct"]), 1, lang) + "%"
+    for sym in ("XLK", "XLF", "XLE", "XLV", "XLY", "XLP", "XLI", "XLU", "XLB", "XLRE", "XLC", "RSP"):
+        if sym in a:                                      # sector funds and the equal-weight index, on the week
+            f[sym.lower() + "_w_abs"] = fmt(abs(a[sym]["week_pct"]), 1, lang) + "%"
+    f["spx_week_abs"] = fmt(abs(a["^GSPC"]["week_pct"]), 1, lang) + "%"
+    f["spx_ytd_abs"] = fmt(abs(a["^GSPC"]["ytd_pct"]), 1, lang) + "%"
+    f["ust10_bp"] = str(abs(t10["change_bp"]))
+    facts = numbers.get("facts", {})
+    if facts.get("spx_week_low"):                         # the week's lowest close and the rise from it
+        f["spx_low_dd_abs"] = fmt(abs(facts["spx_week_low"]["below_record_pct"]), 1, lang) + "%"
+        f["spx_from_low_abs"] = fmt(abs(facts["spx_week_low"]["to_week_close_pct"]), 1, lang) + "%"
+    if facts.get("spx_last3_sessions"):
+        f["spx_3d_abs"] = fmt(abs(facts["spx_last3_sessions"]["pct"]), 1, lang) + "%"
+    if facts.get("ust10_on_spx_record_day"):
+        f["ust10_record_day"] = fmt(facts["ust10_on_spx_record_day"]["level"], 1, lang) + "%"
+    if facts.get("fed_next_meeting"):                     # the futures-implied chance of a 25-point move at the next meeting
+        f["fed_hike_pct"] = "%d%%" % facts["fed_next_meeting"]["hike_25bp_pct"]
+    if si:                                                # what stands behind the index, for the analysis under it
+        i = si["inputs"]
+        f["si_vix"] = fmt(i["vix"], 1, lang)
+        f["si_sectors_up"] = str(round(i["sector_funds_above_50d_avg_share"] * 11))
+    if s:
+        f["sent_bull1"], f["sent_bear1"] = (fmt(s[k], 1, lang) + "%" for k in ("bull", "bear"))
     return f
 
 

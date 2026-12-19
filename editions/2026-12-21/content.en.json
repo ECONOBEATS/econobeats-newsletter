@@ -1,0 +1,89 @@
+{
+ "date_long": "Monday, 21 December 2026",
+ "kicker": "Market Outlook · Monday, 21 December 2026",
+ "headline": "Stocks came back in three days. <em>Rates rose too.</em>",
+ "cards": [
+  {
+   "title": "Oracle and Micron",
+   "text": "Both reported above expectations. Oracle is keeping its investment plan; Micron's revenue more than quadrupled in a year."
+  },
+  {
+   "title": "Central banks",
+   "text": "After the Fed, the ECB raised its rate to 2.75% and the Bank of Japan to 1.5%. Both as expected."
+  },
+  {
+   "title": "Christmas week",
+   "text": "Wednesday: core PCE inflation; 3.3% expected, as in October. US markets close early on Thursday, shut on Friday."
+  }
+ ],
+ "pulse": {
+  "title": "From Tuesday's low, the S&amp;P 500 has risen {spx_from_low_abs}. It is {spx_dd_abs} below its October high.",
+  "explain": [
+   "On Tuesday the index stood {spx_low_dd_abs} below the high, under its November low. Producer prices excluding food and energy had risen twice as fast as forecast and deepened the fear of Fed rate rises.",
+   "The best three days since April 2025 followed. On Thursday buyers returned to chipmakers and the S&amp;P 500 rose {spx_thu_abs}. The rebound corrected an overdone sell-off; the 10-year yield, however, rose to {ust10}."
+  ]
+ },
+ "chart": {
+  "kind": "line",
+  "months": 6,
+  "high_word": "High",
+  "caption": "Source: Yahoo Finance."
+ },
+ "theme": {
+  "question": "Does the rebound hold if rates keep rising?",
+  "context": [
+   "The AI build-out needs money from the market.",
+   "In one quarter, Oracle spent $24.4 billion more than it took in; it raised $20 billion from new shares and bonds. When rates rise, that money costs more."
+  ],
+  "sides_label": "Bulls vs Bears",
+  "sides": [
+   {
+    "side": "bull",
+    "lead": "Bulls: stocks have risen with high rates before.",
+    "text": "At the October high, the 10-year yield was {ust10_record_day}. Oracle says its funding is secured through 2030 and rose {orcl_w_abs}. Micron forecasts revenue of $68 billion for the current quarter, after $63.6 billion."
+   },
+   {
+    "side": "bear",
+    "lead": "Bears: money is getting dearer.",
+    "text": "The market puts the odds of another Fed rate rise on 27 January at {fed_hike_pct}. Micron lost {mu_fri_abs} on Friday, after record results: good news is no longer enough."
+   }
+  ],
+  "means_label": "What it means",
+  "means": [
+   [
+    "For markets.",
+    "The test is Wednesday's figure: the Fed sees this inflation at 2.7% only in 2027. Above expectations, it could take the 10-year yield back above 5%. We are wrong if inflation comes in above expectations and AI stocks still rise."
+   ],
+   [
+    "For investors.",
+    "The rebound was not everyone's: the index in which every company weighs the same rose {rsp_w_abs}, the S&amp;P 500 {spx_week_abs}, the technology sector fund {xlk_w_abs}. Health care and materials fell."
+   ]
+  ]
+ },
+ "cta": {
+  "title": "On the EconoBeats platform",
+  "sub": "we publish the monitoring indicators and the reports on specific investment opportunities.",
+  "button": "Explore the platform"
+ },
+ "footer": {
+  "note": "Prices to Friday 18 December 2026. Sources: Fed, ECB, Bank of Japan, BLS, BEA, Yahoo Finance, Cboe, CFTC, AAII, Reuters, companies. Not investment advice."
+ },
+ "layout": {
+  "chart_height": 255
+ },
+ "sentiment": {
+  "title": "EconoBeats Sentiment Index",
+  "index": {
+   "label": "EconoBeats Sentiment Index",
+   "states": {
+    "fear": "Fear",
+    "caution": "Caution",
+    "optimism": "Optimism",
+    "euphoria": "Euphoria"
+   }
+  },
+  "caption": "Source: EconoBeats.",
+  "lead": "Fear has left options, not prices.",
+  "text": "The VIX fell to {si_vix}, yet only {si_sectors_up} of 11 sectors are above their 50-day average. In {si_op_narrowed} of {si_op_cases} similar episodes since 2006, the gap narrowed within a month; the S&amp;P 500 was higher in {si_op_spx_up} of them, as often as usual. Wednesday's AAII survey, taken before Thursday's jump: {sent_bear1} bears, {sent_bull1} bulls."
+ }
+}

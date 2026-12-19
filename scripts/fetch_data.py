@@ -30,6 +30,8 @@ DAILY = [
     "BZ=F", "CL=F", "GC=F", "HG=F", "BTC-USD",
     # US sectors
     "XLK", "XLF", "XLE", "XLV", "XLY", "XLP", "XLI", "XLU", "XLB", "XLRE", "XLC", "SMH",
+    # the S&P 500 with every stock at the same weight: how wide a move was
+    "RSP",
     # single names that came up in the research
     "NVDA", "ORCL", "MU", "CAT", "VRT", "NBIS", "CRWV", "AVGO", "META",
 ]

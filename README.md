@@ -21,11 +21,11 @@ Ediția de luni a newsletterului **EconoBeats — Market Outlook**: o pagină A4
 ## Comenzi
 
 ```bash
-python3 scripts/fetch_data.py editions/2026-12-14
+python3 scripts/fetch_data.py editions/2026-12-21
 ```
 
 ```bash
-python3 scripts/week_numbers.py editions/2026-12-14 --write
+python3 scripts/week_numbers.py editions/2026-12-21 --write
 ```
 
 ```bash
@@ -33,11 +33,11 @@ python3 scripts/sentiment_data.py
 ```
 
 ```bash
-python3 scripts/sentiment_index.py editions/2026-12-14
+python3 scripts/sentiment_index.py editions/2026-12-21
 ```
 
 ```bash
-python3 scripts/build.py editions/2026-12-14
+python3 scripts/build.py editions/2026-12-21
 ```
 
 Construirea se oprește dacă pagina nu încape pe un A4, dacă un text iese din caseta lui, dacă fontul nu s-a încărcat, dacă ediția are peste 475 de cuvinte sau dacă pe pagină apar mai mult de cinci mărimi de literă ori trei grosimi (`scripts/render.mjs`).

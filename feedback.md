@@ -169,3 +169,49 @@ Nu există: ediția nu a fost încă trimisă.
 ### De comparat după 18 decembrie
 
 Condiția publicată în cardul „Săptămâna aceasta”, argumentele și implicațiile sunt copiate în `editions/2026-12-14/sources.md`. După rezultatele Oracle (14 dec.) și Micron (17 dec.) se notează aici care condiție s-a produs și cum au reacționat activele numite, fără a modifica textul publicat.
+
+**Completat pe 19 dec. 2026** (din `editions/2026-12-21/data/` și din comunicatele companiilor):
+
+- **Condiția „Dacă [Oracle] reduce investițiile, îndoiala ajunge la vânzătorii de cipuri” nu s-a produs.** Oracle a păstrat estimarea de investiții pentru anul fiscal 2027 (90–95 mld. $) și a spus că are finanțarea asigurată până în anul fiscal 2030, după ce a strâns 20 mld. $ din acțiuni și obligațiuni. A cheltuit în trimestru cu 24,4 mld. $ mai mult decât a încasat (pagina spunea „5 miliarde” pentru trimestrul dinainte).
+- **„Ne înșelăm dacă Oracle și Micron raportează cât se așteaptă, iar acțiunile AI tot scad”: nu ne-am înșelat, dar nici nu a fost un test curat.** Amândouă au raportat peste așteptări (Oracle 22,1 mld. $ față de 21,3; Micron 63,6 mld. $ față de 61,8 scris pe pagină și circa 62,1 în ajunul raportului). Pe săptămână: Oracle +24%, Nvidia +11%, Broadcom +11%, CoreWeave +36%, Nebius +26%, S&P 500 +3,3%. Dar luni și marți indicele a mai scăzut cu 2,4%, sub minimul din noiembrie, iar Micron a pierdut 6% vineri, a doua zi după un trimestru record. Revenirea de joi (+3,2%) nu a avut o cauză unică în relatări.
+- **Argumentele.** Optimiștii („cererea e reală”) au avut săptămâna de partea lor. Argumentul pesimiștilor („banii nu țin pasul”) nu a fost infirmat: Oracle a acoperit golul cu acțiuni noi și datorie, iar despre finanțarea Nscale nu a apărut nimic.
+- **Sentimentul.** „În 17 din 18 cazuri [distanța] s-a micșorat într-o lună”: s-a micșorat într-o săptămână, de la 53,9 la 20,3 puncte, din ambele părți (prețurile au revenit, sondajul și pozițiile au cedat).
+- **BCE și Banca Japoniei** au majorat, cum scria pagina că se așteaptă.
+- **Ce nu a prevăzut pagina:** că indicele va coborî întâi sub minimul din noiembrie; că datele despre prețurile producătorilor vor conta (erau în calendarul nostru, nu pe pagină).
+
+## Ediția din 21 decembrie 2026
+
+### Editor (Robert), 19 dec. 2026
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| „raportul pentru saptamana trecuta ramane acela, acum scoate raport pentru saptamana asta” | ediția din 14 dec. a rămas neatinsă; ediție nouă în `editions/2026-12-21/`, în formatul aprobat (R1–R24) | 9. De la o săptămână la alta | aplicat |
+| „salveaza knowledge ul de realizare a newsletterurilor” | ordinea de lucru și lecțiile primelor două ediții au intrat în `WORKFLOW.md`, pasul 9; esențialul e salvat și în memoria sesiunilor | 8, 9 | aplicat |
+
+Niciun feedback încă despre conținutul ediției din 21 decembrie.
+
+### Cititori
+
+Niciun feedback: ediția nu a fost încă trimisă.
+
+### Cifre de audiență
+
+Nu există.
+
+### Evaluare proprie (nu e feedback extern)
+
+- Prima variantă a avut 527 de cuvinte (limita: 475) și a cerut cinci runde de tăieri. Criteriul notat la ediția trecută („prima variantă trece fără tăieri”) nu a fost atins; ce a ieșit e în `sources.md`.
+- Cauza revenirii de joi nu e una: pagina spune „cumpărătorii s-au întors la producătorii de cipuri” (formularea CNBC) și numește restul drept judecata noastră („a corectat o vânzare exagerată”). Relatările despre vânzările de cipuri către China și despre Anthropic nu sunt pe pagină, fiind neconfirmate.
+- Scăderea de luni și marți e pusă lângă cifra prețurilor producătorilor, apărută marți dimineață; luni indicele scăzuse deja. Pagina nu spune „din cauza”, dar cititorul va lega cele două.
+- „Se așteaptă 3,3%” pentru inflația de miercuri are o singură sursă secundară (Trading Economics); alte estimări dau 3,4%.
+- „Piața dă 84% șanse” e calculul nostru din contractul futures pentru februarie; o previzualizare dă aceeași cifră. Cuvântul „futures” a ieșit de pe pagină la scurtare.
+- Contextul temei („Construcția AI are nevoie de bani din piață”) se sprijină pe o singură companie, Oracle, cu două cifre citite în comunicat. R24 cere „cât cântărește tema în economie sau în piață”: aici e un exemplu, nu o măsură a întregului. De urmărit dacă editorul îl găsește prea îngust.
+- Statistica de sub indice („în 21 din 23 de episoade”) e nouă și are praguri alese de mine (20 și 30 de puncte). Am scris lângă ea că S&P 500 era mai sus „cât de obicei”, ca să nu sune a semnal.
+- „VIX” apare pe pagină fără explicație; titlul paragrafului („Teama a ieșit din opțiuni”) îl lămurește doar pe jumătate.
+- Petrolul (+6%, la 90 de dolari) lipsește a doua săptămână la rând.
+- La construire am rulat din greșeală scriptul indicelui și pe folderul ediției din 14 dec.; scriptul s-a oprit cu o eroare și a lăsat fișierul `sentiment_index.json` al ei trunchiat. L-am readus imediat din git, identic; PDF-urile ei nu au fost atinse. Regula e acum în `WORKFLOW.md`, pasul 9.
+
+### De comparat după 25 decembrie
+
+„Testul e cifra de miercuri […] Peste așteptări, ar putea readuce randamentul la 10 ani peste 5%. Ne înșelăm dacă inflația iese peste așteptări, iar acțiunile AI tot urcă.” De notat aici: cifra PCE fără alimente și energie față de 3,3%, randamentul la 10 ani după ea, ce au făcut acțiunile AI; și dacă distanța dintre opțiuni și prețuri s-a micșorat.
+

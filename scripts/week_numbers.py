@@ -40,6 +40,10 @@ def last_on_or_before(series, day):
     return d, series[d]
 
 
+# days on which the Fed announces a decision (the second day of each meeting); add the year's dates when the calendar is out
+FOMC_DECISIONS = [dt.date(2026, 12, 9), dt.date(2027, 1, 27)]
+
+
 def week_bounds(edition_date):
     """Friday that closes the week under review, and the Friday before it."""
     end = edition_date - dt.timedelta(days=(edition_date.weekday() - 4) % 7 or 7)
@@ -111,6 +115,42 @@ def compute(edition_dir):
     wk = [fridays[k] for k in sorted(fridays)]
     wk_ret = sorted(((hist[b] / hist[a] - 1) * 100, b.isoformat()) for a, b in zip(wk, wk[1:]) if b.year == fri.year)
     out["facts"]["spx_worst_weeks_this_year"] = [(round(r, 2), d) for r, d in wk_ret[:5]]
+
+    out["facts"]["spx_best_days_this_year"] = [(round(r, 2), d) for r, d in day_ret[::-1][:5]]
+    # the lowest close of the week: how far below the record, the last close at or below it, the rise from it to Friday
+    wdays = [d for d in days if prev_fri < d <= fri]
+    low = min(wdays, key=hist.get)
+    lower = [d for d in days if d < low and hist[d] <= hist[low]]
+    out["facts"]["spx_week_low"] = {"date": low.isoformat(), "level": round(hist[low], 2),
+                                    "below_record_pct": round((hist[low] / hist[ath_day] - 1) * 100, 2),
+                                    "last_close_at_or_below": max(lower).isoformat() if lower else None,
+                                    "to_week_close_pct": round((hist[fri] / hist[low] - 1) * 100, 2)}
+    # the last three sessions together, and the last time three sessions gained at least as much
+    i = days.index(fri)
+    run3 = lambda k: (hist[days[k]] / hist[days[k - 3]] - 1) * 100
+    as_big = [days[k] for k in range(3, i) if run3(k) >= run3(i)]
+    out["facts"]["spx_last3_sessions"] = {"pct": round(run3(i), 2), "from": days[i - 3].isoformat(),
+                                          "as_large_last_on": max(as_big).isoformat() if as_big else None}
+    # the official 10-year yield on the day of the record close (same source as the weekly level)
+    dr, yr = last_on_or_before(tsy, ath_day)
+    if yr:
+        out["facts"]["ust10_on_spx_record_day"] = {"date": dr.isoformat(), "level": yr["10 Yr"]}
+
+    # the next Fed meeting: the rate implied by the futures contract of the first full month after it, against the
+    # effective federal funds rate now, as a share of one 25-point move (dates: federalreserve.gov, FOMC calendar)
+    nxt = [d for d in FOMC_DECISIONS if d > fri]
+    effr_path = os.path.join(edition_dir, "data", "effr.csv")
+    if nxt and os.path.exists(effr_path):
+        m = nxt[0]
+        y, mo = (m.year + 1, 1) if m.month == 12 else (m.year, m.month + 1)
+        sym = "ZQ%s%02d.CBT" % ("FGHJKMNQUVXZ"[mo - 1], y % 100)
+        effr = sorted((r["date"], float(r["effr"])) for r in csv.DictReader(open(effr_path)) if r["date"] <= fri.isoformat())[-1]
+        if sym in out["fed_funds"]:
+            now, was = out["fed_funds"][sym]["implied"], out["fed_funds"][sym]["implied_prev"]
+            out["facts"]["fed_next_meeting"] = {
+                "decision": m.isoformat(), "contract": sym, "implied_after": now, "effr": effr[1], "effr_date": effr[0],
+                "hike_25bp_pct": round((now - effr[1]) / 0.25 * 100), 
+                "hike_25bp_pct_week_ago": round((was - effr[1]) / 0.25 * 100) if was else None}
 
     # Brent: last earlier close at or below the latest close
     brent = {d: c for d, c in daily["BZ=F"].items() if d <= fri}

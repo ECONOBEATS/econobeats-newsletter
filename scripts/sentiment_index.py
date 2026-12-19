@@ -200,6 +200,11 @@ def analysis(days, spx, idx, groups):
                    "words_change_21d": None if i + 21 >= n else round(float(groups["words"][i + 21] - groups["words"][i]), 1)})
     done = [e for e in ep if e["gap_after_21d"] is not None]
     known = [e for e in ep if e["spx_after_63d_pct"] is not None]
+    # protection cheap again while prices are still weak: options at least 20 points above prices, prices under 30
+    ogap = groups["options"] - groups["prices"]
+    ook = ok & ~np.isnan(ogap)
+    oep = [i for i in episodes(ook & (ogap >= 20) & (groups["prices"] < 30)) if i + 21 < n]
+    onar = [i for i in oep if ogap[i + 21] < ogap[i]]
     d5, r5 = idx[5::5] - idx[:-5:5], spx[5::5] / spx[:-5:5] - 1
     m5 = ~np.isnan(d5)
     return {
@@ -222,6 +227,17 @@ def analysis(days, spx, idx, groups):
             "episodes_with_63d_known": len(known),
             "spx_higher_after_63d": sum(e["spx_after_63d_pct"] > 0 for e in known),
         },
+        "options_minus_prices": {
+            "now": round(float(ogap[-1]), 1),
+            "prices_group_now": round(float(groups["prices"][-1]), 1),
+            "rule": "options - prices >= 20 and prices < 30; first day of each stretch, stretches 63 trading days apart",
+            "share_of_days_under_rule_pct": round(100 * float((ook & (ogap >= 20) & (groups["prices"] < 30)).sum() / ook.sum()), 1),
+            "episode_dates": [days[i] for i in oep],
+            "episodes_with_21d_known": len(oep),
+            "gap_narrower_after_21d": len(onar),
+            "closed_mostly_by_prices_rising": int(sum((groups["prices"][i + 21] - groups["prices"][i]) > -(groups["options"][i + 21] - groups["options"][i]) for i in onar)),
+            "spx_higher_after_21d": int(sum(fwd[21][i] > 0 for i in oep)),
+        },
     }
 
 
@@ -234,8 +250,10 @@ def main(edition_dir):
     stack = np.array(list(groups.values()))
     idx = np.where(np.isnan(stack).any(0), np.nan, stack.mean(0))
     r1 = lambda x: round(float(x), 1)
-    cftc = list(csv.DictReader(open(os.path.join(DATA, "cftc.csv"))))[-1]
-    aaii = list(csv.DictReader(open(os.path.join(DATA, "aaii.csv"))))[-1]
+    # the report each weekly measure used on the last day: the latest one public by then (same lags as in weekly())
+    used = lambda path, col, lag: [r for r in csv.DictReader(open(os.path.join(DATA, path)))
+                                   if (dt.date.fromisoformat(r[col]) + dt.timedelta(days=lag)).isoformat() <= days[-1]][-1]
+    cftc, aaii = used("cftc.csv", "report_date", 3), used("aaii.csv", "reported", 0)
     out = {
         "indicator": "EconoBeats Sentiment Index",
         "version": VERSION,
@@ -265,7 +283,7 @@ def main(edition_dir):
     }
     json.dump(out, open(os.path.join(edition_dir, "data", "sentiment_index.json"), "w"), indent=1)
     show = {k: v for k, v in out.items() if k != "history"}
-    show["analysis"] = {k: v for k, v in out["analysis"].items() if k != "words_minus_prices"}
+    show["analysis"] = {k: v for k, v in out["analysis"].items() if k not in ("words_minus_prices", "after_each_state")}
     show["words_minus_prices"] = {k: v for k, v in out["analysis"]["words_minus_prices"].items() if k != "episodes_of_50_or_more"}
     print(json.dumps(show, indent=1))
     return out

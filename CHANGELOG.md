@@ -2,6 +2,27 @@
 
 Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la ediția următoare, dacă a funcționat.
 
+## 2026-12-19 (ediția din 21 decembrie 2026)
+
+### Pasul 9 din `WORKFLOW.md`: de la o săptămână la alta
+- **Motiv:** cererile editorului (Robert, 19 dec. 2026): „raportul pentru săptămâna trecută rămâne acela, acum scoate raport pentru săptămâna asta” și „salvează knowledge-ul de realizare a newsletterurilor”.
+- **Schimbare:** `WORKFLOW.md` are pasul 9: ediția publicată nu se mai atinge; ordinea comenzilor; capcanele la date (AAII, CFTC, calendarul Fed); sursa primară pentru companii (anexa 99.1 de pe sec.gov); ce se face cu condiția ediției trecute; reguli de scris apărute la această ediție (titlul nu repetă cifra din „Market Pulse”, măsura se numește exact); cum se alege statistica de sub indicele de sentiment; potrivirea pe pagină (carduri de cel mult patru rânduri).
+- **Criteriu de reușită:** ediția următoare se poate face doar din `WORKFLOW.md`, fără conversația de acum, și prima ei variantă cere cel mult o rundă de tăieri.
+- **Verificare la ediția următoare:** de făcut.
+
+### Scripturi
+- `scripts/fetch_data.py`: descarcă și RSP (S&P 500 cu ponderi egale), pentru „cât de largă a fost mișcarea”.
+- `scripts/week_numbers.py`: fapte noi în `numbers.json` (minimul săptămânii față de record și urcarea de la el; ultimele trei ședințe și când a mai fost un câștig la fel de mare; cele mai bune zile ale anului; randamentul la 10 ani în ziua recordului; șansa dedusă din futures pentru următoarea ședință Fed, din lista `FOMC_DECISIONS`).
+- `scripts/build.py`: nume noi pentru text (`{spx_from_low_abs}`, `{spx_low_dd_abs}`, `{ust10_record_day}`, `{fed_hike_pct}`, `{rsp_w_abs}`, `{xlk_w_abs}`, variațiile pe zile ale companiilor, `{si_vix}`, `{si_sectors_up}`, `{si_op_*}`, `{sent_bull1}`, `{sent_bear1}`).
+- `scripts/sentiment_index.py`: metoda indicelui e neschimbată (versiunea 2). Două adăugiri: (1) `inputs.cftc_report_date` și `aaii_reported` numesc raportul chiar folosit în citire (înainte numeau ultimul din fișier, care poate fi prea nou pentru regula de trei zile); (2) `analysis.options_minus_prices`: episoadele în care grupa „opțiuni” e cu cel puțin 20 de puncte peste „prețuri”, iar „prețuri” e sub 30, și ce a urmat în 21 de zile.
+
+### Verificarea schimbărilor de la ediția trecută
+- **R24 (Bulls vs Bears, greutatea temei):** forma a intrat neschimbată în ediția nouă. După Oracle și Micron, săptămâna a fost de partea optimiștilor; argumentul pesimiștilor nu a fost infirmat (`feedback.md`). Contextul temei e de data aceasta un exemplu (Oracle), nu o măsură a întregii economii: de urmărit.
+- **R23 (indicele de sentiment):** distanța dintre sondaje și prețuri s-a micșorat într-o săptămână, din ambele părți. Analiza de acum a avut nevoie de o statistică nouă, pentru că cea de săptămâna trecută nu mai descria citirea.
+- **R21 (limita de 475 de cuvinte):** respectată (română 475, engleză 464), dar după cinci runde de tăieri.
+- **R16 (un fapt o singură dată):** a prins două repetări (cifra din titlu, inflația de miercuri în card și în „Ce înseamnă”).
+- Editorul nu a văzut încă ediția din 21 decembrie: nimic din ea nu e confirmat de el.
+
 ## 2026-12-13, noaptea (ediția din 14 decembrie 2026, varianta cu informație nouă)
 
 ### R24. „Bulls vs Bears” în cardul temei și greutatea temei în economie, cu fapte

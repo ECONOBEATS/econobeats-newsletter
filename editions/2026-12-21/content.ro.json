@@ -1,0 +1,89 @@
+{
+ "date_long": "luni, 21 decembrie 2026",
+ "kicker": "Market Outlook · Luni, 21 decembrie 2026",
+ "headline": "Acțiunile au revenit în trei zile. <em>Dobânzile au urcat și ele.</em>",
+ "cards": [
+  {
+   "title": "Oracle și Micron",
+   "text": "Au raportat peste așteptări. Oracle își păstrează planul de investiții; veniturile Micron au crescut de peste patru ori într-un an."
+  },
+  {
+   "title": "Băncile centrale",
+   "text": "După Fed, au majorat dobânda BCE, la 2,75%, și Banca Japoniei, la 1,5%. Amândouă, cât se aștepta."
+  },
+  {
+   "title": "Săptămâna de Crăciun",
+   "text": "Miercuri: inflația PCE de bază; se așteaptă 3,3%, ca în octombrie. Joi bursa SUA închide devreme, vineri e închisă."
+  }
+ ],
+ "pulse": {
+  "title": "De la minimul de marți, S&amp;P 500 a urcat cu {spx_from_low_abs}. E cu {spx_dd_abs} sub maximul din octombrie.",
+  "explain": [
+   "Marți, indicele a ajuns la {spx_low_dd_abs} sub maxim, sub minimul din noiembrie. Prețurile producătorilor, fără alimente și energie, crescuseră dublu față de estimări și au întărit teama de majorări ale Fed.",
+   "Au urmat cele mai bune trei zile din aprilie 2025. Joi, cumpărătorii s-au întors la producătorii de cipuri, iar S&amp;P 500 a urcat cu {spx_thu_abs}. Revenirea a corectat o vânzare exagerată; randamentul la 10 ani a urcat însă la {ust10}."
+  ]
+ },
+ "chart": {
+  "kind": "line",
+  "months": 6,
+  "high_word": "Maxim",
+  "caption": "Sursa: Yahoo Finance."
+ },
+ "theme": {
+  "question": "Ține revenirea dacă dobânzile mai urcă?",
+  "context": [
+   "Construcția AI are nevoie de bani din piață.",
+   "Într-un trimestru, Oracle a cheltuit cu 24,4 miliarde de dolari mai mult decât a încasat; a strâns 20 de miliarde din acțiuni noi și obligațiuni. Când dobânzile urcă, acești bani costă mai mult."
+  ],
+  "sides_label": "Bulls vs Bears",
+  "sides": [
+   {
+    "side": "bull",
+    "lead": "Optimiștii: bursa a mai urcat cu dobânzi mari.",
+    "text": "La maximul din octombrie, randamentul la 10 ani era {ust10_record_day}. Oracle spune că are finanțarea asigurată până în 2030 și a urcat cu {orcl_w_abs}. Micron estimează venituri de 68 de miliarde de dolari pentru trimestrul în curs, după 63,6."
+   },
+   {
+    "side": "bear",
+    "lead": "Pesimiștii: banii se scumpesc.",
+    "text": "Piața dă {fed_hike_pct} șanse unei noi majorări a Fed pe 27 ianuarie. Micron a pierdut vineri {mu_fri_abs}, după rezultate record: veștile bune nu mai ajung."
+   }
+  ],
+  "means_label": "Ce înseamnă",
+  "means": [
+   [
+    "Pentru piețe.",
+    "Testul e cifra de miercuri: Fed vede această inflație la 2,7% abia în 2027. Peste așteptări, ar putea readuce randamentul la 10 ani peste 5%. Ne înșelăm dacă inflația iese peste așteptări, iar acțiunile AI tot urcă."
+   ],
+   [
+    "Pentru investitor.",
+    "Revenirea n-a fost a tuturor: indicele în care fiecare companie cântărește la fel a urcat cu {rsp_w_abs}, S&amp;P 500 cu {spx_week_abs}, fondul de tehnologie cu {xlk_w_abs}. Sănătatea și materialele au scăzut."
+   ]
+  ]
+ },
+ "cta": {
+  "title": "Pe platforma EconoBeats",
+  "sub": "publicăm indicatorii de monitorizare și rapoartele concrete cu oportunități de investiții.",
+  "button": "Explorează platforma"
+ },
+ "footer": {
+  "note": "Prețuri la 18 decembrie 2026. Surse: Fed, BCE, Banca Japoniei, BLS, BEA, Yahoo Finance, Cboe, CFTC, AAII, Reuters, companii. Nu este consultanță de investiții."
+ },
+ "layout": {
+  "chart_height": 255
+ },
+ "sentiment": {
+  "title": "EconoBeats Sentiment Index",
+  "index": {
+   "label": "Indicele de sentiment EconoBeats",
+   "states": {
+    "fear": "Teamă",
+    "caution": "Prudență",
+    "optimism": "Optimism",
+    "euphoria": "Euforie"
+   }
+  },
+  "caption": "Sursa: EconoBeats.",
+  "lead": "Teama a ieșit din opțiuni, nu și din prețuri.",
+  "text": "VIX a coborât la {si_vix}, dar numai {si_sectors_up} din 11 sectoare sunt peste media pe 50 de zile. În {si_op_narrowed} din {si_op_cases} de episoade asemănătoare de după 2006, distanța s-a micșorat într-o lună; S&amp;P 500 era mai sus în {si_op_spx_up} dintre ele, cât de obicei. Sondajul AAII de miercuri, dinaintea saltului: {sent_bear1} pesimiști, {sent_bull1} optimiști."
+ }
+}
