@@ -1,0 +1,61 @@
+{
+ "kind": "hbars",
+ "suffix": "%",
+ "row_mm": 4.7,
+ "rows": [
+  {
+   "key": "memory",
+   "value": 75.0,
+   "note_key": "memory",
+   "highlight": true
+  },
+  {
+   "key": "foundry",
+   "value": 54.0,
+   "note_key": "foundry",
+   "highlight": false
+  },
+  {
+   "key": "fabless",
+   "value": 53.0,
+   "note_key": "fabless",
+   "highlight": false
+  },
+  {
+   "key": "equipment",
+   "value": 36.0,
+   "note_key": "equipment",
+   "highlight": false
+  },
+  {
+   "key": "analog",
+   "value": 25.0,
+   "note_key": "analog",
+   "highlight": false
+  },
+  {
+   "key": "eda_ip",
+   "value": 18.0,
+   "note_key": "eda_ip",
+   "highlight": false
+  },
+  {
+   "key": "osat",
+   "value": 11.0,
+   "note_key": "osat",
+   "highlight": false
+  },
+  {
+   "key": "idm_logic",
+   "value": 10.0,
+   "note_key": "idm_logic",
+   "highlight": false
+  },
+  {
+   "key": "wafers",
+   "value": -2.0,
+   "note_key": "wafers",
+   "highlight": false
+  }
+ ]
+}

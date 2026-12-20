@@ -1,0 +1,472 @@
+{
+ "facts": {
+  "rfi_gdp": {
+   "value": 3.6,
+   "source": "bea_nipa",
+   "as_of": "2026 Q3",
+   "note": "Residential fixed investment $1,173.6bn of GDP $33,056.2bn, annual rate"
+  },
+  "rfi_gdp_max": {
+   "value": 7.3,
+   "source": "bea_nipa",
+   "as_of": "1947-2026",
+   "note": "highest quarterly share since 1947"
+  },
+  "rfi_gdp_min": {
+   "value": 2.4,
+   "source": "bea_nipa",
+   "as_of": "1947-2026",
+   "note": "lowest quarterly share since 1947"
+  },
+  "price_lot": {
+   "value": 13.7,
+   "source": "nahb_cost",
+   "as_of": "2024",
+   "note": "finished lot, % of the sale price of the average new single-family home in the survey ($665,298)"
+  },
+  "price_construction": {
+   "value": 64.4,
+   "source": "nahb_cost",
+   "as_of": "2024",
+   "note": "construction cost, % of the sale price"
+  },
+  "price_overhead": {
+   "value": 5.7,
+   "source": "nahb_cost",
+   "as_of": "2024",
+   "note": "overhead and general expenses, % of the sale price"
+  },
+  "price_selling": {
+   "value": 5.1,
+   "source": "nahb_cost",
+   "as_of": "2024",
+   "note": "sales commission 2.8 + financing 1.5 + marketing 0.8, % of the sale price"
+  },
+  "price_profit": {
+   "value": 11.0,
+   "source": "nahb_cost",
+   "as_of": "2024",
+   "note": "builder profit before tax, % of the sale price"
+  },
+  "stage_site": {
+   "value": 4.9,
+   "source": "nahb_cost",
+   "as_of": "2024",
+   "note": "site work $32,719 of $665,298"
+  },
+  "stage_foundation": {
+   "value": 6.7,
+   "source": "nahb_cost",
+   "as_of": "2024",
+   "note": "foundations $44,748 of $665,298"
+  },
+  "stage_framing": {
+   "value": 10.7,
+   "source": "nahb_cost",
+   "as_of": "2024",
+   "note": "framing $70,982 of $665,298"
+  },
+  "stage_exterior": {
+   "value": 8.6,
+   "source": "nahb_cost",
+   "as_of": "2024",
+   "note": "exterior finishes $57,510 of $665,298"
+  },
+  "stage_systems": {
+   "value": 12.4,
+   "source": "nahb_cost",
+   "as_of": "2024",
+   "note": "major systems rough-ins $82,319 of $665,298"
+  },
+  "stage_interior": {
+   "value": 15.5,
+   "source": "nahb_cost",
+   "as_of": "2024",
+   "note": "interior finishes $103,391 of $665,298"
+  },
+  "stage_final": {
+   "value": 5.5,
+   "source": "nahb_cost",
+   "as_of": "2024",
+   "note": "final steps $27,710 and other $8,836 of $665,298"
+  },
+  "survey_price": {
+   "value": 665298,
+   "source": "nahb_cost",
+   "as_of": "2024",
+   "note": "average sale price of the home in the survey"
+  },
+  "build_months": {
+   "value": 7.4,
+   "source": "census_soc",
+   "as_of": "2025",
+   "note": "average months from start to completion, single-family"
+  },
+  "build_months_sale": {
+   "value": 6.1,
+   "source": "census_soc",
+   "as_of": "2025",
+   "note": "single-family homes built for sale"
+  },
+  "build_months_mf": {
+   "value": 16.5,
+   "source": "census_soc",
+   "as_of": "2025",
+   "note": "buildings with two units or more"
+  },
+  "permit_to_start": {
+   "value": 1.4,
+   "source": "census_soc",
+   "as_of": "2025",
+   "note": "average months from permit to start, single-family"
+  },
+  "subcontract_share": {
+   "value": 84,
+   "source": "nahb_eye",
+   "as_of": "2020 study, cited Oct 2026",
+   "note": "share of construction cost that builders subcontract"
+  },
+  "labor_shortage": {
+   "value": 47,
+   "source": "nahb_eye",
+   "as_of": "Sep 2026",
+   "note": "share of builders reporting a shortage, average of nine trades"
+  },
+  "top10_share": {
+   "value": 43.6,
+   "source": "nahb_eye",
+   "as_of": "2025",
+   "note": "share of new single-family closings of the ten largest builders"
+  },
+  "top10_share_1989": {
+   "value": 8.7,
+   "source": "nahb_eye",
+   "as_of": "1989",
+   "note": ""
+  },
+  "top10_share_2006": {
+   "value": 28.2,
+   "source": "nahb_eye",
+   "as_of": "2006",
+   "note": ""
+  },
+  "dhi_share": {
+   "value": 12.8,
+   "source": "nahb_eye",
+   "as_of": "2025",
+   "note": "D.R. Horton, share of closings"
+  },
+  "len_share": {
+   "value": 12.2,
+   "source": "nahb_eye",
+   "as_of": "2025",
+   "note": "Lennar, share of closings"
+  },
+  "builder_firms": {
+   "value": 77455,
+   "source": "nahb_eye",
+   "as_of": "2022",
+   "note": "residential builder establishments with payroll (2022 Economic Census, as read by NAHB)"
+  },
+  "dhi_lots_controlled": {
+   "value": 77,
+   "source": "sec_filings",
+   "as_of": "30 Sep 2026",
+   "note": "D.R. Horton: share of its 570,600 lots controlled through purchase contracts, not owned"
+  },
+  "len_lots_optioned": {
+   "value": 97,
+   "source": "sec_filings",
+   "as_of": "30 Nov 2026",
+   "note": "Lennar: share of homesites controlled through options"
+  },
+  "nvr_lots": {
+   "value": 185300,
+   "source": "sec_filings",
+   "as_of": "30 Sep 2026",
+   "note": "NVR: lots controlled"
+  },
+  "nvr_lots_owned": {
+   "value": 1450,
+   "source": "sec_filings",
+   "as_of": "30 Sep 2026",
+   "note": "NVR: lots on land it owns"
+  },
+  "nvr_deposits": {
+   "value": 1.03,
+   "source": "sec_filings",
+   "as_of": "30 Sep 2026",
+   "note": "NVR: deposits on lot purchase agreements, $bn"
+  },
+  "kbh_lots_owned": {
+   "value": 60,
+   "source": "sec_filings",
+   "as_of": "31 Aug 2026",
+   "note": "KB Home: share of lots owned"
+  },
+  "hmi": {
+   "value": 24,
+   "source": "nahb_hmi",
+   "as_of": "Dec 2026",
+   "note": "NAHB/Wells Fargo Housing Market Index; lowest since April 2012; 50 = as many builders say good as poor"
+  },
+  "hmi_cut_share": {
+   "value": 42,
+   "source": "nahb_hmi",
+   "as_of": "Dec 2026",
+   "note": "share of builders that cut prices"
+  },
+  "hmi_cut_avg": {
+   "value": 7,
+   "source": "nahb_hmi",
+   "as_of": "Dec 2026",
+   "note": "average price cut, %"
+  },
+  "hmi_incentives": {
+   "value": 64,
+   "source": "nahb_hmi",
+   "as_of": "Dec 2026",
+   "note": "share of builders using sales incentives; 21st month at 60% or more"
+  },
+  "len_incentives": {
+   "value": 12.9,
+   "source": "sec_filings",
+   "as_of": "fiscal 2026",
+   "note": "Lennar: sales incentives as a share of home sales revenue"
+  },
+  "len_gm_q4": {
+   "value": 12.2,
+   "source": "sec_filings",
+   "as_of": "quarter to 30 Nov 2026",
+   "note": "Lennar: gross margin on home sales, fourth quarter"
+  },
+  "len_gm_q4_ya": {
+   "value": 17.0,
+   "source": "sec_filings",
+   "as_of": "quarter to 30 Nov 2025",
+   "note": "Lennar: the same a year earlier"
+  },
+  "dhi_cancel": {
+   "value": 23,
+   "source": "sec_filings",
+   "as_of": "quarter to 30 Sep 2026",
+   "note": "D.R. Horton: cancellation rate"
+  },
+  "dhi_cancel_ya": {
+   "value": 20,
+   "source": "sec_filings",
+   "as_of": "quarter to 30 Sep 2025",
+   "note": "D.R. Horton: cancellation rate a year earlier"
+  },
+  "dhi_mortgage_share": {
+   "value": 81,
+   "source": "sec_filings",
+   "as_of": "fiscal 2026",
+   "note": "share of D.R. Horton buyers financed by its own mortgage company"
+  },
+  "fed_low": {
+   "value": 4.0,
+   "source": "fed_fomc",
+   "as_of": "9 Dec 2026",
+   "note": "federal funds target range, lower bound"
+  },
+  "fed_high": {
+   "value": 4.25,
+   "source": "fed_fomc",
+   "as_of": "9 Dec 2026",
+   "note": "federal funds target range, upper bound"
+  },
+  "existing_sales": {
+   "value": 3.49,
+   "source": "nar_ehs",
+   "as_of": "Nov 2026",
+   "note": "existing-home sales, million, annual rate; lowest since July 2010"
+  },
+  "existing_inventory": {
+   "value": 1.5,
+   "source": "nar_ehs",
+   "as_of": "Nov 2026",
+   "note": "existing homes for sale, million"
+  },
+  "new_share_for_sale": {
+   "value": 24,
+   "source": "nar_ehs",
+   "as_of": "Oct-Nov 2026",
+   "note": "computed: 470,000 new homes for sale / (470,000 + 1,500,000 existing)"
+  },
+  "gap_new_existing": {
+   "value": 39900,
+   "source": "nahb_eye",
+   "as_of": "2026 Q3",
+   "note": "median existing-home price ($433,200) less median new-home price ($393,300); largest on record"
+  },
+  "mortgages_below_4": {
+   "value": 49,
+   "source": "realtor_fhfa",
+   "as_of": "2026 Q2",
+   "note": "share of outstanding mortgages with a rate below 4% (49.1%)"
+  },
+  "mortgages_below_6": {
+   "value": 78,
+   "source": "realtor_fhfa",
+   "as_of": "2026 Q2",
+   "note": "share below 6% (77.6%)"
+  },
+  "shortage": {
+   "value": 3.7,
+   "source": "freddie_outlook",
+   "as_of": "2024 Q3",
+   "note": "Freddie Mac estimate of the housing shortage, million homes; other published estimates run from 2.0 to 5.5 million"
+  },
+  "households_added": {
+   "value": 848000,
+   "source": "census_hvs",
+   "as_of": "2026 Q3",
+   "note": "occupied housing units, change in a year"
+  },
+  "ownership_rate": {
+   "value": 65.5,
+   "source": "census_hvs",
+   "as_of": "2026 Q3",
+   "note": "homeownership rate"
+  },
+  "spend_after_new": {
+   "value": 26882,
+   "source": "nahb_eye",
+   "as_of": "2020-2023 survey",
+   "note": "spending in the first year after buying a new home on appliances, furnishings, alterations"
+  },
+  "spend_non_mover": {
+   "value": 9457,
+   "source": "nahb_eye",
+   "as_of": "2020-2023 survey",
+   "note": "the same for owners who did not move"
+  },
+  "jobs_res": {
+   "value": 3.26,
+   "source": "bls",
+   "as_of": "Nov 2026",
+   "note": "employment in residential building (920,900) and residential specialty trades (2,337,900), million"
+  },
+  "tmhc_value": {
+   "value": 6.8,
+   "source": "sec_filings",
+   "as_of": "completed 24 Jul 2026",
+   "note": "Berkshire Hathaway's purchase of Taylor Morrison, equity value $bn, $72.50 a share, 24% premium"
+  },
+  "tph_value": {
+   "value": 4.5,
+   "source": "sec_filings",
+   "as_of": "completed 14 May 2026",
+   "note": "Sumitomo Forestry's purchase of Tri Pointe Homes, $bn, $47.00 a share, 29% premium"
+  },
+  "bzh_pb": {
+   "value": 0.8,
+   "source": "sec_filings",
+   "as_of": "completed 20 Oct 2026",
+   "note": "Dream Finders Homes' purchase of Beazer Homes, price to book value"
+  },
+  "dhi_closings_fy26": {
+   "value": 84202,
+   "source": "sec_filings",
+   "as_of": "fiscal 2026",
+   "note": "D.R. Horton homes closed"
+  },
+  "dhi_guide_low": {
+   "value": 79000,
+   "source": "sec_filings",
+   "as_of": "fiscal 2027 guidance",
+   "note": ""
+  },
+  "dhi_guide_high": {
+   "value": 84000,
+   "source": "sec_filings",
+   "as_of": "fiscal 2027 guidance",
+   "note": ""
+  },
+  "len_deliveries_fy26": {
+   "value": 77670,
+   "source": "sec_filings",
+   "as_of": "fiscal 2026",
+   "note": "Lennar deliveries"
+  },
+  "len_guide": {
+   "value": 70000,
+   "source": "sec_filings",
+   "as_of": "fiscal 2027 guidance",
+   "note": "Lennar deliveries, about"
+  },
+  "south_west_share": {
+   "value": 75,
+   "source": "census_nrc",
+   "as_of": "2025",
+   "note": "computed: South 721,400 + West 299,800 of 1,355,800 starts"
+  },
+  "built_for_sale_share": {
+   "value": 72,
+   "source": "census_soc",
+   "as_of": "2025",
+   "note": "computed: 675,000 single-family starts built for sale of 940,000"
+  },
+  "mr_regime": {
+   "value": "Stagflation",
+   "source": "econobeats_platform",
+   "as_of": "reading for Aug 2026",
+   "note": "EconoBeats Macro Regime, published reading"
+  },
+  "mps_regime": {
+   "value": "Hawkish",
+   "source": "econobeats_platform",
+   "as_of": "Nov 2026",
+   "note": "EconoBeats Monetary Policy Stance, published reading"
+  },
+  "eval_state": {
+   "value": "Expensive",
+   "source": "econobeats_platform",
+   "as_of": "30 Nov 2026",
+   "note": "EconoBeats Evaluation Risk (S&P 500), published reading"
+  }
+ },
+ "charts": {
+  "price_split": {
+   "kind": "cascade",
+   "decimals": 1,
+   "row_mm": 5.2,
+   "sources": [
+    "nahb_cost"
+   ],
+   "steps": [
+    {
+     "key": "price",
+     "value": 100,
+     "kind": "total"
+    },
+    {
+     "key": "lot",
+     "value": 13.7,
+     "kind": "cost"
+    },
+    {
+     "key": "construction",
+     "value": 64.4,
+     "kind": "cost"
+    },
+    {
+     "key": "overhead",
+     "value": 5.7,
+     "kind": "cost"
+    },
+    {
+     "key": "selling",
+     "value": 5.1,
+     "kind": "cost"
+    },
+    {
+     "key": "profit",
+     "value": 11.0,
+     "kind": "profit"
+    }
+   ]
+  }
+ }
+}

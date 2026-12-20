@@ -1,0 +1,120 @@
+{
+ "SMH": {
+  "name": "VanEck Semiconductor ETF",
+  "net_assets": 60126281728,
+  "expense_ratio_pct": 0.35,
+  "holdings": [
+   {
+    "symbol": "NVDA",
+    "name": "NVIDIA Corp",
+    "weight_pct": 17.67
+   },
+   {
+    "symbol": "TSM",
+    "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
+    "weight_pct": 9.91
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom Inc",
+    "weight_pct": 6.41
+   },
+   {
+    "symbol": "TXN",
+    "name": "Texas Instruments Inc",
+    "weight_pct": 6.36
+   },
+   {
+    "symbol": "AMD",
+    "name": "Advanced Micro Devices Inc",
+    "weight_pct": 5.35
+   },
+   {
+    "symbol": "QCOM",
+    "name": "Qualcomm Inc",
+    "weight_pct": 5.02
+   },
+   {
+    "symbol": "ADI",
+    "name": "Analog Devices Inc",
+    "weight_pct": 4.9
+   },
+   {
+    "symbol": "KLAC",
+    "name": "KLA Corp",
+    "weight_pct": 4.55
+   },
+   {
+    "symbol": "ASML",
+    "name": "ASML Holding NV ADR",
+    "weight_pct": 4.53
+   },
+   {
+    "symbol": "MU",
+    "name": "Micron Technology Inc",
+    "weight_pct": 4.13
+   }
+  ],
+  "top3_pct": 34.0,
+  "top10_pct": 68.8
+ },
+ "SOXX": {
+  "name": "iShares Semiconductor ETF",
+  "net_assets": 38023151616,
+  "expense_ratio_pct": 0.33,
+  "holdings": [
+   {
+    "symbol": "AMD",
+    "name": "Advanced Micro Devices Inc",
+    "weight_pct": 8.89
+   },
+   {
+    "symbol": "AVGO",
+    "name": "Broadcom Inc",
+    "weight_pct": 8.57
+   },
+   {
+    "symbol": "MU",
+    "name": "Micron Technology Inc",
+    "weight_pct": 7.05
+   },
+   {
+    "symbol": "NVDA",
+    "name": "NVIDIA Corp",
+    "weight_pct": 6.76
+   },
+   {
+    "symbol": "INTC",
+    "name": "Intel Corp",
+    "weight_pct": 6.47
+   },
+   {
+    "symbol": "TXN",
+    "name": "Texas Instruments Inc",
+    "weight_pct": 5.33
+   },
+   {
+    "symbol": "QCOM",
+    "name": "Qualcomm Inc",
+    "weight_pct": 4.9
+   },
+   {
+    "symbol": "ADI",
+    "name": "Analog Devices Inc",
+    "weight_pct": 4.74
+   },
+   {
+    "symbol": "NXPI",
+    "name": "NXP Semiconductors NV",
+    "weight_pct": 4.23
+   },
+   {
+    "symbol": "MPWR",
+    "name": "Monolithic Power Systems Inc",
+    "weight_pct": 4.22
+   }
+  ],
+  "top3_pct": 24.5,
+  "top10_pct": 61.2
+ }
+}

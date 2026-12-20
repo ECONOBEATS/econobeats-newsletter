@@ -1,0 +1,21 @@
+{
+ "kind": "wave",
+ "height_mm": 40,
+ "sources": [
+  "census_nrc",
+  "oecd_cli"
+ ],
+ "pins": [
+  {
+   "key": "industry",
+   "angle": 288.0,
+   "phase": "Contraction",
+   "accent": true
+  },
+  {
+   "key": "economy",
+   "angle": 178.0,
+   "phase": "Expansion"
+  }
+ ]
+}

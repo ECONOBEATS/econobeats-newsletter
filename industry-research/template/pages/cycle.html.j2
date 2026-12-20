@@ -1,0 +1,38 @@
+{# Page 5 — Reading the cycle: the indicators, what leads, where the industry stands in its cycle, the EconoBeats readings, a tool #}
+<section class="page p-cycle">
+  {{ ui.head(p) }}
+  <main class="body">
+    <section class="bx">{{ ui.table(p.indicators) }}</section>
+    <section class="cols c2">
+      {% for c in p.leads %}
+      <div class="bx">
+        {{ ui.fig(c, 86, c.h or 36) }}
+      </div>
+      {% endfor %}
+    </section>
+    <section class="bx stand">
+      <div class="lead-row"><span class="sec">{{ p.stand.name }}</span><span class="q">{{ p.stand.question }}</span></div>
+      <div class="stand3">
+        {{ ui.fig(p.stand.wave, 62, p.stand.h or 36) }}
+        {{ ui.fig(p.stand.path, 60, p.stand.path.h or p.stand.h or 36) }}
+        <div>
+          <div class="ct">{{ p.readings.name }}</div>
+          <div class="rd viz">
+            {% for r in p.readings["items"] %}<div><div class="l">{{ r.label }}<span>{{ r.note }}</span></div><div class="v">{{ r.value }}</div></div>{% endfor %}
+          </div>
+        </div>
+      </div>
+      {% if p.stand.note %}<p class="cap">{{ p.stand.note }}</p>{% endif %}
+    </section>
+    <section class="cols tool">
+      {{ ui.lesson(p.toolbox) }}
+      <div class="bx evi">
+        <div class="vh" style="grid-template-columns: repeat({{ p.evidence|length }}, minmax(0, 1fr))">
+          {% for v in p.evidence %}<div><span class="tag {{ v.tag }}">{{ v.name }}</span>{% for t in v.points %}<p>{{ t }}</p>{% endfor %}</div>{% endfor %}
+        </div>
+        {% if p.economy %}<p class="eco"><span class="tag">{{ p.economy.name }}</span> {{ p.economy.text }}</p>{% endif %}
+      </div>
+    </section>
+  </main>
+  {{ ui.foot(p, i) }}
+</section>

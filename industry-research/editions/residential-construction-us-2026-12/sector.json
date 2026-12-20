@@ -1,0 +1,121 @@
+{
+ "gics": {
+  "version": "GICS structure in force since March 2023 (MSCI methodology, April 2026 edition)",
+  "source": "msci_gics",
+  "levels": [
+   {
+    "level": "sector",
+    "code": "25",
+    "name": "Consumer Discretionary",
+    "siblings": []
+   },
+   {
+    "level": "industry_group",
+    "code": "2520",
+    "name": "Consumer Durables & Apparel",
+    "siblings": [
+     "Automobiles & Components",
+     "Consumer Services",
+     "Consumer Discretionary Distribution & Retail"
+    ]
+   },
+   {
+    "level": "industry",
+    "code": "252010",
+    "name": "Household Durables",
+    "siblings": [
+     "Leisure Products",
+     "Textiles, Apparel & Luxury Goods"
+    ]
+   },
+   {
+    "level": "sub_industry",
+    "code": "25201030",
+    "name": "Homebuilding",
+    "siblings": [
+     "Consumer Electronics",
+     "Home Furnishings",
+     "Household Appliances",
+     "Housewares & Specialties"
+    ]
+   }
+  ]
+ },
+ "statistical": [
+  {
+   "system": "NAICS 2022",
+   "code": "2361",
+   "name": "Residential Building Construction",
+   "source": "stat_class"
+  },
+  {
+   "system": "NACE Rev. 2.1",
+   "code": "41.00",
+   "name": "Construction of residential and non-residential buildings",
+   "source": "stat_class"
+  },
+  {
+   "system": "ISIC Rev. 4",
+   "code": "4100",
+   "name": "Construction of buildings",
+   "source": "stat_class"
+  }
+ ],
+ "related": [
+  {
+   "key": "upstream",
+   "relation": "upstream",
+   "name": "Forest Products, Building Products",
+   "gics_sector": "Materials, Industrials",
+   "codes": [
+    "15105010",
+    "20102010"
+   ]
+  },
+  {
+   "key": "same",
+   "relation": "same_sector",
+   "name": "Household Appliances",
+   "gics_sector": "Consumer Discretionary",
+   "codes": [
+    "25201040"
+   ]
+  },
+  {
+   "key": "downstream",
+   "relation": "downstream",
+   "name": "Homefurnishing Retail",
+   "gics_sector": "Consumer Discretionary",
+   "codes": [
+    "25504060"
+   ]
+  },
+  {
+   "key": "complementary",
+   "relation": "complementary",
+   "name": "Home Improvement Retail",
+   "gics_sector": "Consumer Discretionary",
+   "codes": [
+    "25504030"
+   ]
+  },
+  {
+   "key": "substitute",
+   "relation": "substitute",
+   "name": "Residential REITs",
+   "gics_sector": "Real Estate",
+   "codes": [
+    "601060"
+   ]
+  },
+  {
+   "key": "financial",
+   "relation": "financial",
+   "name": "Commercial & Residential Mortgage Finance",
+   "gics_sector": "Financials",
+   "codes": [
+    "40201050"
+   ]
+  }
+ ]
+}

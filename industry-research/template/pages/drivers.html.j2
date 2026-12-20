@@ -1,0 +1,31 @@
+{# Page 4 — What drives the industry: structural against cyclical forces, their charts, second-order effects #}
+<section class="page p-drivers">
+  {{ ui.head(p) }}
+  <main class="body">
+    <section class="cols c2">
+      {% for g in p.groups %}
+      <div class="bx">
+        <div class="sec">{{ g.name }}</div>
+        <div class="drv">
+          {% for d in g.drivers %}<div><div class="big {{ g.tone }}">{{ d.figure }}</div><p><b>{{ d.title }}</b> {{ d.text }}</p></div>{% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+    </section>
+    <section class="cols c3">
+      <div class="bx">{{ ui.fig(p.charts[0], 53.5, 55) }}</div>
+      <div class="bx">{{ ui.fig(p.charts[1], 53.5, 55) }}</div>
+      {{ ui.photo(p.photo, "height: 100%; min-height: 50mm") }}
+    </section>
+    <section class="cols c64">
+      {{ ui.lesson(p.second) }}
+      <div class="stack fillcol bx">
+        <div class="sec">{{ p.ripples.name }}</div>
+        <div class="pts">{% for t in p.ripples.points %}<p>{{ t }}</p>{% endfor %}</div>
+        {% if p.investor %}<p class="inv">{{ p.investor }}</p>{% endif %}
+        {% if p.ripples.photo %}{{ ui.photo(p.ripples.photo) }}{% endif %}
+      </div>
+    </section>
+  </main>
+  {{ ui.foot(p, i) }}
+</section>

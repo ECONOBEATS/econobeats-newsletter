@@ -1,0 +1,1930 @@
+{
+ "starts": {
+  "label": "Housing starts, latest month, annual rate",
+  "path": "cycle.last_value",
+  "unit": "k_m",
+  "decimals": 2,
+  "source": "census_nrc"
+ },
+ "starts_month": {
+  "label": "Month of the latest housing starts",
+  "path": "cycle.last_month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "starts_month_s": {
+  "label": "Month of the latest housing starts, short",
+  "path": "cycle.last_month",
+  "unit": "month_short",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "starts_m3_yoy": {
+  "label": "Housing starts, 3-month average, change on a year earlier",
+  "path": "cycle.m3_yoy_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "census_nrc"
+ },
+ "starts_2025": {
+  "label": "Housing starts, last full year",
+  "path": "cycle.last_full_year_value",
+  "unit": "k_m",
+  "decimals": 2,
+  "source": "census_nrc"
+ },
+ "starts_ytd": {
+  "label": "Housing starts, year to date average",
+  "path": "cycle.ytd_value",
+  "unit": "k_m",
+  "decimals": 2,
+  "source": "census_nrc"
+ },
+ "starts_avg": {
+  "label": "Housing starts, average of all full years since 1959",
+  "path": "cycle.average_all_years",
+  "unit": "k_m",
+  "decimals": 2,
+  "source": "census_nrc"
+ },
+ "starts_avg10": {
+  "label": "Housing starts, average of the last ten full years",
+  "path": "cycle.average_10y",
+  "unit": "k_m",
+  "decimals": 2,
+  "source": "census_nrc"
+ },
+ "starts_2005": {
+  "label": "Housing starts, 2005",
+  "path": "cycle.annual.2005",
+  "unit": "k_m",
+  "decimals": 2,
+  "source": "census_nrc"
+ },
+ "starts_2009": {
+  "label": "Housing starts, 2009",
+  "path": "cycle.annual.2009",
+  "unit": "k_full",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "starts_cagr10": {
+  "label": "Housing starts, growth a year over the last ten full years",
+  "path": "cycle.cagr_10y_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "census_nrc"
+ },
+ "below_avg_years": {
+  "label": "Years with starts below the long-run average, of the last 20",
+  "path": "cycle.years_below_average_last_20",
+  "unit": "num",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "cycle_phase": {
+  "label": "Industry cycle phase (EconoBeats rule on housing starts)",
+  "path": "cycle.cycle_phase",
+  "unit": "text",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "cycle_level_abs": {
+  "label": "Starts (3-month average) against their 10-year average",
+  "path": "cycle.cycle_level_pct",
+  "unit": "pct_abs",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "cycle_dir_abs": {
+  "label": "Change of that gap over three months",
+  "path": "cycle.cycle_direction_pp",
+  "unit": "pp_abs",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "dt_count": {
+  "label": "Downturns of housing starts since 1960 (6 months or longer)",
+  "path": "cycle.downturn_count",
+  "unit": "num",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "dt_median_months": {
+  "label": "Median length of a downturn, months",
+  "path": "cycle.downturn_months_median",
+  "unit": "num",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "dt_max_months": {
+  "label": "Longest downturn, months",
+  "path": "cycle.downturn_months_max",
+  "unit": "num",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "dt_now_months": {
+  "label": "Length of the current downturn so far, months",
+  "path": "cycle.current_downturn.months",
+  "unit": "num",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "dt_now_from": {
+  "label": "First month of the current downturn",
+  "path": "cycle.current_downturn.from",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "dt_now_low_abs": {
+  "label": "Fall of starts so far in this downturn (3-month average)",
+  "path": "cycle.current_downturn.low_pct",
+  "unit": "pct_abs",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "dt_median_low_abs": {
+  "label": "Median fall of starts in past downturns",
+  "path": "cycle.downturn_low_median_pct",
+  "unit": "pct_abs",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "dt_worst_low_abs": {
+  "label": "Deepest fall of starts in a past downturn (2006-09)",
+  "path": "cycle.downturn_low_worst_pct",
+  "unit": "pct_abs",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "dt_median_level": {
+  "label": "Starts if this downturn reached the median fall",
+  "path": "cycle.current_downturn.level_at_median_low",
+  "unit": "k_m",
+  "decimals": 2,
+  "source": "census_nrc",
+  "round_to": 0.01
+ },
+ "dt_start_level": {
+  "label": "Starts (3-month average) the month before the downturn",
+  "path": "cycle.current_downturn.start_level",
+  "unit": "k_m",
+  "decimals": 2,
+  "source": "census_nrc"
+ },
+ "starts_m3": {
+  "label": "Housing starts, 3-month average",
+  "path": "cycle.m3",
+  "unit": "k_m",
+  "decimals": 2,
+  "source": "census_nrc"
+ },
+ "sf": {
+  "label": "Single-family starts, latest month, annual rate",
+  "path": "series.starts_1unit.value",
+  "unit": "k_full",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "sf_yoy": {
+  "label": "Single-family starts, change on a year earlier",
+  "path": "series.starts_1unit.yoy_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "census_nrc"
+ },
+ "sf_yoy_abs": {
+  "label": "Single-family starts, change on a year earlier, absolute",
+  "path": "series.starts_1unit.yoy_pct",
+  "unit": "pct_abs",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "sf_low_since": {
+  "label": "Single-family starts: lowest since",
+  "path": "series.starts_1unit.lowest_since",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "sf_month": {
+  "label": "Single-family starts: month",
+  "path": "series.starts_1unit.month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "sf_month_s": {
+  "label": "Single-family starts: month, short",
+  "path": "series.starts_1unit.month",
+  "unit": "month_short",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "mf": {
+  "label": "Starts in buildings with 5 units or more, latest month, annual rate",
+  "path": "series.starts_5plus.value",
+  "unit": "k_full",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "mf_yoy": {
+  "label": "Starts in buildings with 5 units or more, change on a year earlier",
+  "path": "series.starts_5plus.yoy_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "census_nrc"
+ },
+ "mf_yoy_abs": {
+  "label": "Starts in buildings with 5 units or more, change on a year earlier, absolute",
+  "path": "series.starts_5plus.yoy_pct",
+  "unit": "pct_abs",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "mf_low_since": {
+  "label": "Starts in buildings with 5 units or more: lowest since",
+  "path": "series.starts_5plus.lowest_since",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "mf_month": {
+  "label": "Starts in buildings with 5 units or more: month",
+  "path": "series.starts_5plus.month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "mf_month_s": {
+  "label": "Starts in buildings with 5 units or more: month, short",
+  "path": "series.starts_5plus.month",
+  "unit": "month_short",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "psf": {
+  "label": "Single-family permits, latest month, annual rate",
+  "path": "series.permits_1unit.value",
+  "unit": "k_full",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "psf_yoy": {
+  "label": "Single-family permits, change on a year earlier",
+  "path": "series.permits_1unit.yoy_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "census_nrc"
+ },
+ "psf_yoy_abs": {
+  "label": "Single-family permits, change on a year earlier, absolute",
+  "path": "series.permits_1unit.yoy_pct",
+  "unit": "pct_abs",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "psf_low_since": {
+  "label": "Single-family permits: lowest since",
+  "path": "series.permits_1unit.lowest_since",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "psf_month": {
+  "label": "Single-family permits: month",
+  "path": "series.permits_1unit.month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "psf_month_s": {
+  "label": "Single-family permits: month, short",
+  "path": "series.permits_1unit.month",
+  "unit": "month_short",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "comp": {
+  "label": "Completions, latest month, annual rate",
+  "path": "series.completions.value",
+  "unit": "k_full",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "comp_yoy": {
+  "label": "Completions, change on a year earlier",
+  "path": "series.completions.yoy_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "census_nrc"
+ },
+ "comp_yoy_abs": {
+  "label": "Completions, change on a year earlier, absolute",
+  "path": "series.completions.yoy_pct",
+  "unit": "pct_abs",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "comp_low_since": {
+  "label": "Completions: lowest since",
+  "path": "series.completions.lowest_since",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "comp_month": {
+  "label": "Completions: month",
+  "path": "series.completions.month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "comp_month_s": {
+  "label": "Completions: month, short",
+  "path": "series.completions.month",
+  "unit": "month_short",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "ns": {
+  "label": "New home sales, latest month, annual rate",
+  "path": "series.new_sales.value",
+  "unit": "k_full",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "ns_yoy": {
+  "label": "New home sales, change on a year earlier",
+  "path": "series.new_sales.yoy_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "census_nrs"
+ },
+ "ns_yoy_abs": {
+  "label": "New home sales, change on a year earlier, absolute",
+  "path": "series.new_sales.yoy_pct",
+  "unit": "pct_abs",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "ns_low_since": {
+  "label": "New home sales: lowest since",
+  "path": "series.new_sales.lowest_since",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "ns_month": {
+  "label": "New home sales: month",
+  "path": "series.new_sales.month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "ns_month_s": {
+  "label": "New home sales: month, short",
+  "path": "series.new_sales.month",
+  "unit": "month_short",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "fs": {
+  "label": "New homes for sale, latest month, annual rate",
+  "path": "series.for_sale.value",
+  "unit": "k_full",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "fs_yoy": {
+  "label": "New homes for sale, change on a year earlier",
+  "path": "series.for_sale.yoy_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "census_nrs"
+ },
+ "fs_yoy_abs": {
+  "label": "New homes for sale, change on a year earlier, absolute",
+  "path": "series.for_sale.yoy_pct",
+  "unit": "pct_abs",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "fs_low_since": {
+  "label": "New homes for sale: lowest since",
+  "path": "series.for_sale.lowest_since",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "fs_month": {
+  "label": "New homes for sale: month",
+  "path": "series.for_sale.month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "fs_month_s": {
+  "label": "New homes for sale: month, short",
+  "path": "series.for_sale.month",
+  "unit": "month_short",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "sf_max": {
+  "label": "Single-family starts, 25-year high",
+  "path": "series.starts_1unit.max_25y",
+  "unit": "k_m",
+  "decimals": 2,
+  "source": "census_nrc"
+ },
+ "ns_m3": {
+  "label": "New home sales, 3-month average",
+  "path": "series.new_sales.m3",
+  "unit": "k_full",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "ns_m3_yoy": {
+  "label": "New home sales, 3-month average, change on a year earlier",
+  "path": "series.new_sales.m3_yoy_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "census_nrs"
+ },
+ "ns_avg": {
+  "label": "New home sales, 25-year average",
+  "path": "series.new_sales.avg_25y",
+  "unit": "k_full",
+  "decimals": 0,
+  "source": "census_nrs",
+  "round_to": 1000
+ },
+ "uc": {
+  "label": "Homes under construction",
+  "path": "series.under_construction.value",
+  "unit": "k_m",
+  "decimals": 2,
+  "source": "census_nrc"
+ },
+ "uc_yoy": {
+  "label": "Homes under construction, change on a year earlier",
+  "path": "series.under_construction.yoy_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "census_nrc"
+ },
+ "uc_max": {
+  "label": "Homes under construction, 25-year high",
+  "path": "series.under_construction.max_25y",
+  "unit": "k_m",
+  "decimals": 2,
+  "source": "census_nrc"
+ },
+ "uc_max_month": {
+  "label": "Month of that high",
+  "path": "series.under_construction.max_25y_month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "supply": {
+  "label": "Months' supply of new homes",
+  "path": "series.months_supply.value",
+  "unit": "num",
+  "decimals": 1,
+  "source": "census_nrs"
+ },
+ "supply_m3": {
+  "label": "Months' supply, 3-month average",
+  "path": "series.months_supply.m3",
+  "unit": "num",
+  "decimals": 1,
+  "source": "census_nrs"
+ },
+ "supply_m3_ya": {
+  "label": "Months' supply, 3-month average, a year earlier",
+  "path": "series.months_supply.m3_year_ago",
+  "unit": "num",
+  "decimals": 1,
+  "source": "census_nrs"
+ },
+ "supply_avg": {
+  "label": "Months' supply, 25-year average",
+  "path": "series.months_supply.avg_25y",
+  "unit": "num",
+  "decimals": 1,
+  "source": "census_nrs"
+ },
+ "supply_max": {
+  "label": "Months' supply, 25-year high",
+  "path": "series.months_supply.max_25y",
+  "unit": "num",
+  "decimals": 1,
+  "source": "census_nrs"
+ },
+ "supply_max_month": {
+  "label": "Month of that high",
+  "path": "series.months_supply.max_25y_month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "supply_min": {
+  "label": "Months' supply, 25-year low",
+  "path": "series.months_supply.min_25y",
+  "unit": "num",
+  "decimals": 1,
+  "source": "census_nrs"
+ },
+ "supply_month": {
+  "label": "Month of the latest months' supply",
+  "path": "series.months_supply.month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "supply_month_s": {
+  "label": "Month of the latest months' supply, short",
+  "path": "series.months_supply.month",
+  "unit": "month_short",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "price": {
+  "label": "Median sales price of a new home",
+  "path": "series.median_price.value",
+  "unit": "usd",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "price_yoy": {
+  "label": "Median new home price, change on a year earlier",
+  "path": "series.median_price.yoy_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "census_nrs"
+ },
+ "price_yoy_abs": {
+  "label": "Median new home price, fall on a year earlier",
+  "path": "series.median_price.yoy_pct",
+  "unit": "pct_abs",
+  "decimals": 1,
+  "source": "census_nrs"
+ },
+ "price_max": {
+  "label": "Median new home price, record",
+  "path": "series.median_price.max_25y",
+  "unit": "usd",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "price_max_month": {
+  "label": "Month of that record",
+  "path": "series.median_price.max_25y_month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_nrs"
+ },
+ "rate": {
+  "label": "30-year fixed mortgage rate, monthly average",
+  "path": "series.mortgage30.value",
+  "unit": "pct",
+  "decimals": 2,
+  "source": "freddie_pmms"
+ },
+ "rate_ya": {
+  "label": "30-year mortgage rate a year earlier",
+  "path": "series.mortgage30.year_ago",
+  "unit": "pct",
+  "decimals": 2,
+  "source": "freddie_pmms"
+ },
+ "rate_chg": {
+  "label": "Change of the mortgage rate in a year, points",
+  "path": "series.mortgage30.change_12m",
+  "unit": "num",
+  "decimals": 2,
+  "source": "freddie_pmms"
+ },
+ "rate_avg": {
+  "label": "30-year mortgage rate, 25-year average",
+  "path": "series.mortgage30.avg_25y",
+  "unit": "pct",
+  "decimals": 2,
+  "source": "freddie_pmms"
+ },
+ "rate_max": {
+  "label": "30-year mortgage rate, 25-year high",
+  "path": "series.mortgage30.max_25y",
+  "unit": "pct",
+  "decimals": 2,
+  "source": "freddie_pmms"
+ },
+ "rate_max_month": {
+  "label": "Month of that high",
+  "path": "series.mortgage30.max_25y_month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "freddie_pmms"
+ },
+ "rate_min": {
+  "label": "30-year mortgage rate, 25-year low",
+  "path": "series.mortgage30.min_25y",
+  "unit": "pct",
+  "decimals": 2,
+  "source": "freddie_pmms"
+ },
+ "rate_min_month": {
+  "label": "Month of that low",
+  "path": "series.mortgage30.min_25y_month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "freddie_pmms"
+ },
+ "rate_pctile": {
+  "label": "Share of months since 2001 with a lower rate",
+  "path": "series.mortgage30.percentile_25y",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "freddie_pmms"
+ },
+ "rate_month": {
+  "label": "Month of the latest mortgage rate",
+  "path": "series.mortgage30.month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "freddie_pmms"
+ },
+ "rate_month_s": {
+  "label": "Month of the latest mortgage rate, short",
+  "path": "series.mortgage30.month",
+  "unit": "month_short",
+  "decimals": 0,
+  "source": "freddie_pmms"
+ },
+ "pay": {
+  "label": "Monthly payment on a $400,000 30-year loan at today's rate",
+  "path": "series.payment_fixed_loan.value",
+  "unit": "usd",
+  "decimals": 0,
+  "source": "freddie_pmms"
+ },
+ "pay_ya": {
+  "label": "The same payment at the rate of a year earlier",
+  "path": "series.payment_fixed_loan.year_ago",
+  "unit": "usd",
+  "decimals": 0,
+  "source": "freddie_pmms"
+ },
+ "pay_chg": {
+  "label": "Change of that payment in a year",
+  "path": "series.payment_fixed_loan.change_12m",
+  "unit": "usd",
+  "decimals": 0,
+  "source": "freddie_pmms"
+ },
+ "pay_min": {
+  "label": "The same payment at the lowest rate of 25 years",
+  "path": "series.payment_fixed_loan.min_25y",
+  "unit": "usd",
+  "decimals": 0,
+  "source": "freddie_pmms"
+ },
+ "pay_yoy": {
+  "label": "Change of that payment in a year, %",
+  "path": "series.payment_fixed_loan.yoy_pct",
+  "unit": "pct_s",
+  "decimals": 0,
+  "source": "freddie_pmms"
+ },
+ "pay_home": {
+  "label": "Monthly payment on the median new home, 20% down",
+  "path": "series.payment_median_home.value",
+  "unit": "usd",
+  "decimals": 0,
+  "source": [
+   "freddie_pmms",
+   "census_nrs"
+  ]
+ },
+ "pay_home_avg": {
+  "label": "The same, 25-year average",
+  "path": "series.payment_median_home.avg_25y",
+  "unit": "usd",
+  "decimals": 0,
+  "source": [
+   "freddie_pmms",
+   "census_nrs"
+  ]
+ },
+ "spend": {
+  "label": "Private residential construction spending, annual rate",
+  "path": "size.last_value",
+  "unit": "usd_bn",
+  "decimals": 0,
+  "source": "census_c30"
+ },
+ "spend_month": {
+  "label": "Month of the latest spending figure",
+  "path": "size.last_month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "census_c30"
+ },
+ "spend_month_s": {
+  "label": "Month of the latest spending figure, short",
+  "path": "size.last_month",
+  "unit": "month_short",
+  "decimals": 0,
+  "source": "census_c30"
+ },
+ "spend_2025": {
+  "label": "Private residential construction spending, last full year",
+  "path": "size.last_full_year_value",
+  "unit": "usd_bn",
+  "decimals": 0,
+  "source": "census_c30"
+ },
+ "spend_cagr10": {
+  "label": "Spending growth a year, last ten full years, in dollars",
+  "path": "size.cagr_10y_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "census_c30"
+ },
+ "spend_yoy": {
+  "label": "Spending, change on a year earlier",
+  "path": "series.spending_res.yoy_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "census_c30"
+ },
+ "spend_sf": {
+  "label": "Spending on new single-family homes",
+  "path": "series.spending_new_sf.value",
+  "unit": "usd_bn",
+  "decimals": 0,
+  "source": "census_c30"
+ },
+ "spend_mf": {
+  "label": "Spending on new multifamily buildings",
+  "path": "series.spending_new_mf.value",
+  "unit": "usd_bn",
+  "decimals": 0,
+  "source": "census_c30"
+ },
+ "spend_imp": {
+  "label": "Spending on improvements of existing homes (total less new construction)",
+  "path": "series.spending_improve.value",
+  "unit": "usd_bn",
+  "decimals": 0,
+  "source": "census_c30"
+ },
+ "imp_share": {
+  "label": "Improvements as a share of private residential construction spending",
+  "path": "series.improve_share.value",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "census_c30"
+ },
+ "sf_share": {
+  "label": "Single-family homes as a share of starts",
+  "path": "series.sf_share_of_starts.value",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "ll_supply_lead": {
+  "label": "Lead of months' supply over single-family starts, months",
+  "path": "lead_lag.supply_to_starts.best_lead_months",
+  "unit": "num",
+  "decimals": 0,
+  "source": [
+   "census_nrs",
+   "census_nrc"
+  ]
+ },
+ "ll_supply_corr": {
+  "label": "Correlation at that lead",
+  "path": "lead_lag.supply_to_starts.best_corr",
+  "unit": "num",
+  "decimals": 2,
+  "source": [
+   "census_nrs",
+   "census_nrc"
+  ]
+ },
+ "ll_supply_corr0": {
+  "label": "Correlation in the same month",
+  "path": "lead_lag.supply_to_starts.corr_same_month",
+  "unit": "num",
+  "decimals": 2,
+  "source": [
+   "census_nrs",
+   "census_nrc"
+  ]
+ },
+ "ll_supply_n": {
+  "label": "Months in the test",
+  "path": "lead_lag.supply_to_starts.months",
+  "unit": "num",
+  "decimals": 0,
+  "source": [
+   "census_nrs",
+   "census_nrc"
+  ]
+ },
+ "ll_rate_sales_lead": {
+  "label": "Lead of the mortgage rate over new home sales, months",
+  "path": "lead_lag.mortgage_to_new_sales.best_lead_months",
+  "unit": "num",
+  "decimals": 0,
+  "source": [
+   "freddie_pmms",
+   "census_nrs"
+  ]
+ },
+ "ll_rate_sales_corr": {
+  "label": "Correlation at that lead",
+  "path": "lead_lag.mortgage_to_new_sales.best_corr",
+  "unit": "num",
+  "decimals": 2,
+  "source": [
+   "freddie_pmms",
+   "census_nrs"
+  ]
+ },
+ "ll_rate_sales_corr0": {
+  "label": "Correlation in the same month",
+  "path": "lead_lag.mortgage_to_new_sales.corr_same_month",
+  "unit": "num",
+  "decimals": 2,
+  "source": [
+   "freddie_pmms",
+   "census_nrs"
+  ]
+ },
+ "ll_rate_permits_lead": {
+  "label": "Lead of the mortgage rate over single-family permits, months",
+  "path": "lead_lag.mortgage_to_permits.best_lead_months",
+  "unit": "num",
+  "decimals": 0,
+  "source": [
+   "freddie_pmms",
+   "census_nrc"
+  ]
+ },
+ "ll_rate_permits_corr": {
+  "label": "Correlation at that lead",
+  "path": "lead_lag.mortgage_to_permits.best_corr",
+  "unit": "num",
+  "decimals": 2,
+  "source": [
+   "freddie_pmms",
+   "census_nrc"
+  ]
+ },
+ "ll_permits_corr0": {
+  "label": "Correlation of single-family permits and starts, same month",
+  "path": "lead_lag.permits_to_starts.corr_same_month",
+  "unit": "num",
+  "decimals": 2,
+  "source": "census_nrc"
+ },
+ "ll_index_lead": {
+  "label": "Lead of builders' shares over housing starts, months",
+  "path": "market.lead_lag_index_vs_activity.best_lead_months",
+  "unit": "num",
+  "decimals": 0,
+  "source": [
+   "market_data",
+   "census_nrc"
+  ]
+ },
+ "ll_index_corr": {
+  "label": "Correlation at that lead",
+  "path": "market.lead_lag_index_vs_activity.best_corr",
+  "unit": "num",
+  "decimals": 2,
+  "source": [
+   "market_data",
+   "census_nrc"
+  ]
+ },
+ "ll_index_corr0": {
+  "label": "Correlation in the same month",
+  "path": "market.lead_lag_index_vs_activity.corr_same_month",
+  "unit": "num",
+  "decimals": 2,
+  "source": [
+   "market_data",
+   "census_nrc"
+  ]
+ },
+ "ll_index_n": {
+  "label": "Months in the test",
+  "path": "market.lead_lag_index_vs_activity.months",
+  "unit": "num",
+  "decimals": 0,
+  "source": [
+   "market_data",
+   "census_nrc"
+  ]
+ },
+ "tp_checked": {
+  "label": "Downturns since the fund exists",
+  "path": "market.downturns_checked",
+  "unit": "num",
+  "decimals": 0,
+  "source": [
+   "market_data",
+   "census_nrc"
+  ]
+ },
+ "tp_before": {
+  "label": "Downturns the shares turned before",
+  "path": "market.index_turned_before",
+  "unit": "num",
+  "decimals": 0,
+  "source": [
+   "market_data",
+   "census_nrc"
+  ]
+ },
+ "tp_last_lead": {
+  "label": "Months by which the shares turned before the 2026 downturn",
+  "path": "market.turning_points.3.lead_months",
+  "unit": "num",
+  "decimals": 0,
+  "source": [
+   "market_data",
+   "census_nrc"
+  ]
+ },
+ "cli_neg_corr": {
+  "label": "Correlation of the leading indicator with housing starts growth 13 months later",
+  "path": "macro.activity_vs_cli.cli_leading.corr_by_lead.13",
+  "unit": "num",
+  "decimals": 2,
+  "source": [
+   "census_nrc",
+   "oecd_cli"
+  ]
+ },
+ "cli_same_corr": {
+  "label": "Correlation in the same month",
+  "path": "macro.activity_vs_cli.cli_leading.corr_same_month",
+  "unit": "num",
+  "decimals": 2,
+  "source": [
+   "census_nrc",
+   "oecd_cli"
+  ]
+ },
+ "cli_n": {
+  "label": "Months in the test",
+  "path": "macro.activity_vs_cli.cli_leading.months",
+  "unit": "num",
+  "decimals": 0,
+  "source": [
+   "census_nrc",
+   "oecd_cli"
+  ]
+ },
+ "g_expansion": {
+  "label": "Median growth of starts in Business Cycle expansions",
+  "path": "macro.activity_growth_median_by_business_cycle_phase_pct.Expansion",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": [
+   "census_nrc",
+   "oecd_cli"
+  ]
+ },
+ "g_slowdown": {
+  "label": "Median growth of starts in slowdowns",
+  "path": "macro.activity_growth_median_by_business_cycle_phase_pct.Slowdown",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": [
+   "census_nrc",
+   "oecd_cli"
+  ]
+ },
+ "g_recovery": {
+  "label": "Median growth of starts in recoveries",
+  "path": "macro.activity_growth_median_by_business_cycle_phase_pct.Recovery",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": [
+   "census_nrc",
+   "oecd_cli"
+  ]
+ },
+ "g_contraction": {
+  "label": "Median growth of starts in contractions",
+  "path": "macro.activity_growth_median_by_business_cycle_phase_pct.Contraction",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": [
+   "census_nrc",
+   "oecd_cli"
+  ]
+ },
+ "bc_phase": {
+  "label": "EconoBeats Business Cycle phase (platform rule on the OECD leading indicator)",
+  "path": "macro.business_cycle_phase",
+  "unit": "text",
+  "decimals": 0,
+  "source": "oecd_cli"
+ },
+ "bc_month": {
+  "label": "Month of that reading",
+  "path": "macro.cli_month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "oecd_cli"
+ },
+ "idx_from_high_abs": {
+  "label": "Fall of the homebuilders' fund from its two-year high",
+  "path": "market.index_from_high_pct",
+  "unit": "pct_abs",
+  "decimals": 0,
+  "source": "market_data"
+ },
+ "idx_high_date": {
+  "label": "Date of that high",
+  "path": "market.index_high_date",
+  "unit": "month",
+  "decimals": 0,
+  "source": "market_data"
+ },
+ "perf_i_ytd": {
+  "label": "Homebuilders' fund, total return, year to date",
+  "path": "performance.industry.ytd_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "perf_i_1y": {
+  "label": "Homebuilders' fund, total return, 1 year",
+  "path": "performance.industry.one_year_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "perf_i_3y": {
+  "label": "Homebuilders' fund, total return, 3 years, a year",
+  "path": "performance.industry.three_year_annualised_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "perf_s_ytd": {
+  "label": "Sector fund, total return, year to date",
+  "path": "performance.sector.ytd_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "perf_s_1y": {
+  "label": "Sector fund, total return, 1 year",
+  "path": "performance.sector.one_year_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "perf_s_3y": {
+  "label": "Sector fund, total return, 3 years, a year",
+  "path": "performance.sector.three_year_annualised_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "perf_m_ytd": {
+  "label": "Market fund, total return, year to date",
+  "path": "performance.market.ytd_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "perf_m_1y": {
+  "label": "Market fund, total return, 1 year",
+  "path": "performance.market.one_year_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "perf_m_3y": {
+  "label": "Market fund, total return, 3 years, a year",
+  "path": "performance.market.three_year_annualised_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "perf_rel_ytd": {
+  "label": "Homebuilders against the market, year to date",
+  "path": "performance.industry.vs_market_ytd_pp",
+  "unit": "pp",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "perf_rel_1y": {
+  "label": "Homebuilders against the market, 1 year",
+  "path": "performance.industry.vs_market_one_year_pp",
+  "unit": "pp",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "perf_rel_3y": {
+  "label": "Homebuilders against the market, 3 years, a year",
+  "path": "performance.industry.vs_market_three_year_annualised_pp",
+  "unit": "pp",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "perf_rel_s_ytd": {
+  "label": "Homebuilders against the sector, year to date",
+  "path": "performance.industry.vs_sector_ytd_pp",
+  "unit": "pp",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "ref_date": {
+  "label": "Reference date",
+  "path": "reference_date",
+  "unit": "date",
+  "decimals": 0,
+  "source": "market_data"
+ },
+ "pb": {
+  "label": "Median price to book of the ten builders",
+  "path": "valuation.benchmark_price_to_book_median",
+  "unit": "x",
+  "decimals": 1,
+  "source": [
+   "company_reports",
+   "market_data"
+  ]
+ },
+ "fpe": {
+  "label": "Median forward price to earnings of the ten builders",
+  "path": "valuation.benchmark_forward_pe_median",
+  "unit": "x",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "roe": {
+  "label": "Median return on equity, last 12 months",
+  "path": "valuation.benchmark_roe_median_pct",
+  "unit": "pct",
+  "decimals": 1,
+  "source": "company_reports"
+ },
+ "roe_implied": {
+  "label": "Return on equity the median price assumes (10% required return, 3% growth)",
+  "path": "valuation.implied_roe_median_pct",
+  "unit": "pct",
+  "decimals": 1,
+  "source": [
+   "company_reports",
+   "market_data"
+  ]
+ },
+ "roe_2022": {
+  "label": "Median return on equity, fiscal 2022",
+  "path": "valuation.benchmark_roe_by_year.2022",
+  "unit": "pct",
+  "decimals": 1,
+  "source": "company_reports"
+ },
+ "roe_2025": {
+  "label": "Median return on equity, fiscal 2025",
+  "path": "valuation.benchmark_roe_by_year.2025",
+  "unit": "pct",
+  "decimals": 1,
+  "source": "company_reports"
+ },
+ "opm": {
+  "label": "Median operating margin of the ten builders, last 12 months",
+  "path": "valuation.benchmark_op_margin_median_pct",
+  "unit": "pct",
+  "decimals": 1,
+  "source": "company_reports"
+ },
+ "gm_q": {
+  "label": "Median gross margin, latest quarter",
+  "path": "valuation.benchmark_gross_margin_latest_q_median_pct",
+  "unit": "pct",
+  "decimals": 1,
+  "source": "company_reports"
+ },
+ "gm_q_ya": {
+  "label": "Median gross margin, same quarter a year earlier",
+  "path": "valuation.benchmark_gross_margin_year_ago_median_pct",
+  "unit": "pct",
+  "decimals": 1,
+  "source": "company_reports"
+ },
+ "rev_q_yoy": {
+  "label": "Median revenue growth, latest quarter on a year earlier",
+  "path": "valuation.benchmark_revenue_growth_latest_q_median_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "company_reports"
+ },
+ "est_growth": {
+  "label": "Analysts' median revenue growth for the ten builders, next fiscal year",
+  "path": "valuation.benchmark_est_growth_next_fy_median_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "netdebt": {
+  "label": "Median net debt to capital",
+  "path": "valuation.benchmark_net_debt_to_capital_median_pct",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "inv_days": {
+  "label": "Median days of inventory (homes and land)",
+  "path": "valuation.benchmark_inventory_days_median",
+  "unit": "num",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "from_high_med_abs": {
+  "label": "Median fall from the 52-week high",
+  "path": "valuation.benchmark_from_52w_high_median_pct",
+  "unit": "pct_abs",
+  "decimals": 0,
+  "source": "market_data"
+ },
+ "bench_cap": {
+  "label": "Market value of the ten builders",
+  "path": "valuation.benchmark_market_cap_usd_bn",
+  "unit": "usd_bn",
+  "decimals": 0,
+  "source": "market_data"
+ },
+ "bench_rev": {
+  "label": "Revenue of the ten builders, last 12 months",
+  "path": "valuation.benchmark_revenue_usd_bn",
+  "unit": "usd_bn",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "bench_ni": {
+  "label": "Net income of the ten builders, last 12 months",
+  "path": "valuation.benchmark_net_income_usd_bn",
+  "unit": "usd_bn",
+  "decimals": 1,
+  "source": "company_reports"
+ },
+ "buybacks": {
+  "label": "Share buybacks of the ten builders, last 12 months",
+  "path": "valuation.benchmark_buybacks_usd_bn",
+  "unit": "usd_bn",
+  "decimals": 1,
+  "source": "company_reports"
+ },
+ "dividends": {
+  "label": "Dividends of the ten builders, last 12 months",
+  "path": "valuation.benchmark_dividends_usd_bn",
+  "unit": "usd_bn",
+  "decimals": 1,
+  "source": "company_reports"
+ },
+ "payout_share": {
+  "label": "Buybacks and dividends as a share of net income",
+  "path": "valuation.benchmark_payout_share_of_net_income_pct",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "nvr_roe": {
+  "label": "NVR, return on equity",
+  "path": "companies.NVR.roe_pct",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "nvr_pb": {
+  "label": "NVR, price to book",
+  "path": "companies.NVR.price_to_book",
+  "unit": "x",
+  "decimals": 1,
+  "source": [
+   "company_reports",
+   "market_data"
+  ]
+ },
+ "nvr_inv": {
+  "label": "NVR, days of inventory",
+  "path": "companies.NVR.inventory_days",
+  "unit": "num",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "dhi_inv": {
+  "label": "D.R. Horton, days of inventory",
+  "path": "companies.DHI.inventory_days",
+  "unit": "num",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "dhi_rev": {
+  "label": "D.R. Horton, revenue, last 12 months",
+  "path": "companies.DHI.revenue_usd_bn",
+  "unit": "usd_bn",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "dhi_prod": {
+  "label": "D.R. Horton: land and construction per $100 of revenue",
+  "path": "companies.DHI.cogs_pct",
+  "unit": "num",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "dhi_sga": {
+  "label": "D.R. Horton: selling and overhead per $100 of revenue",
+  "path": "companies.DHI.sga_pct",
+  "unit": "num",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "dhi_net": {
+  "label": "D.R. Horton: net profit per $100 of revenue",
+  "path": "companies.DHI.net_margin_pct",
+  "unit": "num",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "whr_from_high_abs": {
+  "label": "Whirlpool, fall from the 52-week high",
+  "path": "companies.WHR.from_52w_high_pct",
+  "unit": "pct_abs",
+  "decimals": 0,
+  "source": "market_data"
+ },
+ "m_land": {
+  "label": "Operating margin of the listed companies in the stage 'land'",
+  "path": "layers.land.op_margin_pct",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "m_materials": {
+  "label": "Operating margin of the listed companies in the stage 'materials'",
+  "path": "layers.materials.op_margin_pct",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "m_distribution": {
+  "label": "Operating margin of the listed companies in the stage 'distribution'",
+  "path": "layers.distribution.op_margin_pct",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "m_builders": {
+  "label": "Operating margin of the listed companies in the stage 'builders'",
+  "path": "layers.builders.op_margin_pct",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "m_installers": {
+  "label": "Operating margin of the listed companies in the stage 'installers'",
+  "path": "layers.installers.op_margin_pct",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "m_retail": {
+  "label": "Operating margin of the listed companies in the stage 'retail'",
+  "path": "layers.retail.op_margin_pct",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "m_factory_built": {
+  "label": "Operating margin of the listed companies in the stage 'factory_built'",
+  "path": "layers.factory_built.op_margin_pct",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "itb_top10": {
+  "label": "iShares U.S. Home Construction ETF: weight of the ten largest holdings",
+  "path": "funds.ITB.top10_pct",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "market_data"
+ },
+ "itb_top1": {
+  "label": "Weight of its largest holding",
+  "path": "funds.ITB.holdings.0.weight_pct",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "market_data"
+ },
+ "xhb_top10": {
+  "label": "SPDR S&P Homebuilders ETF: weight of the ten largest holdings",
+  "path": "funds.XHB.top10_pct",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "market_data"
+ },
+ "rfi_gdp": {
+  "label": "Residential fixed investment $1,173.6bn of GDP $33,056.2bn, annual rate",
+  "fact": "rfi_gdp",
+  "unit": "pct",
+  "decimals": 1
+ },
+ "rfi_gdp_max": {
+  "label": "highest quarterly share since 1947",
+  "fact": "rfi_gdp_max",
+  "unit": "pct",
+  "decimals": 1
+ },
+ "rfi_gdp_min": {
+  "label": "lowest quarterly share since 1947",
+  "fact": "rfi_gdp_min",
+  "unit": "pct",
+  "decimals": 1
+ },
+ "p_lot": {
+  "label": "finished lot, % of the sale price of the average new single-family home in the survey ($665,298)",
+  "fact": "price_lot",
+  "unit": "usd",
+  "decimals": 1
+ },
+ "p_construction": {
+  "label": "construction cost, % of the sale price",
+  "fact": "price_construction",
+  "unit": "usd",
+  "decimals": 1
+ },
+ "p_overhead": {
+  "label": "overhead and general expenses, % of the sale price",
+  "fact": "price_overhead",
+  "unit": "usd",
+  "decimals": 1
+ },
+ "p_selling": {
+  "label": "sales commission 2.8 + financing 1.5 + marketing 0.8, % of the sale price",
+  "fact": "price_selling",
+  "unit": "usd",
+  "decimals": 1
+ },
+ "p_profit": {
+  "label": "builder profit before tax, % of the sale price",
+  "fact": "price_profit",
+  "unit": "usd",
+  "decimals": 0
+ },
+ "s_site": {
+  "label": "site work $32,719 of $665,298",
+  "fact": "stage_site",
+  "unit": "usd",
+  "decimals": 1
+ },
+ "s_foundation": {
+  "label": "foundations $44,748 of $665,298",
+  "fact": "stage_foundation",
+  "unit": "usd",
+  "decimals": 1
+ },
+ "s_framing": {
+  "label": "framing $70,982 of $665,298",
+  "fact": "stage_framing",
+  "unit": "usd",
+  "decimals": 1
+ },
+ "s_exterior": {
+  "label": "exterior finishes $57,510 of $665,298",
+  "fact": "stage_exterior",
+  "unit": "usd",
+  "decimals": 1
+ },
+ "s_systems": {
+  "label": "major systems rough-ins $82,319 of $665,298",
+  "fact": "stage_systems",
+  "unit": "usd",
+  "decimals": 1
+ },
+ "s_interior": {
+  "label": "interior finishes $103,391 of $665,298",
+  "fact": "stage_interior",
+  "unit": "usd",
+  "decimals": 1
+ },
+ "s_final": {
+  "label": "final steps $27,710 and other $8,836 of $665,298",
+  "fact": "stage_final",
+  "unit": "usd",
+  "decimals": 1
+ },
+ "survey_price": {
+  "label": "average sale price of the home in the survey",
+  "fact": "survey_price",
+  "unit": "usd",
+  "decimals": 0
+ },
+ "build_months": {
+  "label": "average months from start to completion, single-family",
+  "fact": "build_months",
+  "unit": "num",
+  "decimals": 1
+ },
+ "build_months_sale": {
+  "label": "single-family homes built for sale",
+  "fact": "build_months_sale",
+  "unit": "num",
+  "decimals": 1
+ },
+ "build_months_mf": {
+  "label": "buildings with two units or more",
+  "fact": "build_months_mf",
+  "unit": "num",
+  "decimals": 1
+ },
+ "permit_to_start": {
+  "label": "average months from permit to start, single-family",
+  "fact": "permit_to_start",
+  "unit": "num",
+  "decimals": 1
+ },
+ "subcontract_share": {
+  "label": "share of construction cost that builders subcontract",
+  "fact": "subcontract_share",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "labor_shortage": {
+  "label": "share of builders reporting a shortage, average of nine trades",
+  "fact": "labor_shortage",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "top10_share": {
+  "label": "share of new single-family closings of the ten largest builders",
+  "fact": "top10_share",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "top10_share_1989": {
+  "label": "",
+  "fact": "top10_share_1989",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "top10_share_2006": {
+  "label": "",
+  "fact": "top10_share_2006",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "dhi_share": {
+  "label": "D.R. Horton, share of closings",
+  "fact": "dhi_share",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "len_share": {
+  "label": "Lennar, share of closings",
+  "fact": "len_share",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "builder_firms": {
+  "label": "residential builder establishments with payroll (2022 Economic Census, as read by NAHB)",
+  "fact": "builder_firms",
+  "unit": "num",
+  "decimals": 0
+ },
+ "dhi_lots_controlled": {
+  "label": "D.R. Horton: share of its 570,600 lots controlled through purchase contracts, not owned",
+  "fact": "dhi_lots_controlled",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "len_lots_optioned": {
+  "label": "Lennar: share of homesites controlled through options",
+  "fact": "len_lots_optioned",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "nvr_lots": {
+  "label": "NVR: lots controlled",
+  "fact": "nvr_lots",
+  "unit": "num",
+  "decimals": 0
+ },
+ "nvr_lots_owned": {
+  "label": "NVR: lots on land it owns",
+  "fact": "nvr_lots_owned",
+  "unit": "num",
+  "decimals": 0
+ },
+ "nvr_deposits": {
+  "label": "NVR: deposits on lot purchase agreements, $bn",
+  "fact": "nvr_deposits",
+  "unit": "usd_bn",
+  "decimals": 2
+ },
+ "kbh_lots_owned": {
+  "label": "KB Home: share of lots owned",
+  "fact": "kbh_lots_owned",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "hmi": {
+  "label": "NAHB/Wells Fargo Housing Market Index; lowest since April 2012; 50 = as many builders say good as poor",
+  "fact": "hmi",
+  "unit": "num",
+  "decimals": 0
+ },
+ "hmi_cut_share": {
+  "label": "share of builders that cut prices",
+  "fact": "hmi_cut_share",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "hmi_cut_avg": {
+  "label": "average price cut, %",
+  "fact": "hmi_cut_avg",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "hmi_incentives": {
+  "label": "share of builders using sales incentives; 21st month at 60% or more",
+  "fact": "hmi_incentives",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "len_incentives": {
+  "label": "Lennar: sales incentives as a share of home sales revenue",
+  "fact": "len_incentives",
+  "unit": "pct",
+  "decimals": 1
+ },
+ "len_gm_q4": {
+  "label": "Lennar: gross margin on home sales, fourth quarter",
+  "fact": "len_gm_q4",
+  "unit": "pct",
+  "decimals": 1
+ },
+ "len_gm_q4_ya": {
+  "label": "Lennar: the same a year earlier",
+  "fact": "len_gm_q4_ya",
+  "unit": "pct",
+  "decimals": 1
+ },
+ "dhi_cancel": {
+  "label": "D.R. Horton: cancellation rate",
+  "fact": "dhi_cancel",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "dhi_cancel_ya": {
+  "label": "D.R. Horton: cancellation rate a year earlier",
+  "fact": "dhi_cancel_ya",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "dhi_mortgage_share": {
+  "label": "share of D.R. Horton buyers financed by its own mortgage company",
+  "fact": "dhi_mortgage_share",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "fed_low": {
+  "label": "federal funds target range, lower bound",
+  "fact": "fed_low",
+  "unit": "pct",
+  "decimals": 2
+ },
+ "fed_high": {
+  "label": "federal funds target range, upper bound",
+  "fact": "fed_high",
+  "unit": "pct",
+  "decimals": 2
+ },
+ "existing_sales": {
+  "label": "existing-home sales, million, annual rate; lowest since July 2010",
+  "fact": "existing_sales",
+  "unit": "num",
+  "decimals": 2,
+  "suffix": {
+   "en": " million",
+   "ro": " milioane"
+  }
+ },
+ "existing_inventory": {
+  "label": "existing homes for sale, million",
+  "fact": "existing_inventory",
+  "unit": "num",
+  "decimals": 1,
+  "suffix": {
+   "en": " million",
+   "ro": " milioane"
+  }
+ },
+ "new_share_for_sale": {
+  "label": "computed: 470,000 new homes for sale / (470,000 + 1,500,000 existing)",
+  "fact": "new_share_for_sale",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "gap_new_existing": {
+  "label": "median existing-home price ($433,200) less median new-home price ($393,300); largest on record",
+  "fact": "gap_new_existing",
+  "unit": "usd",
+  "decimals": 0
+ },
+ "mortgages_below_4": {
+  "label": "share of outstanding mortgages with a rate below 4% (49.1%)",
+  "fact": "mortgages_below_4",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "mortgages_below_6": {
+  "label": "share below 6% (77.6%)",
+  "fact": "mortgages_below_6",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "shortage": {
+  "label": "Freddie Mac estimate of the housing shortage, million homes; other published estimates run from 2.0 to 5.5 million",
+  "fact": "shortage",
+  "unit": "num",
+  "decimals": 1,
+  "suffix": {
+   "en": " million",
+   "ro": " milioane"
+  }
+ },
+ "households_added": {
+  "label": "occupied housing units, change in a year",
+  "fact": "households_added",
+  "unit": "num",
+  "decimals": 0
+ },
+ "ownership_rate": {
+  "label": "homeownership rate",
+  "fact": "ownership_rate",
+  "unit": "pct",
+  "decimals": 1
+ },
+ "spend_after_new": {
+  "label": "spending in the first year after buying a new home on appliances, furnishings, alterations",
+  "fact": "spend_after_new",
+  "unit": "usd",
+  "decimals": 0
+ },
+ "spend_non_mover": {
+  "label": "the same for owners who did not move",
+  "fact": "spend_non_mover",
+  "unit": "usd",
+  "decimals": 0
+ },
+ "jobs_res": {
+  "label": "employment in residential building (920,900) and residential specialty trades (2,337,900), million",
+  "fact": "jobs_res",
+  "unit": "num",
+  "decimals": 1,
+  "suffix": {
+   "en": " million",
+   "ro": " milioane"
+  }
+ },
+ "tmhc_value": {
+  "label": "Berkshire Hathaway's purchase of Taylor Morrison, equity value $bn, $72.50 a share, 24% premium",
+  "fact": "tmhc_value",
+  "unit": "usd_bn",
+  "decimals": 1
+ },
+ "tph_value": {
+  "label": "Sumitomo Forestry's purchase of Tri Pointe Homes, $bn, $47.00 a share, 29% premium",
+  "fact": "tph_value",
+  "unit": "usd_bn",
+  "decimals": 1
+ },
+ "bzh_pb": {
+  "label": "Dream Finders Homes' purchase of Beazer Homes, price to book value",
+  "fact": "bzh_pb",
+  "unit": "x",
+  "decimals": 1
+ },
+ "dhi_closings_fy26": {
+  "label": "D.R. Horton homes closed",
+  "fact": "dhi_closings_fy26",
+  "unit": "num",
+  "decimals": 0
+ },
+ "dhi_guide_low": {
+  "label": "",
+  "fact": "dhi_guide_low",
+  "unit": "num",
+  "decimals": 0
+ },
+ "dhi_guide_high": {
+  "label": "",
+  "fact": "dhi_guide_high",
+  "unit": "num",
+  "decimals": 0
+ },
+ "len_deliveries_fy26": {
+  "label": "Lennar deliveries",
+  "fact": "len_deliveries_fy26",
+  "unit": "num",
+  "decimals": 0
+ },
+ "len_guide": {
+  "label": "Lennar deliveries, about",
+  "fact": "len_guide",
+  "unit": "num",
+  "decimals": 0
+ },
+ "south_west_share": {
+  "label": "computed: South 721,400 + West 299,800 of 1,355,800 starts",
+  "fact": "south_west_share",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "built_for_sale_share": {
+  "label": "computed: 675,000 single-family starts built for sale of 940,000",
+  "fact": "built_for_sale_share",
+  "unit": "pct",
+  "decimals": 0
+ },
+ "mr_regime": {
+  "label": "EconoBeats Macro Regime, published reading",
+  "fact": "mr_regime",
+  "unit": "text",
+  "decimals": 0
+ },
+ "mps_regime": {
+  "label": "EconoBeats Monetary Policy Stance, published reading",
+  "fact": "mps_regime",
+  "unit": "text",
+  "decimals": 0
+ },
+ "eval_state": {
+  "label": "EconoBeats Evaluation Risk (S&P 500), published reading",
+  "fact": "eval_state",
+  "unit": "text",
+  "decimals": 0
+ },
+ "est_growth_cur": {
+  "label": "Analysts' median revenue growth for the ten builders, fiscal year in progress",
+  "path": "valuation.benchmark_est_growth_current_fy_median_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "market_data"
+ },
+ "price_m3_yoy": {
+  "label": "Median new home price, 3-month average, change on a year earlier",
+  "path": "series.median_price.m3_yoy_pct",
+  "unit": "pct_s",
+  "decimals": 1,
+  "source": "census_nrs"
+ },
+ "comp_yoy_abs2": {
+  "label": "Completions, fall on a year earlier",
+  "path": "series.completions.yoy_pct",
+  "unit": "pct_abs",
+  "decimals": 0,
+  "source": "census_nrc"
+ },
+ "dhi_roe": {
+  "label": "D.R. Horton, return on equity",
+  "path": "companies.DHI.roe_pct",
+  "unit": "pct",
+  "decimals": 0,
+  "source": "company_reports"
+ },
+ "idx_from_record_abs": {
+  "label": "Homebuilder fund: fall from its record month-end close",
+  "path": "market.index_from_record_pct",
+  "unit": "pct_abs",
+  "decimals": 0,
+  "source": "market_data"
+ },
+ "idx_record_month": {
+  "label": "Month of the fund's record month-end close",
+  "path": "market.index_record_month",
+  "unit": "month",
+  "decimals": 0,
+  "source": "market_data"
+ }
+}

@@ -1,0 +1,40 @@
+{# Page 6 — The investment landscape: the companies side by side, what the price already assumes, how to get exposure #}
+<section class="page p-landscape">
+  {{ ui.head(p) }}
+  <main class="body">
+    <section class="bx">
+      <table>
+        <thead><tr><th>{{ p.bench.first }}</th>{% for c in p.bench.cols %}<th class="r">{{ c.t }}</th>{% endfor %}</tr></thead>
+        <tbody>
+          {% for r in companies(p.bench.symbols, p.bench.cols) %}
+          <tr><td>{{ r.name }}{% if p.bench.notes and p.bench.notes[r.symbol] %} <span class="q2">{{ p.bench.notes[r.symbol] }}</span>{% endif %}</td>{% for c in r.cells %}<td class="r{{ ' hi' if p.bench.cols[loop.index0].hi }}">{{ c }}</td>{% endfor %}</tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </section>
+    <section class="cols c64">
+      <div class="bx">
+        {{ ui.fig(p.scatter, 102.4, 70) }}
+      </div>
+      <div class="card">
+        <div class="sec">{{ p.priced.name }}</div>
+        <div class="facts" style="grid-template-columns: repeat(2, minmax(0, 1fr))">
+          {% for f in p.priced.facts %}<div><div class="big">{{ f.v }}</div><p>{{ f.t }}</p></div>{% endfor %}
+        </div>
+        <div class="txt">{{ ui.paras(p.priced.paras) }}</div>
+      </div>
+    </section>
+    <section class="cols c3" style="grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 80mm">
+      <div class="bx">
+        <div class="sec">{{ p.capital.name }}</div>
+        <div class="txt" style="margin-top: 2.2mm">{{ ui.paras(p.capital.paras) }}</div>
+      </div>
+      <div class="bx">
+        <div class="sec">{{ p.exposure.name }}</div>
+        <div class="pts">{% for t in p.exposure.points %}<p>{{ t }}</p>{% endfor %}</div>
+      </div>
+      {{ ui.photo(p.photo, "height: 100%; min-height: 74mm") }}
+    </section>
+  </main>
+  {{ ui.foot(p, i) }}
+</section>

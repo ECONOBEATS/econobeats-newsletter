@@ -1,0 +1,46 @@
+{# Page 7 — What happens next: scenarios without probabilities, what would change the view, what to watch, what was learned #}
+<section class="page p-next">
+  {{ ui.head(p) }}
+  <main class="body">
+    <section class="cols c46">
+      <div class="bx">
+        {{ ui.fig(p.paths, 69.6, 42) }}
+      </div>
+      <div class="chg">
+        <div class="bx">
+          <div class="sec">{{ p.change.name }}</div>
+          <ul class="cond">{% for t in p.change.points %}<li>{{ t }}</li>{% endfor %}</ul>
+        </div>
+        {% if p.photo %}{{ ui.photo(p.photo) }}{% endif %}
+      </div>
+    </section>
+    <section class="scen">
+      {% for s in p.scenarios %}
+      <div class="s-{{ s.kind }}"><h3>{{ s.name }}</h3><p>{{ s.text }}</p><p class="see">{{ s.see }}</p></div>
+      {% endfor %}
+    </section>
+    <section class="bx">
+      <div class="sec">{{ p.dashboard.name }}</div>
+      <div style="margin-top: 2.2mm">{{ ui.table(p.dashboard) }}</div>
+    </section>
+    <div class="card">
+      <div class="sec">{{ p.learned.name }}</div>
+      <div class="learn">
+        <div>
+          <div class="l">{{ p.learned.concepts_title }}</div>
+          <ul>{% for t in p.learned.concepts %}<li>{{ t }}</li>{% endfor %}</ul>
+        </div>
+        <div>
+          <div class="l">{{ p.learned.indicators_title }}</div>
+          <ul>{% for t in p.learned.indicators %}<li>{{ t }}</li>{% endfor %}</ul>
+        </div>
+        <div>
+          <div class="l">{{ p.learned.relation_title }}</div>
+          <p>{{ p.learned.relation }}</p>
+        </div>
+      </div>
+      <div class="fx"><b>{{ p.learned.conclusion_title }}</b> {{ p.learned.conclusion }}</div>
+    </div>
+  </main>
+  {{ ui.foot(p, i) }}
+</section>

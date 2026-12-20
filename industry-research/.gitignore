@@ -1,0 +1,3 @@
+# previews written by engine/build_report.py (HTML + PNG); the PDF next to the content is the deliverable
+editions/*/build/
+__pycache__/

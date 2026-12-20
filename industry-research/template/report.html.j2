@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<title>{{ meta.product }}: {{ meta.industry }} ({{ meta.geography }}), {{ meta.edition }}</title>
+<link rel="stylesheet" href="{{ css_href }}">
+</head>
+<body>
+{% import "components.html.j2" as ui with context %}
+{% for p in pages %}
+{% set i = loop.index %}
+{{ start(loop.index0) }}
+{% include "pages/" + p.layout + ".html.j2" %}
+{% endfor %}
+</body>
+</html>

@@ -1,0 +1,64 @@
+{
+ "kind": "scatter",
+ "x_suffix": "%",
+ "y_suffix": "x",
+ "height_mm": 58,
+ "x_min": 0,
+ "y_min": 0,
+ "sources": [
+  "company_reports",
+  "market_data"
+ ],
+ "points": [
+  {
+   "key": "DHI",
+   "x": 12.2,
+   "y": 1.51
+  },
+  {
+   "key": "LEN",
+   "x": 5.9,
+   "y": 0.71
+  },
+  {
+   "key": "PHM",
+   "x": 13.9,
+   "y": 1.6
+  },
+  {
+   "key": "NVR",
+   "x": 28.3,
+   "y": 3.74
+  },
+  {
+   "key": "TOL",
+   "x": 14.4,
+   "y": 1.38
+  },
+  {
+   "key": "KBH",
+   "x": 5.9,
+   "y": 0.63
+  },
+  {
+   "key": "MTH",
+   "x": 5.8,
+   "y": 0.71
+  },
+  {
+   "key": "CCS",
+   "x": 4.2,
+   "y": 0.47
+  },
+  {
+   "key": "MHO",
+   "x": 8.7,
+   "y": 0.88
+  },
+  {
+   "key": "GRBK",
+   "x": 14.3,
+   "y": 1.03
+  }
+ ]
+}

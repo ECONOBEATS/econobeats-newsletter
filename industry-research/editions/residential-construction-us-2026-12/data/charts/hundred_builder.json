@@ -1,0 +1,37 @@
+{
+ "kind": "cascade",
+ "steps": [
+  {
+   "key": "revenue",
+   "value": 100,
+   "kind": "total"
+  },
+  {
+   "key": "production",
+   "value": 77.7,
+   "kind": "cost"
+  },
+  {
+   "key": "sga",
+   "value": 11.3,
+   "kind": "cost"
+  },
+  {
+   "key": "tax_other",
+   "value": 2.3,
+   "kind": "cost"
+  },
+  {
+   "key": "profit",
+   "value": 8.7,
+   "kind": "profit"
+  }
+ ],
+ "decimals": 0,
+ "row_mm": 4.9,
+ "company": "D.R. Horton",
+ "ttm_end": "2026-09-30",
+ "sources": [
+  "company_reports"
+ ]
+}

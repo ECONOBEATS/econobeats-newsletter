@@ -1,0 +1,186 @@
+{
+ "census_nrc": {
+  "short": "U.S. Census Bureau and HUD, New Residential Construction",
+  "name": "U.S. Census Bureau and U.S. Department of Housing and Urban Development, New Residential Construction (permits, starts, completions, under construction), monthly, seasonally adjusted annual rates",
+  "what": "housing starts, permits, completions, homes under construction",
+  "kind": "primary",
+  "url": "https://www.census.gov/construction/nrc/",
+  "retrieved": "2026-12-19"
+ },
+ "census_nrs": {
+  "short": "Census Bureau and HUD, New Residential Sales",
+  "name": "U.S. Census Bureau and HUD, New Residential Sales (new homes sold, for sale, months' supply, median price), monthly",
+  "what": "new home sales, homes for sale, months' supply, median sales price",
+  "kind": "primary",
+  "url": "https://www.census.gov/construction/nrs/",
+  "retrieved": "2026-12-19"
+ },
+ "census_c30": {
+  "short": "Census Bureau, Value of Construction Put in Place",
+  "name": "U.S. Census Bureau, Value of Construction Put in Place (C30), private residential, seasonally adjusted annual rate",
+  "what": "construction spending: total private residential, new single-family, new multifamily",
+  "kind": "primary",
+  "url": "https://www.census.gov/construction/c30/c30index.html",
+  "retrieved": "2026-12-19"
+ },
+ "freddie_pmms": {
+  "short": "Freddie Mac, Primary Mortgage Market Survey",
+  "name": "Freddie Mac, Primary Mortgage Market Survey, 30-year fixed-rate mortgage average, weekly",
+  "what": "30-year mortgage rate (monthly average of the weekly survey)",
+  "kind": "primary",
+  "url": "https://www.freddiemac.com/pmms",
+  "retrieved": "2026-12-19"
+ },
+ "oecd_cli": {
+  "short": "OECD, Composite Leading Indicator",
+  "name": "OECD, Composite Leading Indicators, United States, amplitude adjusted",
+  "what": "the input of the EconoBeats Business Cycle indicator",
+  "kind": "primary",
+  "url": "https://www.oecd.org/en/data/indicators/composite-leading-indicator-cli.html",
+  "retrieved": "2026-12-19"
+ },
+ "company_reports": {
+  "short": "company financial statements",
+  "name": "Financial statements of the listed companies (annual, quarterly and trailing twelve months), as distributed by Yahoo Finance",
+  "what": "revenue, margins, equity, debt, buybacks, dividends, inventory",
+  "kind": "secondary (company filings through a data vendor)",
+  "url": "https://finance.yahoo.com",
+  "retrieved": "2026-12-19"
+ },
+ "market_data": {
+  "short": "market prices to 18 Dec 2026",
+  "name": "Daily and monthly closing prices, adjusted for dividends and splits, and fund holdings, as distributed by Yahoo Finance",
+  "what": "share and fund prices, valuation ratios, analysts' estimates, fund composition",
+  "kind": "secondary",
+  "url": "https://finance.yahoo.com",
+  "retrieved": "2026-12-19"
+ },
+ "econobeats_platform": {
+  "short": "EconoBeats indicators",
+  "name": "EconoBeats platform, published indicator readings (Macro Regime, Monetary Policy Stance, Evaluation Risk) and the Business Cycle rule applied to the OECD leading indicator",
+  "what": "the macro readings on page 5",
+  "kind": "own",
+  "url": "https://www.econobeats.com",
+  "retrieved": "2026-12-19"
+ },
+ "nahb_cost": {
+  "short": "NAHB, Cost of Constructing a Home 2024",
+  "name": "National Association of Home Builders, special study 'Cost of Constructing a Home-2024' (survey of 41 builders), published 20 Jan 2025",
+  "what": "where the sale price of a new single-family home goes; construction cost by stage",
+  "kind": "primary (industry association survey)",
+  "url": "https://www.nahb.org/-/media/NAHB/news-and-economics/docs/housing-economics-plus/special-studies/2025/special-study-cost-of-constructing-a-home-2024-january-2025.pdf",
+  "retrieved": "2026-12-19"
+ },
+ "nahb_hmi": {
+  "short": "NAHB/Wells Fargo Housing Market Index, Dec 2026",
+  "name": "NAHB, press release 'Housing Market in Deep Freeze as 2027 Approaches', 16 Dec 2026",
+  "what": "builder sentiment, price cuts, incentives",
+  "kind": "primary (industry association survey)",
+  "url": "https://www.nahb.org/news-and-economics/press-releases/2026/12/housing-market-in-deep-freeze-as-2027-approaches",
+  "retrieved": "2026-12-19"
+ },
+ "nahb_eye": {
+  "short": "NAHB, Eye on Housing",
+  "name": "NAHB, Eye on Housing: 'Top Ten Builder Market Share Falls in 2025' (6 Jul 2026, BUILDER magazine data); 'Labor Shortages a Growing Problem' (14 Oct 2026); 'Growing Gap Between New and Existing Home Prices' (8 Dec 2026); 'What Do Home Buyers Purchase After They Move In?' (22 Jul 2026)",
+  "what": "market share of the largest builders, subcontracting, labour shortages, new against existing home prices, spending after a purchase",
+  "kind": "primary (industry association analysis)",
+  "url": "https://eyeonhousing.org/",
+  "retrieved": "2026-12-19"
+ },
+ "census_soc": {
+  "short": "Census Bureau, Survey of Construction",
+  "name": "U.S. Census Bureau, Survey of Construction: average length of time from start to completion and from authorization to start, 2025; starts by purpose and design",
+  "what": "build time, permit-to-start time, homes built for sale",
+  "kind": "primary",
+  "url": "https://www.census.gov/construction/nrc/xls/avg_starttocomp_cust.xlsx",
+  "retrieved": "2026-12-19"
+ },
+ "bea_nipa": {
+  "short": "Bureau of Economic Analysis, national accounts",
+  "name": "U.S. Bureau of Economic Analysis, NIPA Tables 1.1.5 and 1.1.10, release of 25 Nov 2026",
+  "what": "residential fixed investment as a share of GDP",
+  "kind": "primary",
+  "url": "https://apps.bea.gov/national/Release/XLS/Survey/Section1All_xls.xlsx",
+  "retrieved": "2026-12-19"
+ },
+ "nar_ehs": {
+  "short": "National Association of REALTORS, Existing-Home Sales",
+  "name": "NAR, Existing-Home Sales for November 2026, released 9 Dec 2026",
+  "what": "existing-home sales, inventory and median price",
+  "kind": "primary (industry association)",
+  "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+  "retrieved": "2026-12-19"
+ },
+ "sec_filings": {
+  "short": "company filings (SEC)",
+  "name": "Earnings releases and reports filed with the SEC: D.R. Horton 8-K and 10-K (Oct-Nov 2026), Lennar 8-K (16 Dec 2026) and 10-Q, NVR 10-Q (Sep 2026), Toll Brothers 8-K (7 Dec 2026), Taylor Morrison, Tri Pointe Homes, Dream Finders Homes and Beazer Homes 8-Ks (2026)",
+  "what": "lots owned and controlled, incentives, cancellations, guidance, takeovers",
+  "kind": "primary",
+  "url": "https://www.sec.gov/edgar/search/",
+  "retrieved": "2026-12-19"
+ },
+ "fed_fomc": {
+  "short": "Federal Reserve, FOMC statement of 9 Dec 2026",
+  "name": "Board of Governors of the Federal Reserve System, FOMC statements of 16 Sep and 9 Dec 2026",
+  "what": "federal funds target range",
+  "kind": "primary",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "retrieved": "2026-12-19"
+ },
+ "msci_gics": {
+  "short": "MSCI and S&P Dow Jones Indices, GICS",
+  "name": "MSCI, Global Industry Classification Standard (GICS) Methodology, edition of April 2026; structure in force since March 2023 (11 sectors, 25 industry groups, 74 industries, 163 sub-industries). The 2026 review, announced 30 Nov 2026 and effective in 2028, names no change for homebuilding (read in a reprint of the press release)",
+  "what": "GICS levels, names and codes",
+  "kind": "primary",
+  "url": "https://www.msci.com/index/methodology/latest/GICS",
+  "retrieved": "2026-12-19"
+ },
+ "stat_class": {
+  "short": "NAICS 2022, NACE Rev. 2.1, ISIC Rev. 4",
+  "name": "U.S. Census Bureau, NAICS 2022 code file; European Commission Delegated Regulation (EU) 2023/137 (NACE Rev. 2.1); United Nations Statistics Division, ISIC Rev. 4 structure",
+  "what": "statistical classification codes",
+  "kind": "primary",
+  "url": "https://www.census.gov/naics/2022NAICS/2-6%20digit_2022_Codes.xlsx",
+  "retrieved": "2026-12-19"
+ },
+ "freddie_outlook": {
+  "short": "Freddie Mac, housing outlook, Nov 2024",
+  "name": "Freddie Mac, Economic, Housing and Mortgage Market Outlook, November 2024",
+  "what": "estimate of the housing shortage",
+  "kind": "primary",
+  "url": "https://www.freddiemac.com/research/pdf/Freddie_Mac_Outlook_November_2024.pdf",
+  "retrieved": "2026-12-19"
+ },
+ "realtor_fhfa": {
+  "short": "Realtor.com analysis of FHFA mortgage data",
+  "name": "Realtor.com analysis of the FHFA National Mortgage Database, 2026 Q2 (the FHFA page itself was not opened)",
+  "what": "share of outstanding mortgages by interest rate",
+  "kind": "secondary",
+  "url": "",
+  "retrieved": "2026-12-19"
+ },
+ "leamer": {
+  "short": "Leamer (2007), NBER Working Paper 13428",
+  "name": "Edward E. Leamer, 'Housing IS the Business Cycle', NBER Working Paper 13428, September 2007",
+  "what": "housing as an early warning of recessions",
+  "kind": "primary (academic)",
+  "url": "https://www.nber.org/papers/w13428",
+  "retrieved": "2026-12-19"
+ },
+ "census_hvs": {
+  "short": "Census Bureau, Housing Vacancies and Homeownership",
+  "name": "U.S. Census Bureau, Quarterly Residential Vacancies and Homeownership, 2026 Q3 (28 Oct 2026)",
+  "what": "households, homeownership rate",
+  "kind": "primary",
+  "url": "https://www.census.gov/housing/hvs/files/currenthvspress.pdf",
+  "retrieved": "2026-12-19"
+ },
+ "bls": {
+  "short": "Bureau of Labor Statistics",
+  "name": "BLS, Employment Situation, November 2026 (4 Dec 2026), Table B-1",
+  "what": "employment in residential building and residential specialty trades",
+  "kind": "primary",
+  "url": "https://www.bls.gov/news.release/empsit.t17.htm",
+  "retrieved": "2026-12-19"
+ }
+}

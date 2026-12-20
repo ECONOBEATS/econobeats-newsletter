@@ -1,0 +1,120 @@
+{
+ "ITB": {
+  "name": "iShares U.S. Home Construction ETF",
+  "net_assets": 2140030848,
+  "expense_ratio_pct": 0.37,
+  "holdings": [
+   {
+    "symbol": "DHI",
+    "name": "D.R. Horton Inc",
+    "weight_pct": 18.07
+   },
+   {
+    "symbol": "PHM",
+    "name": "PulteGroup Inc",
+    "weight_pct": 11.41
+   },
+   {
+    "symbol": "LEN",
+    "name": "Lennar Corp Class A",
+    "weight_pct": 7.55
+   },
+   {
+    "symbol": "NVR",
+    "name": "NVR Inc",
+    "weight_pct": 6.91
+   },
+   {
+    "symbol": "LOW",
+    "name": "Lowe's Companies Inc",
+    "weight_pct": 4.74
+   },
+   {
+    "symbol": "TOL",
+    "name": "Toll Brothers Inc",
+    "weight_pct": 4.69
+   },
+   {
+    "symbol": "HD",
+    "name": "The Home Depot Inc",
+    "weight_pct": 4.65
+   },
+   {
+    "symbol": "SHW",
+    "name": "Sherwin-Williams Co",
+    "weight_pct": 4.51
+   },
+   {
+    "symbol": "MAS",
+    "name": "Masco Corp",
+    "weight_pct": 3.48
+   },
+   {
+    "symbol": "IBP",
+    "name": "Installed Building Products Inc",
+    "weight_pct": 2.61
+   }
+  ],
+  "top3_pct": 37.0,
+  "top10_pct": 68.6
+ },
+ "XHB": {
+  "name": "State Street SPDR S&P Homebuilders ETF",
+  "net_assets": 1546248960,
+  "expense_ratio_pct": 0.35,
+  "holdings": [
+   {
+    "symbol": "SN",
+    "name": "SharkNinja Inc",
+    "weight_pct": 4.33
+   },
+   {
+    "symbol": "CVCO",
+    "name": "Cavco Industries Inc",
+    "weight_pct": 4.07
+   },
+   {
+    "symbol": "ALLE",
+    "name": "Allegion PLC",
+    "weight_pct": 3.92
+   },
+   {
+    "symbol": "MAS",
+    "name": "Masco Corp",
+    "weight_pct": 3.87
+   },
+   {
+    "symbol": "CSL",
+    "name": "Carlisle Companies Inc",
+    "weight_pct": 3.79
+   },
+   {
+    "symbol": "LOW",
+    "name": "Lowe's Companies Inc",
+    "weight_pct": 3.7
+   },
+   {
+    "symbol": "SKY",
+    "name": "Champion Homes Inc",
+    "weight_pct": 3.67
+   },
+   {
+    "symbol": "HD",
+    "name": "The Home Depot Inc",
+    "weight_pct": 3.56
+   },
+   {
+    "symbol": "IBP",
+    "name": "Installed Building Products Inc",
+    "weight_pct": 3.48
+   },
+   {
+    "symbol": "SSD",
+    "name": "Simpson Manufacturing Co Inc",
+    "weight_pct": 3.47
+   }
+  ],
+  "top3_pct": 12.3,
+  "top10_pct": 37.9
+ }
+}

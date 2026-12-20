@@ -1,0 +1,38 @@
+{
+  "id": "semiconductors",
+  "name": "Semiconductors",
+  "geography": "Global",
+  "reference_date": "2026-12-18",
+  "edition": "December 2026",
+  "languages": ["en"],
+  "max_pages": 7,
+  "sales_series": {
+    "kind": "wsts_historical_billings",
+    "page": "https://www.wsts.org/67/Historical-Billings-Report",
+    "note": "WSTS Blue Book, worldwide billings by month and region, 1986 to date; in thousands of US dollars"
+  },
+  "market_index": {"symbol": "^SOX", "name": "PHLX Semiconductor Index"},
+  "broad_index": {"symbol": "^GSPC", "name": "S&P 500"},
+  "etfs": ["SMH", "SOXX"],
+  "fx": {"TWD": "TWD=X", "KRW": "KRW=X", "JPY": "JPY=X", "EUR": "EURUSD=X"},
+  "layers": [
+    {"key": "eda_ip", "name": "Design software and IP", "companies": ["SNPS", "CDNS", "ARM"]},
+    {"key": "equipment", "name": "Equipment", "companies": ["ASML", "AMAT", "LRCX", "KLAC", "8035.T"]},
+    {"key": "wafers", "name": "Silicon wafers", "companies": ["3436.T", "6488.TWO", "WAF.DE"]},
+    {"key": "foundry", "name": "Foundries", "companies": ["TSM", "GFS", "UMC"]},
+    {"key": "fabless", "name": "Chip designers (fabless)", "companies": ["NVDA", "AVGO", "AMD", "QCOM", "MRVL", "2454.TW"]},
+    {"key": "memory", "name": "Memory", "companies": ["MU", "000660.KS"]},
+    {"key": "analog", "name": "Analog and power (own fabs)", "companies": ["TXN", "ADI", "NXPI", "IFX.DE", "STM", "MCHP", "ON"]},
+    {"key": "idm_logic", "name": "Intel (designs and manufactures)", "companies": ["INTC"]},
+    {"key": "osat", "name": "Packaging and test", "companies": ["ASX", "AMKR"]}
+  ],
+  "benchmark": ["NVDA", "TSM", "AVGO", "ASML", "AMD", "MU", "AMAT", "QCOM", "TXN", "INTC"],
+  "names": {
+    "NVDA": "Nvidia", "TSM": "TSMC", "AVGO": "Broadcom", "ASML": "ASML", "AMD": "AMD", "MU": "Micron", "AMAT": "Applied Materials",
+    "QCOM": "Qualcomm", "TXN": "Texas Instruments", "INTC": "Intel", "SNPS": "Synopsys", "CDNS": "Cadence", "ARM": "Arm",
+    "LRCX": "Lam Research", "KLAC": "KLA", "8035.T": "Tokyo Electron", "3436.T": "SUMCO", "6488.TWO": "GlobalWafers", "WAF.DE": "Siltronic",
+    "GFS": "GlobalFoundries", "UMC": "UMC", "MRVL": "Marvell", "2454.TW": "MediaTek", "000660.KS": "SK Hynix", "ADI": "Analog Devices",
+    "NXPI": "NXP", "IFX.DE": "Infineon", "STM": "STMicroelectronics", "MCHP": "Microchip", "ON": "onsemi", "ASX": "ASE", "AMKR": "Amkor",
+    "005930.KS": "Samsung Electronics"
+  }
+}
