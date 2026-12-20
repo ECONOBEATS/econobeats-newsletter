@@ -1,26 +1,26 @@
 {
  "date_long": "luni, 21 decembrie 2026",
  "kicker": "Market Outlook · Luni, 21 decembrie 2026",
- "headline": "Acțiunile au revenit în trei zile. <em>Dobânzile au urcat și ele.</em>",
+ "headline": "Bursa și-a revenit. <em>Dobânzile au crescut din nou.</em>",
  "cards": [
   {
    "title": "Oracle și Micron",
-   "text": "Au raportat peste așteptări. Oracle își păstrează planul de investiții; veniturile Micron au crescut de peste patru ori într-un an."
+   "text": "Rezultate peste așteptări. Oracle nu își reduce investițiile; Micron a scăzut vineri cu {mu_fri_abs}, deși a avut un trimestru record."
   },
   {
    "title": "Băncile centrale",
-   "text": "După Fed, au majorat dobânda BCE, la 2,75%, și Banca Japoniei, la 1,5%. Amândouă, cât se aștepta."
+   "text": "BCE a majorat dobânda la 2,75%, iar Banca Japoniei la 1,5%, cum se aștepta."
   },
   {
    "title": "Săptămâna de Crăciun",
-   "text": "Miercuri: inflația PCE de bază; se așteaptă 3,3%, ca în octombrie. Joi bursa SUA închide devreme, vineri e închisă."
+   "text": "Miercuri apare inflația din SUA fără alimente și energie, estimată la 3,3%, ca în octombrie. Joi, bursa se închide mai devreme."
   }
  ],
  "pulse": {
   "title": "De la minimul de marți, S&amp;P 500 a urcat cu {spx_from_low_abs}. E cu {spx_dd_abs} sub maximul din octombrie.",
   "explain": [
-   "Marți, indicele a ajuns la {spx_low_dd_abs} sub maxim, sub minimul din noiembrie. Prețurile producătorilor, fără alimente și energie, crescuseră dublu față de estimări și au întărit teama de majorări ale Fed.",
-   "Au urmat cele mai bune trei zile din aprilie 2025. Joi, cumpărătorii s-au întors la producătorii de cipuri, iar S&amp;P 500 a urcat cu {spx_thu_abs}. Revenirea a corectat o vânzare exagerată; randamentul la 10 ani a urcat însă la {ust10}."
+   "Marți, indicele a coborât sub minimul din noiembrie, la {spx_low_dd_abs} sub maxim, după ce prețurile de producție fără alimente și energie au crescut dublu față de estimări: investitorii se tem de noi majorări ale Fed.",
+   "Au urmat cele mai bune trei zile din aprilie 2025 încoace; joi, S&amp;P 500 a urcat cu {spx_thu_abs}. Nu credem că temerile au trecut: au urcat acțiunile care scăzuseră cel mai mult, iar dobânzile, una dintre cauzele scăderii, au crescut și ele. Randamentul titlurilor americane pe 10 ani a ajuns la {ust10}."
   ]
  },
  "chart": {
@@ -30,33 +30,33 @@
   "caption": "Sursa: Yahoo Finance."
  },
  "theme": {
-  "question": "Ține revenirea dacă dobânzile mai urcă?",
+  "question": "Rezistă revenirea dacă dobânzile mai cresc?",
   "context": [
-   "Construcția AI are nevoie de bani din piață.",
-   "Într-un trimestru, Oracle a cheltuit cu 24,4 miliarde de dolari mai mult decât a încasat; a strâns 20 de miliarde din acțiuni noi și obligațiuni. Când dobânzile urcă, acești bani costă mai mult."
+   "Centrele de date AI se construiesc cu bani atrași din piață.",
+   "Într-un trimestru, Oracle a cheltuit cu 24,4 miliarde de dolari mai mult decât a încasat și a atras 20 de miliarde prin emisiuni de acțiuni și obligațiuni. Cu cât dobânzile cresc, cu atât banii aceștia costă mai mult."
   ],
   "sides_label": "Bulls vs Bears",
   "sides": [
    {
     "side": "bull",
-    "lead": "Optimiștii: bursa a mai urcat cu dobânzi mari.",
-    "text": "La maximul din octombrie, randamentul la 10 ani era {ust10_record_day}. Oracle spune că are finanțarea asigurată până în 2030 și a urcat cu {orcl_w_abs}. Micron estimează venituri de 68 de miliarde de dolari pentru trimestrul în curs, după 63,6."
+    "lead": "Optimiștii: bursa a crescut și cu dobânzi mai mari.",
+    "text": "În octombrie, când S&amp;P 500 a atins maximul, randamentul pe 10 ani era {ust10_record_day}. Oracle spune că are asigurată finanțarea până în 2030."
    },
    {
     "side": "bear",
-    "lead": "Pesimiștii: banii se scumpesc.",
-    "text": "Piața dă {fed_hike_pct} șanse unei noi majorări a Fed pe 27 ianuarie. Micron a pierdut vineri {mu_fri_abs}, după rezultate record: veștile bune nu mai ajung."
+    "lead": "Pesimiștii: împrumuturile se scumpesc.",
+    "text": "Piața estimează la {fed_hike_pct} probabilitatea ca Fed să majoreze din nou dobânda pe 27 ianuarie."
    }
   ],
   "means_label": "Ce înseamnă",
   "means": [
    [
     "Pentru piețe.",
-    "Testul e cifra de miercuri: Fed vede această inflație la 2,7% abia în 2027. Peste așteptări, ar putea readuce randamentul la 10 ani peste 5%. Ne înșelăm dacă inflația iese peste așteptări, iar acțiunile AI tot urcă."
+    "Miercuri aflăm dacă inflația a rămas la 3,3%. O cifră mai mare ar face mai probabilă o nouă majorare a Fed, iar randamentul pe 10 ani ar putea trece din nou de 5%. Atunci ne așteptăm ca acțiunile AI să scadă; ne înșelăm dacă urcă în continuare."
    ],
    [
     "Pentru investitor.",
-    "Revenirea n-a fost a tuturor: indicele în care fiecare companie cântărește la fel a urcat cu {rsp_w_abs}, S&amp;P 500 cu {spx_week_abs}, fondul de tehnologie cu {xlk_w_abs}. Sănătatea și materialele au scăzut."
+    "S&amp;P 500 a urcat cu {spx_week_abs}, dar indicele în care toate companiile au aceeași pondere, cu doar {rsp_w_abs}: creșterea a venit de la câteva companii mari, nu de la toată bursa."
    ]
   ]
  },
@@ -83,7 +83,7 @@
    }
   },
   "caption": "Sursa: EconoBeats.",
-  "lead": "Teama a ieșit din opțiuni, nu și din prețuri.",
-  "text": "VIX a coborât la {si_vix}, dar numai {si_sectors_up} din 11 sectoare sunt peste media pe 50 de zile. În {si_op_narrowed} din {si_op_cases} de episoade asemănătoare de după 2006, distanța s-a micșorat într-o lună; S&amp;P 500 era mai sus în {si_op_spx_up} dintre ele, cât de obicei. Sondajul AAII de miercuri, dinaintea saltului: {sent_bear1} pesimiști, {sent_bull1} optimiști."
+  "lead": "Panica a trecut, încrederea nu s-a întors.",
+  "text": "Protecția împotriva scăderilor s-a ieftinit: VIX a coborât la {si_vix}. Dar numai {si_sectors_up} din 11 sectoare sunt peste media pe 50 de zile. Din 2006, o situație asemănătoare a apărut de {si_op_cases} de ori; după o lună, S&amp;P 500 era mai sus în {si_op_spx_up} cazuri, cam cât de obicei."
  }
 }

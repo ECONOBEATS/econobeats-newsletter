@@ -188,7 +188,14 @@ Condiția publicată în cardul „Săptămâna aceasta”, argumentele și impl
 | „raportul pentru saptamana trecuta ramane acela, acum scoate raport pentru saptamana asta” | ediția din 14 dec. a rămas neatinsă; ediție nouă în `editions/2026-12-21/`, în formatul aprobat (R1–R24) | 9. De la o săptămână la alta | aplicat |
 | „salveaza knowledge ul de realizare a newsletterurilor” | ordinea de lucru și lecțiile primelor două ediții au intrat în `WORKFLOW.md`, pasul 9; esențialul e salvat și în memoria sesiunilor | 8, 9 | aplicat |
 
-Niciun feedback încă despre conținutul ediției din 21 decembrie.
+La prima variantă, 20 dec. 2026, în cuvintele lui: „Interpretarile merita facute mai clare, nu sunt asa bine exprimate iar traducerea in romana e facuta prost”.
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| interpretările trebuie făcute mai clare, nu sunt bine exprimate | fiecare interpretare e acum o propoziție întreagă: ce credem, pe ce ne sprijinim, ce urmează („Nu credem că temerile au trecut: au urcat acțiunile care scăzuseră cel mai mult, iar dobânzile, una dintre cauzele scăderii, au crescut și ele”; „Panica a trecut, încrederea nu s-a întors”; „O cifră mai mare ar face mai probabilă o nouă majorare a Fed […] Atunci ne așteptăm ca acțiunile AI să scadă; ne înșelăm dacă urcă în continuare”; „creșterea a venit de la câteva companii mari, nu de la toată bursa”). Au ieșit fapte ca să încapă (lista în `sources.md`) | 4. Analiza, 5. Redactarea | aplicat, R25; de confirmat |
+| traducerea în română e făcută prost | textul în română a fost rescris de la zero, direct în română; engleza a fost scrisă după el. Lista expresiilor de evitat e în `WORKFLOW.md`, pasul 5 | 5. Redactarea | aplicat, R25; de confirmat |
+
+E a doua oară când spune asta despre un text în română (prima: raportul Celestica, 8 dec. 2026, „traducerea e mecanic făcută”, în `docs/LECTII-PLATFORMA.md` din repo-ul platformei, B5a). Regula exista deja în pasul 5 („cum ar scrie-o un analist român”) și nu a fost de ajuns: de aceea R25 schimbă ordinea de lucru (româna prima), nu doar repetă îndemnul.
 
 ### Cititori
 
@@ -200,6 +207,7 @@ Nu există.
 
 ### Evaluare proprie (nu e feedback extern)
 
+- (După varianta a doua.) Scurtarea de la 527 la 475 de cuvinte a produs stilul telegrafic pe care editorul l-a respins: am tăiat legăturile ca să păstrez faptele. La varianta a doua am făcut invers. Pesimiștii au acum o singură dovadă, optimiștii două; coloana din dreapta are mai mult loc liber decât cea din stânga.
 - Prima variantă a avut 527 de cuvinte (limita: 475) și a cerut cinci runde de tăieri. Criteriul notat la ediția trecută („prima variantă trece fără tăieri”) nu a fost atins; ce a ieșit e în `sources.md`.
 - Cauza revenirii de joi nu e una: pagina spune „cumpărătorii s-au întors la producătorii de cipuri” (formularea CNBC) și numește restul drept judecata noastră („a corectat o vânzare exagerată”). Relatările despre vânzările de cipuri către China și despre Anthropic nu sunt pe pagină, fiind neconfirmate.
 - Scăderea de luni și marți e pusă lângă cifra prețurilor producătorilor, apărută marți dimineață; luni indicele scăzuse deja. Pagina nu spune „din cauza”, dar cititorul va lega cele două.
@@ -213,5 +221,5 @@ Nu există.
 
 ### De comparat după 25 decembrie
 
-„Testul e cifra de miercuri […] Peste așteptări, ar putea readuce randamentul la 10 ani peste 5%. Ne înșelăm dacă inflația iese peste așteptări, iar acțiunile AI tot urcă.” De notat aici: cifra PCE fără alimente și energie față de 3,3%, randamentul la 10 ani după ea, ce au făcut acțiunile AI; și dacă distanța dintre opțiuni și prețuri s-a micșorat.
+„Miercuri aflăm dacă inflația a rămas la 3,3%. O cifră mai mare ar face mai probabilă o nouă majorare a Fed, iar randamentul pe 10 ani ar putea trece din nou de 5%. Atunci ne așteptăm ca acțiunile AI să scadă; ne înșelăm dacă urcă în continuare.” De notat aici: cifra PCE fără alimente și energie față de 3,3%, randamentul la 10 ani după ea, ce au făcut acțiunile AI; și dacă distanța dintre opțiuni și prețuri s-a micșorat.
 

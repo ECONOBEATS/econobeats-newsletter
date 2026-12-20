@@ -2,6 +2,17 @@
 
 Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la ediția următoare, dacă a funcționat.
 
+## 2026-12-20 (ediția din 21 decembrie 2026, varianta a doua)
+
+### R25. Româna se scrie prima; interpretările, ca propoziții întregi
+- **Motiv:** feedbackul editorului (Robert, 20 dec. 2026): „Interpretările merită făcute mai clare, nu sunt așa bine exprimate, iar traducerea în română e făcută prost”. A doua oară când un text în română îi sună a traducere (prima: raportul Celestica, 8 dec.).
+- **Cauza:** engleza și româna au fost scrise în paralel, propoziție cu propoziție, apoi scurtate de la 527 la 475 de cuvinte tăind legăturile dintre fapte. Au rămas formule („Revenirea a corectat o vânzare exagerată”, „Teama a ieșit din opțiuni, nu și din prețuri”, „veștile bune nu mai ajung”) și calchieri („Au raportat peste așteptări”, „Piața dă 84% șanse”).
+- **Schimbare:** `WORKFLOW.md`, pasul 5: româna se scrie prima, direct în română, și se citește cu voce tare; lista expresiilor de evitat, cu varianta bună; o interpretare are trei părți (ce credem, pe ce ne sprijinim, ce urmează) și se scrie întreagă; la lipsă de loc iese un fapt, nu legătura. Ediția din 21 dec. a fost rescrisă așa (română 472 de cuvinte, engleză 445).
+- **Ce a ieșit de pe pagină ca să încapă:** estimarea Micron, Oracle +24%, proiecția Fed pentru 2027, fondul de tehnologie +7,8%, cifrele AAII, „în 21 din 23 de episoade”; lista completă în `editions/2026-12-21/sources.md`.
+- **Criteriu de reușită:** editorul nu mai spune că româna sună a traducere; poate repeta, după o singură citire, ce credem noi despre săptămână și ce ne-ar contrazice.
+- **Verificare la ediția următoare:** de făcut.
+- **Neconfirmat:** dacă faptele scoase îi lipsesc; dacă „Nu credem că…” e tonul pe care îl vrea pentru interpretări.
+
 ## 2026-12-19 (ediția din 21 decembrie 2026)
 
 ### Pasul 9 din `WORKFLOW.md`: de la o săptămână la alta
