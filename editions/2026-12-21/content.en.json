@@ -33,26 +33,26 @@
   "question": "Was Tuesday the low?",
   "context": [
    "The saying goes that the biggest rallies happen in falling markets.",
-   "Since 1950 the S&amp;P 500 has risen this much in three days {rs_n} other times, almost always after a fall of more than 10%."
+   "Since 1950 the S&amp;P 500 has risen this much in three days {rs_n} other times, {rs_after_fall} of them after a fall of more than 10%."
   ],
   "sides_label": "Bulls vs Bears",
   "sides": [
    {
     "side": "bull",
     "lead": "Bulls: that was usually the low.",
-    "text": "In {rs_held3} of the {rs_n} cases the index did not close below its low in the following three months. Six months later it was higher in {rs_up6} of them."
+    "text": "In {rs_held3} of the {rs_n} cases the index did not close below its low in the following three months. Six months later it was higher in {rs_up6} of them. The last time, in April 2025, the low held, and six months later the index was up {rs_last_up6_abs}."
    },
    {
     "side": "bear",
     "lead": "Bears: the cause of the fall is still here.",
-    "text": "In the 2008–2009 crisis, three such rallies were followed by new lows. The market puts the probability of another Fed rate rise on 27 January at {fed_hike_pct}."
+    "text": "Higher rates make companies' borrowing dearer and bonds more attractive than stocks. The market puts the probability of another Fed rate rise on 27 January at {fed_hike_pct}. In the 2008–2009 crisis, three such rallies were followed by new lows."
    }
   ],
   "means_label": "What it means",
   "means": [
    [
     "For markets.",
-    "We think Tuesday's low will hold: when the fall was under 20%, as now, it held in {rs_shallow_held3} cases out of {rs_shallow_n}. The risk is Wednesday's inflation: a figure above forecasts would push rates up. We are wrong if the S&amp;P 500 closes below {spx_low_level} within three months."
+    "We think Tuesday's low will hold, for two reasons. The fall was under 20%, and in such cases the low held {rs_shallow_held3} times out of {rs_shallow_n}. And the fear about money for AI got an answer from Oracle. The risk is Wednesday's inflation: a figure above forecasts would push rates up. We are wrong if the S&amp;P 500 closes below {spx_low_level} within three months."
    ],
    [
     "For investors.",

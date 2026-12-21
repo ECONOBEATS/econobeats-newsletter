@@ -116,6 +116,15 @@ După feedbackul editorului („Ce informatie spui diferit de ultimul rsport? As
 
 **Adăugat după răspunsul editorului din 21 dec.** („pastreaza tema, poti pune si explicatie scurta ca de ce se creste dobanda daca cresc asteptarile de inflatie”): în primul paragraf din „Market Pulse”, „Fed combate inflația scumpind creditul, ca să reducă cheltuielile, așa că investitorii se așteaptă la o nouă majorare a dobânzii”. E explicația obișnuită a mecanismului (mandatul Fed de stabilitate a prețurilor; dobânda de politică monetară ca instrument), nu un fapt al săptămânii; nu are rând de verificare. Ca să încapă: „dintre care de 27 de ori” a devenit „aproape mereu”, iar „Petrolul Brent” a devenit „Petrolul”.
 
+**Adăugat în cardul temei, 21 dec.** (editorul: „la a fost minimul marti mai ai loc de text”; coloana din dreapta avea 38 mm liberi):
+
+| Fapt adăugat | Valoare | Sursă | Verificat |
+|---|---|---|---|
+| „…dintre care de 27 de ori după o scădere de peste 10%” | revine cifra exactă în locul lui „aproape mereu” | `data/rally_study.json` | da |
+| „Ultima dată, în aprilie 2025, minimul a rezistat, iar după șase luni indicele urcase cu 23%” | episodul din 9 apr. 2025 (+7,54% în trei ședințe; minimul din 8 apr., la 18,9% sub maxim): neatins în 63, 126 și 252 de ședințe; +23,42% după 126 de ședințe | `data/rally_study.json` (`episodes`) | da, calcul propriu |
+| „Dobânzile mai mari scumpesc creditele companiilor și fac obligațiunile mai atractive decât acțiunile” | explicația obișnuită a mecanismului (R27), nu un fapt al săptămânii | | fără rând de verificare |
+| „Și teama legată de banii pentru AI a primit un răspuns de la Oracle” | al doilea motiv al poziției noastre; aceeași judecată ca în „Market Pulse” („Credem că a contat Oracle”), sprijinită pe comunicatul Oracle | rândurile Oracle | interpretare; se sprijină pe ce spune compania despre ea însăși |
+
 **Ce a ieșit de pe pagină față de varianta a doua:** randamentul din ziua recordului (5,3%), cifrele Oracle (24,4 mld. $ cheltuite peste încasări), scăderea Micron de vineri, „joi, bursa se închide mai devreme”, statistica din 2006 de sub indicele de sentiment (23 de episoade), S&P 500 față de indicele cu ponderi egale pe săptămână (3,3% față de 1,5%), „cele mai bune trei zile din aprilie 2025”, minimul la 11,8% sub maxim, „joi +3,2%”.
 
 **Ce e la fel ca în ediția din 14 dec. și ce e nou** (răspunsul la întrebarea editorului): la fel au rămas forma paginii, Fed și inflația ca fundal, Oracle ca personaj, ideea că S&P 500 e dus de câteva companii. Noi sunt: cauza scăderii și cauza creșterii spuse separat; tema (minimul, cu numărătoarea din 1950); poziția noastră cu un prag verificabil (6.893); petrolul (lăsat pe dinafară două săptămâni la rând); comparația de la maximul din octombrie (Nvidia −41%, indicele cu ponderi egale +1,3%).
@@ -124,7 +133,7 @@ După feedbackul editorului („Ce informatie spui diferit de ultimul rsport? As
 
 ## Ce s-a publicat, cuvânt cu cuvânt
 
-De comparat cu ce se întâmplă, fără a modifica textul (`WORKFLOW.md`, pasul 8). Varianta a treia, cu explicația despre dobândă și inflație, trimisă editorului pe 21 dec. 2026. Variantele dinainte sunt în istoricul git (`5d0043d`, `31daccb`, `57f7304`).
+De comparat cu ce se întâmplă, fără a modifica textul (`WORKFLOW.md`, pasul 8). Varianta a treia, cu explicația despre dobândă și inflație și cu cardul temei completat, trimisă editorului pe 21 dec. 2026. Variantele dinainte sunt în istoricul git (`5d0043d`, `31daccb`, `57f7304`, `fb485f3`).
 
 ### Română
 
@@ -143,12 +152,12 @@ De comparat cu ce se întâmplă, fără a modifica textul (`WORKFLOW.md`, pasul
 
 **A fost marți minimul?**
 
-- **Se spune că cele mai mari creșteri apar în piețele care scad.** Din 1950, S&P 500 a mai urcat atât de mult în trei zile de 29 de ori, aproape mereu după o scădere de peste 10%.
+- **Se spune că cele mai mari creșteri apar în piețele care scad.** Din 1950, S&P 500 a mai urcat atât de mult în trei zile de 29 de ori, dintre care de 27 de ori după o scădere de peste 10%.
 
-- **Bulls vs Bears. Optimiștii: de obicei, acolo a fost minimul.** În 20 din 29 de cazuri, indicele nu a mai coborât sub minim în următoarele trei luni. După șase luni era mai sus în 23 dintre ele.
-- **Bulls vs Bears. Pesimiștii: cauza scăderii nu a dispărut.** În criza din 2008–2009, trei asemenea creșteri au fost urmate de minime noi. Piața estimează la 84% probabilitatea unei noi majorări a Fed pe 27 ianuarie.
+- **Bulls vs Bears. Optimiștii: de obicei, acolo a fost minimul.** În 20 din 29 de cazuri, indicele nu a mai coborât sub minim în următoarele trei luni. După șase luni era mai sus în 23 dintre ele. Ultima dată, în aprilie 2025, minimul a rezistat, iar după șase luni indicele urcase cu 23%.
+- **Bulls vs Bears. Pesimiștii: cauza scăderii nu a dispărut.** Dobânzile mai mari scumpesc creditele companiilor și fac obligațiunile mai atractive decât acțiunile. Piața estimează la 84% probabilitatea unei noi majorări a Fed pe 27 ianuarie. În criza din 2008–2009, trei asemenea creșteri au fost urmate de minime noi.
 
-- **Ce înseamnă. Pentru piețe.** Credem că minimul de marți rezistă: când scăderea a fost sub 20%, ca acum, a rezistat în 8 cazuri din 9. Riscul e inflația de miercuri: o cifră peste estimări ar ridica dobânzile. Ne înșelăm dacă S&P 500 închide sub 6.893 în următoarele trei luni.
+- **Ce înseamnă. Pentru piețe.** Credem că minimul de marți rezistă, din două motive. Scăderea a fost sub 20%, iar în astfel de cazuri minimul a rezistat de 8 ori din 9. Și teama legată de banii pentru AI a primit un răspuns de la Oracle. Riscul e inflația de miercuri: o cifră peste estimări ar ridica dobânzile. Ne înșelăm dacă S&P 500 închide sub 6.893 în următoarele trei luni.
 - **Ce înseamnă. Pentru investitor.** Scăderea din toamnă a fost a acțiunilor AI, nu a întregii burse. De la maximul din octombrie, Nvidia a pierdut 41%, iar indicele în care toate companiile au aceeași pondere a câștigat 1,3%.
 
 ### Engleză
@@ -168,10 +177,10 @@ De comparat cu ce se întâmplă, fără a modifica textul (`WORKFLOW.md`, pasul
 
 **Was Tuesday the low?**
 
-- **The saying goes that the biggest rallies happen in falling markets.** Since 1950 the S&P 500 has risen this much in three days 29 other times, almost always after a fall of more than 10%.
+- **The saying goes that the biggest rallies happen in falling markets.** Since 1950 the S&P 500 has risen this much in three days 29 other times, 27 of them after a fall of more than 10%.
 
-- **Bulls vs Bears. Bulls: that was usually the low.** In 20 of the 29 cases the index did not close below its low in the following three months. Six months later it was higher in 23 of them.
-- **Bulls vs Bears. Bears: the cause of the fall is still here.** In the 2008–2009 crisis, three such rallies were followed by new lows. The market puts the probability of another Fed rate rise on 27 January at 84%.
+- **Bulls vs Bears. Bulls: that was usually the low.** In 20 of the 29 cases the index did not close below its low in the following three months. Six months later it was higher in 23 of them. The last time, in April 2025, the low held, and six months later the index was up 23%.
+- **Bulls vs Bears. Bears: the cause of the fall is still here.** Higher rates make companies' borrowing dearer and bonds more attractive than stocks. The market puts the probability of another Fed rate rise on 27 January at 84%. In the 2008–2009 crisis, three such rallies were followed by new lows.
 
-- **What it means. For markets.** We think Tuesday's low will hold: when the fall was under 20%, as now, it held in 8 cases out of 9. The risk is Wednesday's inflation: a figure above forecasts would push rates up. We are wrong if the S&P 500 closes below 6,893 within three months.
+- **What it means. For markets.** We think Tuesday's low will hold, for two reasons. The fall was under 20%, and in such cases the low held 8 times out of 9. And the fear about money for AI got an answer from Oracle. The risk is Wednesday's inflation: a figure above forecasts would push rates up. We are wrong if the S&P 500 closes below 6,893 within three months.
 - **What it means. For investors.** This autumn's fall belonged to AI stocks, not to the whole market. Since the October high, Nvidia has lost 41%, while the index in which every company has the same weight has gained 1.3%.

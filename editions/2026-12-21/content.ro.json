@@ -33,26 +33,26 @@
   "question": "A fost marți minimul?",
   "context": [
    "Se spune că cele mai mari creșteri apar în piețele care scad.",
-   "Din 1950, S&amp;P 500 a mai urcat atât de mult în trei zile de {rs_n} de ori, aproape mereu după o scădere de peste 10%."
+   "Din 1950, S&amp;P 500 a mai urcat atât de mult în trei zile de {rs_n} de ori, dintre care de {rs_after_fall} de ori după o scădere de peste 10%."
   ],
   "sides_label": "Bulls vs Bears",
   "sides": [
    {
     "side": "bull",
     "lead": "Optimiștii: de obicei, acolo a fost minimul.",
-    "text": "În {rs_held3} din {rs_n} de cazuri, indicele nu a mai coborât sub minim în următoarele trei luni. După șase luni era mai sus în {rs_up6} dintre ele."
+    "text": "În {rs_held3} din {rs_n} de cazuri, indicele nu a mai coborât sub minim în următoarele trei luni. După șase luni era mai sus în {rs_up6} dintre ele. Ultima dată, în aprilie 2025, minimul a rezistat, iar după șase luni indicele urcase cu {rs_last_up6_abs}."
    },
    {
     "side": "bear",
     "lead": "Pesimiștii: cauza scăderii nu a dispărut.",
-    "text": "În criza din 2008–2009, trei asemenea creșteri au fost urmate de minime noi. Piața estimează la {fed_hike_pct} probabilitatea unei noi majorări a Fed pe 27 ianuarie."
+    "text": "Dobânzile mai mari scumpesc creditele companiilor și fac obligațiunile mai atractive decât acțiunile. Piața estimează la {fed_hike_pct} probabilitatea unei noi majorări a Fed pe 27 ianuarie. În criza din 2008–2009, trei asemenea creșteri au fost urmate de minime noi."
    }
   ],
   "means_label": "Ce înseamnă",
   "means": [
    [
     "Pentru piețe.",
-    "Credem că minimul de marți rezistă: când scăderea a fost sub 20%, ca acum, a rezistat în {rs_shallow_held3} cazuri din {rs_shallow_n}. Riscul e inflația de miercuri: o cifră peste estimări ar ridica dobânzile. Ne înșelăm dacă S&amp;P 500 închide sub {spx_low_level} în următoarele trei luni."
+    "Credem că minimul de marți rezistă, din două motive. Scăderea a fost sub 20%, iar în astfel de cazuri minimul a rezistat de {rs_shallow_held3} ori din {rs_shallow_n}. Și teama legată de banii pentru AI a primit un răspuns de la Oracle. Riscul e inflația de miercuri: o cifră peste estimări ar ridica dobânzile. Ne înșelăm dacă S&amp;P 500 închide sub {spx_low_level} în următoarele trei luni."
    ],
    [
     "Pentru investitor.",

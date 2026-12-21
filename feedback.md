@@ -210,6 +210,12 @@ La varianta a treia, 21 dec. 2026, în cuvintele lui: „pastreaza tema, poti pu
 | păstrează tema | tema „A fost marți minimul?” rămâne; felul de temă din R26 e confirmat pentru această ediție | 2. Alegerea temelor | confirmat |
 | o explicație scurtă: de ce crește dobânda când cresc așteptările de inflație | o propoziție în primul paragraf din „Market Pulse”: „Fed combate inflația scumpind creditul, ca să reducă cheltuielile, așa că investitorii se așteaptă la o nouă majorare a dobânzii” | 5. Redactarea | aplicat, R27; de confirmat |
 
+Tot pe 21 dec. 2026, după explicația despre dobândă: „la a fost minimul marti mai ai loc de text”.
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| în cardul temei mai e loc de text | cardul din dreapta avea 38 mm liberi; a primit un exemplu recent (aprilie 2025), explicația „de ce contează dobânzile pentru acțiuni” la pesimiști și al doilea motiv al poziției noastre. Limita de cuvinte a urcat de la 475 la 540 | 5. Redactarea, 7. Producția | aplicat, R28; de confirmat |
+
 E a doua oară când spune asta despre un text în română (prima: raportul Celestica, 8 dec. 2026, „traducerea e mecanic făcută”, în `docs/LECTII-PLATFORMA.md` din repo-ul platformei, B5a). Regula exista deja în pasul 5 („cum ar scrie-o un analist român”) și nu a fost de ajuns: de aceea R25 schimbă ordinea de lucru (româna prima), nu doar repetă îndemnul.
 
 ### Cititori

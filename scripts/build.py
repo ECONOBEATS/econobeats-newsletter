@@ -136,6 +136,9 @@ def figures(numbers, lang, series=()):
         f["rs_shallow_n"] = str(rs["fall_shallower_than_20pct"]["episodes"])
         f["rs_shallow_held3"] = str(rs["fall_shallower_than_20pct"]["low_held_3_months"])
         f["rs_crisis_broken"] = str(rs["crisis_2008_2009"]["low_broken"])
+        past = [e for e in rs["episodes"] if e["after_126_pct"] is not None]
+        if past:                                          # the most recent earlier rally, six months on
+            f["rs_last_up6_abs"] = fmt(abs(past[-1]["after_126_pct"]), 0, lang) + "%"
         for sym, v in rs["leaders"]["assets"].items():    # {nvda_from_low_abs}, {rsp_since_record_abs}
             k = sym.lower().lstrip("^")
             for name, key, dec in (("from_low", "from_week_low_pct", 0), ("since_record", "since_spx_record_pct", 0)):

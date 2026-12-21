@@ -2,6 +2,15 @@
 
 Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la ediția următoare, dacă a funcționat.
 
+## 2026-12-21 (ediția din 21 decembrie 2026, cardul temei completat)
+
+### R28. Locul liber dintr-o coloană se umple cu conținut; limita de cuvinte urcă la 540
+- **Motiv:** Robert, 21 dec. 2026: „la «a fost minimul marți» mai ai loc de text”. Coloana din dreapta avea 38 mm liberi, pentru că limita de 475 de cuvinte oprea textul înaintea paginii.
+- **Schimbare:** `scripts/render.mjs`: `MAX_WORDS` 475 → 540. `WORKFLOW.md`, pasul 5 și lista de verificare: peste circa 15 mm liberi într-o coloană se adaugă conținut legat de temă. `scripts/build.py`: `{rs_last_up6_abs}`. Ediția din 21 dec.: română 527 de cuvinte, engleză sub 520; locul liber: 7 mm în stânga, 9–14 mm în dreapta.
+- **Criteriu de reușită:** editorul nu mai vede loc gol în carduri și nu spune că pagina are prea mult text (corectura din 13 dec., R7).
+- **Verificare la ediția următoare:** de făcut.
+- **Neconfirmat:** dacă 540 de cuvinte nu sunt prea multe; limita coborâse la 400 tocmai la cererea lui.
+
 ## 2026-12-21 (ediția din 21 decembrie 2026, după răspunsul editorului)
 
 ### R27. Mecanismul din spatele cauzei, într-o propoziție
