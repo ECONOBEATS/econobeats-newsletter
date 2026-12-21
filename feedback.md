@@ -195,6 +195,14 @@ La prima variantă, 20 dec. 2026, în cuvintele lui: „Interpretarile merita fa
 | interpretările trebuie făcute mai clare, nu sunt bine exprimate | fiecare interpretare e acum o propoziție întreagă: ce credem, pe ce ne sprijinim, ce urmează („Nu credem că temerile au trecut: au urcat acțiunile care scăzuseră cel mai mult, iar dobânzile, una dintre cauzele scăderii, au crescut și ele”; „Panica a trecut, încrederea nu s-a întors”; „O cifră mai mare ar face mai probabilă o nouă majorare a Fed […] Atunci ne așteptăm ca acțiunile AI să scadă; ne înșelăm dacă urcă în continuare”; „creșterea a venit de la câteva companii mari, nu de la toată bursa”). Au ieșit fapte ca să încapă (lista în `sources.md`) | 4. Analiza, 5. Redactarea | aplicat, R25; de confirmat |
 | traducerea în română e făcută prost | textul în română a fost rescris de la zero, direct în română; engleza a fost scrisă după el. Lista expresiilor de evitat e în `WORKFLOW.md`, pasul 5 | 5. Redactarea | aplicat, R25; de confirmat |
 
+La varianta a doua, 21 dec. 2026, în cuvintele lui: „Ce informatie spui diferit de ultimul rsport? As vrea sa raspundem mai clar la de ce a scazut/crescut sp500 si sa abordam si teme mai interesnate sau ipotrze controversate”.
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| ce informație e diferită față de ultimul raport | răspunsul cinstit: faptele erau noi, teza era aceeași (banii pentru AI și dobânzile). Tema a fost schimbată; lista „la fel / nou” e în `sources.md` | 2. Alegerea temelor | aplicat, R26; de confirmat |
+| să răspundem mai clar la de ce a scăzut / a crescut S&P 500 | fiecare paragraf din „Market Pulse” începe cu cauza („A scăzut din cauza dobânzilor.” / „A crescut datorită acțiunilor AI.”); titlul mare spune același lucru | 4. Analiza, 5. Redactarea | aplicat, R26; de confirmat |
+| teme mai interesante sau ipoteze controversate | tema: „A fost marți minimul?”, cu numărătoarea din 1950 (29 de creșteri la fel de mari) și cu poziția noastră („Credem că minimul de marți rezistă”), contrazisă dacă S&P 500 închide sub 6.893 în trei luni. Trei teme nefolosite, propuse la sfârșitul `sources.md` | 2. Alegerea temelor, 4. Analiza | aplicat, R26; de confirmat dacă asta înțelege prin „controversat” |
+
 E a doua oară când spune asta despre un text în română (prima: raportul Celestica, 8 dec. 2026, „traducerea e mecanic făcută”, în `docs/LECTII-PLATFORMA.md` din repo-ul platformei, B5a). Regula exista deja în pasul 5 („cum ar scrie-o un analist român”) și nu a fost de ajuns: de aceea R25 schimbă ordinea de lucru (româna prima), nu doar repetă îndemnul.
 
 ### Cititori
@@ -221,5 +229,5 @@ Nu există.
 
 ### De comparat după 25 decembrie
 
-„Miercuri aflăm dacă inflația a rămas la 3,3%. O cifră mai mare ar face mai probabilă o nouă majorare a Fed, iar randamentul pe 10 ani ar putea trece din nou de 5%. Atunci ne așteptăm ca acțiunile AI să scadă; ne înșelăm dacă urcă în continuare.” De notat aici: cifra PCE fără alimente și energie față de 3,3%, randamentul la 10 ani după ea, ce au făcut acțiunile AI; și dacă distanța dintre opțiuni și prețuri s-a micșorat.
+„Credem că minimul de marți rezistă: când scăderea a fost sub 20%, ca acum, a rezistat în 8 cazuri din 9. Riscul e inflația de miercuri: o cifră peste estimări ar ridica dobânzile. Ne înșelăm dacă S&P 500 închide sub 6.893 în următoarele trei luni.” De urmărit până în jurul datei de 23 martie 2027 (63 de ședințe), nu doar după 25 decembrie; de notat și cifra inflației de miercuri și ce a făcut randamentul pe 10 ani.
 

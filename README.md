@@ -34,6 +34,7 @@ python3 scripts/sentiment_data.py
 
 ```bash
 python3 scripts/sentiment_index.py editions/2026-12-21
+python3 scripts/rally_study.py editions/2026-12-21        # doar când tema ediției folosește numărătoarea (R26)
 ```
 
 ```bash

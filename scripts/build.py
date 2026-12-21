@@ -5,7 +5,8 @@
     python3 scripts/build.py editions/2026-12-14 ro
 
 Reads   <edition>/content.<lang>.json, <edition>/data/numbers.json, <edition>/data/sentiment.json,
-        <edition>/data/sentiment_index.json (scripts/sentiment_index.py)
+        <edition>/data/sentiment_index.json (scripts/sentiment_index.py) and, when the edition has one,
+        <edition>/data/rally_study.json (scripts/rally_study.py)
 Writes  <edition>/build/market-outlook-<date>-<lang>.html
         <edition>/market-outlook-<date>-<lang>.pdf   (through scripts/render.mjs, Chromium)
 
@@ -124,6 +125,22 @@ def figures(numbers, lang, series=()):
         f["si_sectors_up"] = str(round(i["sector_funds_above_50d_avg_share"] * 11))
     if s:
         f["sent_bull1"], f["sent_bear1"] = (fmt(s[k], 1, lang) + "%" for k in ("bull", "bear"))
+    if "BZ=F" in a:
+        f["brent_w_abs0"] = fmt(abs(a["BZ=F"]["week_pct"]), 0, lang) + "%"
+    if facts.get("spx_week_low"):
+        f["spx_low_level"] = fmt(facts["spx_week_low"]["level"], 0, lang)
+    rs = numbers.get("rally_study")
+    if rs:                                                # what followed rallies this large (data/rally_study.json)
+        f["rs_n"], f["rs_after_fall"] = str(rs["earlier_episodes"]), str(rs["after_a_fall_of_10pct_or_more"])
+        f["rs_held3"], f["rs_up6"] = str(rs["low_held_3_months"]), str(rs["higher_after_6_months"])
+        f["rs_shallow_n"] = str(rs["fall_shallower_than_20pct"]["episodes"])
+        f["rs_shallow_held3"] = str(rs["fall_shallower_than_20pct"]["low_held_3_months"])
+        f["rs_crisis_broken"] = str(rs["crisis_2008_2009"]["low_broken"])
+        for sym, v in rs["leaders"]["assets"].items():    # {nvda_from_low_abs}, {rsp_since_record_abs}
+            k = sym.lower().lstrip("^")
+            for name, key, dec in (("from_low", "from_week_low_pct", 0), ("since_record", "since_spx_record_pct", 0)):
+                if v[key] is not None:
+                    f["%s_%s_abs" % (k, name)] = fmt(abs(v[key]), 1 if abs(v[key]) < 5 else dec, lang) + "%"
     return f
 
 
@@ -362,6 +379,8 @@ def build(edition_dir, lang):
     numbers["sentiment"] = json.load(open(sent_path)) if os.path.exists(sent_path) else None
     si_path = os.path.join(edition_dir, "data", "sentiment_index.json")
     numbers["sentiment_index"] = json.load(open(si_path)) if os.path.exists(si_path) else None
+    rs_path = os.path.join(edition_dir, "data", "rally_study.json")
+    numbers["rally_study"] = json.load(open(rs_path)) if os.path.exists(rs_path) else None
     raw = json.load(open(os.path.join(edition_dir, f"content.{lang}.json")))
     c = fill(raw, figures(numbers, lang, index_series(edition_dir, numbers, raw["chart"].get("months", 6))))
     env = Environment(loader=FileSystemLoader(os.path.join(ROOT, "template")), autoescape=False,

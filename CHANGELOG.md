@@ -2,6 +2,17 @@
 
 Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la ediția următoare, dacă a funcționat.
 
+## 2026-12-21 (ediția din 21 decembrie 2026, varianta a treia)
+
+### R26. Cauza mișcării, spusă direct; tema, o ipoteză verificată, alta decât săptămâna trecută
+- **Motiv:** feedbackul editorului (Robert, 21 dec. 2026): „Ce informație spui diferit de ultimul raport? Aș vrea să răspundem mai clar la de ce a scăzut/crescut S&P 500 și să abordăm și teme mai interesante sau ipoteze controversate”.
+- **Cauza:** două ediții la rând au avut aceeași teză (banii pentru centrele de date AI, dobânzile); explicația mișcării începea cu fapte, iar cauza trebuia dedusă.
+- **Schimbare:** `WORKFLOW.md`: pasul 5 (paragrafele din „Market Pulse” încep cu cauza) și secțiunea nouă „Tema săptămânii” (teza se compară cu cea de săptămâna trecută; tema pornește de la o idee contestată, verificată cu o numărătoare proprie; luăm poziție, cu un prag care ne contrazice). `scripts/rally_study.py` (nou): ce a urmat după creșterile pe trei ședințe cel puțin cât cea a săptămânii, din 1950, și cine a dus creșterea; `data/history/gspc.csv` (nou). `scripts/build.py`: cifrele `{rs_*}`, `{nvda_from_low_abs}`, `{rsp_since_record_abs}`, `{spx_low_level}`, `{brent_w_abs0}`.
+- **Ediția din 21 dec.:** titlu „Dobânzile au tras bursa în jos. Acțiunile AI au ridicat-o.”; tema „A fost marți minimul?”; română 473 de cuvinte, engleză sub 475.
+- **Criteriu de reușită:** editorul poate spune, după o citire, de ce a scăzut și de ce a crescut indicele și care e poziția noastră; nu mai întreabă ce e diferit față de săptămâna trecută.
+- **Verificare la ediția următoare:** de făcut.
+- **Neconfirmat:** dacă „ipoteză controversată” înseamnă pentru editor o numărătoare ca aceasta sau o teză mai tăioasă; dacă vrea poziții atât de explicite („Credem că minimul rezistă”).
+
 ## 2026-12-20 (ediția din 21 decembrie 2026, varianta a doua)
 
 ### R25. Româna se scrie prima; interpretările, ca propoziții întregi

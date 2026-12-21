@@ -1,26 +1,26 @@
 {
  "date_long": "Monday, 21 December 2026",
  "kicker": "Market Outlook · Monday, 21 December 2026",
- "headline": "Stocks bounced back. <em>Rates rose again.</em>",
+ "headline": "Rates pulled stocks down. <em>AI stocks lifted them.</em>",
  "cards": [
   {
    "title": "Oracle and Micron",
-   "text": "Both beat expectations. Oracle is not cutting investment; Micron fell {mu_fri_abs} on Friday despite a record quarter."
+   "text": "Both beat expectations. Oracle raised $20 billion and says the funding for its data centres is secured through 2030."
   },
   {
-   "title": "Central banks",
-   "text": "The ECB raised its rate to 2.75% and the Bank of Japan to 1.5%, as expected."
+   "title": "Rates and oil",
+   "text": "The ECB raised its rate to 2.75% and the Bank of Japan to 1.5%. Brent oil rose {brent_w_abs0}, to ${brent_close} a barrel."
   },
   {
    "title": "Christmas week",
-   "text": "Wednesday: US inflation excluding food and energy, forecast at 3.3%, as in October. Thursday: the market closes early."
+   "text": "Wednesday: US inflation excluding food and energy, forecast at 3.3%, as in October."
   }
  ],
  "pulse": {
   "title": "From Tuesday's low, the S&amp;P 500 has risen {spx_from_low_abs}. It is {spx_dd_abs} below its October high.",
   "explain": [
-   "On Tuesday the index fell below its November low, to {spx_low_dd_abs} under the high, after producer prices excluding food and energy rose twice as fast as forecast: investors fear more Fed rate rises.",
-   "The best three days since April 2025 followed; on Thursday the S&amp;P 500 rose {spx_thu_abs}. We do not think the fears have gone: the stocks that rebounded had fallen most, and rates, one cause of the sell-off, rose too. The 10-year Treasury yield reached {ust10}."
+   "It fell because of interest rates. On Tuesday, producer prices excluding food and energy rose twice as fast as forecast, and investors expect the Fed to raise rates again.",
+   "It rose because of AI stocks. We think Oracle mattered: it showed it has the money for its data centres, and the lack of that money had frightened investors. Since Tuesday, Nvidia has gained {nvda_from_low_abs}, three times as much as the index. The fear about rates remains: the 10-year Treasury yield rose to {ust10}."
   ]
  },
  "chart": {
@@ -30,33 +30,33 @@
   "caption": "Source: Yahoo Finance."
  },
  "theme": {
-  "question": "Can the rebound last if rates keep rising?",
+  "question": "Was Tuesday the low?",
   "context": [
-   "AI data centres are built with money raised in the market.",
-   "In one quarter, Oracle spent $24.4 billion more than it took in and raised $20 billion by issuing shares and bonds. The higher rates go, the more that money costs."
+   "The saying goes that the biggest rallies happen in falling markets.",
+   "Since 1950 the S&amp;P 500 has risen this much in three days {rs_n} other times, {rs_after_fall} of them after a fall of more than 10%."
   ],
   "sides_label": "Bulls vs Bears",
   "sides": [
    {
     "side": "bull",
-    "lead": "Bulls: stocks have risen with higher rates before.",
-    "text": "In October, when the S&amp;P 500 hit its high, the 10-year yield was {ust10_record_day}. Oracle says its funding is secured through 2030."
+    "lead": "Bulls: that was usually the low.",
+    "text": "In {rs_held3} of the {rs_n} cases the index did not close below its low in the following three months. Six months later it was higher in {rs_up6} of them."
    },
    {
     "side": "bear",
-    "lead": "Bears: borrowing is getting dearer.",
-    "text": "The market puts the probability of another Fed rate rise on 27 January at {fed_hike_pct}."
+    "lead": "Bears: the cause of the fall is still here.",
+    "text": "In the 2008–2009 crisis, three such rallies were followed by new lows. The market puts the probability of another Fed rate rise on 27 January at {fed_hike_pct}."
    }
   ],
   "means_label": "What it means",
   "means": [
    [
     "For markets.",
-    "On Wednesday we learn whether inflation stayed at 3.3%. A higher figure would make another Fed rate rise more likely, and the 10-year yield could move back above 5%. In that case we expect AI stocks to fall; we are wrong if they rise."
+    "We think Tuesday's low will hold: when the fall was under 20%, as now, it held in {rs_shallow_held3} cases out of {rs_shallow_n}. The risk is Wednesday's inflation: a figure above forecasts would push rates up. We are wrong if the S&amp;P 500 closes below {spx_low_level} within three months."
    ],
    [
     "For investors.",
-    "The S&amp;P 500 rose {spx_week_abs}, but the index in which every company has the same weight rose only {rsp_w_abs}: the gains came from a few large companies, not from the whole market."
+    "This autumn's fall belonged to AI stocks, not to the whole market. Since the October high, Nvidia has lost {nvda_since_record_abs}, while the index in which every company has the same weight has gained {rsp_since_record_abs}."
    ]
   ]
  },
@@ -84,6 +84,6 @@
   },
   "caption": "Source: EconoBeats.",
   "lead": "The panic has passed; confidence has not returned.",
-  "text": "Protection against falls got cheaper: the VIX dropped to {si_vix}. But only {si_sectors_up} of 11 sectors are above their 50-day average. Since 2006 a similar situation has occurred {si_op_cases} times; a month later the S&amp;P 500 was higher in {si_op_spx_up}, as often as usual."
+  "text": "The VIX, the price of protection against falls, dropped to {si_vix}. But only {si_sectors_up} of 11 sectors are above their 50-day average: investors no longer fear a crash, but they are not buying the whole market."
  }
 }

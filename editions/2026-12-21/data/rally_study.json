@@ -1,0 +1,399 @@
+{
+ "history": {
+  "source": "Yahoo Finance, ^GSPC daily closes",
+  "from": "1950-01-03",
+  "to": "2026-12-18",
+  "sessions": 19364
+ },
+ "definition": {
+  "gain_over_sessions": 3,
+  "threshold_pct": 5.92,
+  "sessions_between_episodes": 21,
+  "low_lookback_sessions": 10
+ },
+ "this_week": {
+  "date": "2026-12-18",
+  "gain_3_sessions_pct": 5.92,
+  "low_date": "2026-12-15",
+  "low_below_high_pct": -11.84,
+  "low_held_63": null,
+  "low_held_126": null,
+  "low_held_252": null,
+  "after_63_pct": null,
+  "after_126_pct": null
+ },
+ "earlier_episodes": 29,
+ "after_a_fall_of_10pct_or_more": 27,
+ "low_held_3_months": 20,
+ "low_held_6_months": 18,
+ "low_held_12_months": 17,
+ "higher_after_3_months": 21,
+ "higher_after_6_months": 23,
+ "fall_shallower_than_20pct": {
+  "episodes": 9,
+  "low_held_3_months": 8
+ },
+ "crisis_2008_2009": {
+  "episodes": 4,
+  "low_broken": 3
+ },
+ "episodes": [
+  {
+   "date": "1962-06-01",
+   "gain_3_sessions_pct": 6.99,
+   "low_date": "1962-05-28",
+   "low_below_high_pct": -23.6,
+   "low_held_63": false,
+   "low_held_126": false,
+   "low_held_252": false,
+   "after_63_pct": -1.18,
+   "after_126_pct": 4.85
+  },
+  {
+   "date": "1970-05-28",
+   "gain_3_sessions_pct": 6.21,
+   "low_date": "1970-05-26",
+   "low_below_high_pct": -36.06,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 8.85,
+   "after_126_pct": 13.63
+  },
+  {
+   "date": "1973-12-10",
+   "gain_3_sessions_pct": 6.28,
+   "low_date": "1973-12-05",
+   "low_below_high_pct": -23.35,
+   "low_held_63": false,
+   "low_held_126": false,
+   "low_held_252": false,
+   "after_63_pct": 1.23,
+   "after_126_pct": -5.79
+  },
+  {
+   "date": "1974-10-09",
+   "gain_3_sessions_pct": 8.79,
+   "low_date": "1974-10-03",
+   "low_below_high_pct": -48.2,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 4.94,
+   "after_126_pct": 23.52
+  },
+  {
+   "date": "1982-08-17",
+   "gain_3_sessions_pct": 6.46,
+   "low_date": "1982-08-12",
+   "low_below_high_pct": -27.11,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 25.67,
+   "after_126_pct": 36.58
+  },
+  {
+   "date": "1982-10-07",
+   "gain_3_sessions_pct": 6.0,
+   "low_date": "1982-09-30",
+   "low_below_high_pct": -14.3,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 12.79,
+   "after_126_pct": 17.83
+  },
+  {
+   "date": "1984-08-03",
+   "gain_3_sessions_pct": 7.76,
+   "low_date": "1984-07-24",
+   "low_below_high_pct": -14.38,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 3.17,
+   "after_126_pct": 10.03
+  },
+  {
+   "date": "1987-10-22",
+   "gain_3_sessions_pct": 10.41,
+   "low_date": "1987-10-19",
+   "low_below_high_pct": -33.24,
+   "low_held_63": false,
+   "low_held_126": false,
+   "low_held_252": false,
+   "after_63_pct": -0.7,
+   "after_126_pct": 4.79
+  },
+  {
+   "date": "1987-12-09",
+   "gain_3_sessions_pct": 6.69,
+   "low_date": "1987-12-04",
+   "low_below_high_pct": -33.51,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 10.44,
+   "after_126_pct": 13.11
+  },
+  {
+   "date": "1998-10-16",
+   "gain_3_sessions_pct": 6.19,
+   "low_date": "1998-10-08",
+   "low_below_high_pct": -19.15,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 18.51,
+   "after_126_pct": 23.64
+  },
+  {
+   "date": "1999-10-29",
+   "gain_3_sessions_pct": 6.32,
+   "low_date": "1999-10-15",
+   "low_below_high_pct": -12.08,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 2.31,
+   "after_126_pct": 7.73
+  },
+  {
+   "date": "2000-03-17",
+   "gain_3_sessions_pct": 7.75,
+   "low_date": "2000-03-07",
+   "low_below_high_pct": -7.73,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": false,
+   "after_63_pct": -0.0,
+   "after_126_pct": 0.09
+  },
+  {
+   "date": "2001-04-19",
+   "gain_3_sessions_pct": 6.27,
+   "low_date": "2001-04-04",
+   "low_below_high_pct": -27.77,
+   "low_held_63": true,
+   "low_held_126": false,
+   "low_held_252": false,
+   "after_63_pct": -3.08,
+   "after_126_pct": -13.47
+  },
+  {
+   "date": "2002-07-26",
+   "gain_3_sessions_pct": 6.91,
+   "low_date": "2002-07-23",
+   "low_below_high_pct": -47.78,
+   "low_held_63": false,
+   "low_held_126": false,
+   "low_held_252": false,
+   "after_63_pct": 3.48,
+   "after_126_pct": -0.63
+  },
+  {
+   "date": "2002-10-14",
+   "gain_3_sessions_pct": 8.33,
+   "low_date": "2002-10-09",
+   "low_below_high_pct": -49.15,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 10.72,
+   "after_126_pct": 5.87
+  },
+  {
+   "date": "2003-03-17",
+   "gain_3_sessions_pct": 7.29,
+   "low_date": "2003-03-11",
+   "low_below_high_pct": -47.58,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 17.15,
+   "after_126_pct": 17.62
+  },
+  {
+   "date": "2008-10-14",
+   "gain_3_sessions_pct": 9.68,
+   "low_date": "2008-10-10",
+   "low_below_high_pct": -42.55,
+   "low_held_63": false,
+   "low_held_126": false,
+   "low_held_252": false,
+   "after_63_pct": -15.57,
+   "after_126_pct": -13.3
+  },
+  {
+   "date": "2008-11-25",
+   "gain_3_sessions_pct": 13.95,
+   "low_date": "2008-11-20",
+   "low_below_high_pct": -51.93,
+   "low_held_63": false,
+   "low_held_126": false,
+   "low_held_252": false,
+   "after_63_pct": -14.26,
+   "after_126_pct": 7.2
+  },
+  {
+   "date": "2009-01-02",
+   "gain_3_sessions_pct": 7.17,
+   "low_date": "2008-12-23",
+   "low_below_high_pct": -44.85,
+   "low_held_63": false,
+   "low_held_126": false,
+   "low_held_252": false,
+   "after_63_pct": -9.58,
+   "after_126_pct": -3.55
+  },
+  {
+   "date": "2009-03-12",
+   "gain_3_sessions_pct": 10.97,
+   "low_date": "2009-03-09",
+   "low_below_high_pct": -56.78,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 25.86,
+   "after_126_pct": 39.08
+  },
+  {
+   "date": "2009-07-15",
+   "gain_3_sessions_pct": 6.09,
+   "low_date": "2009-07-10",
+   "low_below_high_pct": -43.83,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 15.07,
+   "after_126_pct": 22.84
+  },
+  {
+   "date": "2011-08-15",
+   "gain_3_sessions_pct": 7.47,
+   "low_date": "2011-08-08",
+   "low_below_high_pct": -28.48,
+   "low_held_63": false,
+   "low_held_126": false,
+   "low_held_252": false,
+   "after_63_pct": 4.93,
+   "after_126_pct": 12.12
+  },
+  {
+   "date": "2011-10-06",
+   "gain_3_sessions_pct": 5.98,
+   "low_date": "2011-10-03",
+   "low_below_high_pct": -29.77,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 9.69,
+   "after_126_pct": 18.65
+  },
+  {
+   "date": "2011-11-30",
+   "gain_3_sessions_pct": 7.62,
+   "low_date": "2011-11-25",
+   "low_below_high_pct": -25.97,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 9.84,
+   "after_126_pct": 2.49
+  },
+  {
+   "date": "2015-08-28",
+   "gain_3_sessions_pct": 6.49,
+   "low_date": "2015-08-25",
+   "low_below_high_pct": -12.35,
+   "low_held_63": true,
+   "low_held_126": false,
+   "low_held_252": false,
+   "after_63_pct": 5.09,
+   "after_126_pct": -0.53
+  },
+  {
+   "date": "2020-03-04",
+   "gain_3_sessions_pct": 5.95,
+   "low_date": "2020-02-28",
+   "low_below_high_pct": -12.76,
+   "low_held_63": false,
+   "low_held_126": false,
+   "low_held_252": false,
+   "after_63_pct": -0.23,
+   "after_126_pct": 12.67
+  },
+  {
+   "date": "2020-04-06",
+   "gain_3_sessions_pct": 7.82,
+   "low_date": "2020-03-23",
+   "low_below_high_pct": -33.92,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 18.08,
+   "after_126_pct": 27.97
+  },
+  {
+   "date": "2020-11-05",
+   "gain_3_sessions_pct": 6.05,
+   "low_date": "2020-10-30",
+   "low_below_high_pct": -8.68,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 11.54,
+   "after_126_pct": 19.31
+  },
+  {
+   "date": "2025-04-09",
+   "gain_3_sessions_pct": 7.54,
+   "low_date": "2025-04-08",
+   "low_below_high_pct": -18.9,
+   "low_held_63": true,
+   "low_held_126": true,
+   "low_held_252": true,
+   "after_63_pct": 14.71,
+   "after_126_pct": 23.42
+  },
+  {
+   "date": "2026-12-18",
+   "gain_3_sessions_pct": 5.92,
+   "low_date": "2026-12-15",
+   "low_below_high_pct": -11.84,
+   "low_held_63": null,
+   "low_held_126": null,
+   "low_held_252": null,
+   "after_63_pct": null,
+   "after_126_pct": null
+  }
+ ],
+ "leaders": {
+  "week_low_day": "2026-12-15",
+  "spx_record_day": "2026-10-06",
+  "to": "2026-12-18",
+  "assets": {
+   "^GSPC": {
+    "from_week_low_pct": 5.92,
+    "since_spx_record_pct": -6.62
+   },
+   "RSP": {
+    "from_week_low_pct": 3.66,
+    "since_spx_record_pct": 1.28
+   },
+   "NVDA": {
+    "from_week_low_pct": 18.45,
+    "since_spx_record_pct": -40.97
+   },
+   "XLK": {
+    "from_week_low_pct": 10.7,
+    "since_spx_record_pct": -16.7
+   },
+   "SMH": {
+    "from_week_low_pct": 14.9,
+    "since_spx_record_pct": -25.6
+   }
+  }
+ }
+}
