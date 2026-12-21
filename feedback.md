@@ -203,6 +203,13 @@ La varianta a doua, 21 dec. 2026, în cuvintele lui: „Ce informatie spui difer
 | să răspundem mai clar la de ce a scăzut / a crescut S&P 500 | fiecare paragraf din „Market Pulse” începe cu cauza („A scăzut din cauza dobânzilor.” / „A crescut datorită acțiunilor AI.”); titlul mare spune același lucru | 4. Analiza, 5. Redactarea | aplicat, R26; de confirmat |
 | teme mai interesante sau ipoteze controversate | tema: „A fost marți minimul?”, cu numărătoarea din 1950 (29 de creșteri la fel de mari) și cu poziția noastră („Credem că minimul de marți rezistă”), contrazisă dacă S&P 500 închide sub 6.893 în trei luni. Trei teme nefolosite, propuse la sfârșitul `sources.md` | 2. Alegerea temelor, 4. Analiza | aplicat, R26; de confirmat dacă asta înțelege prin „controversat” |
 
+La varianta a treia, 21 dec. 2026, în cuvintele lui: „pastreaza tema, poti pune si explicatie scurta ca de ce se creste dobanda daca cresc asteptarile de inflatie”.
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| păstrează tema | tema „A fost marți minimul?” rămâne; felul de temă din R26 e confirmat pentru această ediție | 2. Alegerea temelor | confirmat |
+| o explicație scurtă: de ce crește dobânda când cresc așteptările de inflație | o propoziție în primul paragraf din „Market Pulse”: „Fed combate inflația scumpind creditul, ca să reducă cheltuielile, așa că investitorii se așteaptă la o nouă majorare a dobânzii” | 5. Redactarea | aplicat, R27; de confirmat |
+
 E a doua oară când spune asta despre un text în română (prima: raportul Celestica, 8 dec. 2026, „traducerea e mecanic făcută”, în `docs/LECTII-PLATFORMA.md` din repo-ul platformei, B5a). Regula exista deja în pasul 5 („cum ar scrie-o un analist român”) și nu a fost de ajuns: de aceea R25 schimbă ordinea de lucru (româna prima), nu doar repetă îndemnul.
 
 ### Cititori

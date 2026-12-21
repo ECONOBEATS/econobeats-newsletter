@@ -9,18 +9,18 @@
   },
   {
    "title": "Dobânzi și petrol",
-   "text": "BCE a majorat dobânda la 2,75%, iar Banca Japoniei la 1,5%. Petrolul Brent a urcat cu {brent_w_abs0}, la {brent_close} de dolari barilul."
+   "text": "BCE a majorat dobânda la 2,75%, iar Banca Japoniei la 1,5%. Petrolul a urcat cu {brent_w_abs0}, la {brent_close} de dolari barilul."
   },
   {
    "title": "Săptămâna de Crăciun",
-   "text": "Miercuri apare inflația din SUA fără alimente și energie, estimată la 3,3%, ca în octombrie."
+   "text": "Miercuri apare inflația fără alimente și energie din SUA, estimată la 3,3%, ca în octombrie."
   }
  ],
  "pulse": {
   "title": "De la minimul de marți, S&amp;P 500 a urcat cu {spx_from_low_abs}. E cu {spx_dd_abs} sub maximul din octombrie.",
   "explain": [
-   "A scăzut din cauza dobânzilor. Marți, prețurile de producție fără alimente și energie au crescut de două ori mai mult decât se estima, iar investitorii se așteaptă ca Fed să majoreze din nou dobânda.",
-   "A crescut datorită acțiunilor AI. Credem că a contat Oracle: a arătat că are bani pentru centrele de date, iar lipsa lor îi speriase pe investitori. De marți, Nvidia a urcat cu {nvda_from_low_abs}, de trei ori mai mult decât indicele. Teama de dobânzi a rămas: randamentul titlurilor americane pe 10 ani a urcat la {ust10}."
+   "A scăzut din cauza dobânzilor. Marți, prețurile de producție fără alimente și energie au crescut de două ori mai mult decât se estima. Fed combate inflația scumpind creditul, ca să reducă cheltuielile, așa că investitorii se așteaptă la o nouă majorare a dobânzii.",
+   "A crescut datorită acțiunilor AI. Credem că a contat Oracle: a arătat că are bani pentru centrele de date, iar lipsa lor îi speriase pe investitori. De marți, Nvidia a urcat cu {nvda_from_low_abs}, de trei ori cât indicele. Teama de dobânzi a rămas: randamentul titlurilor americane pe 10 ani a urcat la {ust10}."
   ]
  },
  "chart": {
@@ -33,7 +33,7 @@
   "question": "A fost marți minimul?",
   "context": [
    "Se spune că cele mai mari creșteri apar în piețele care scad.",
-   "Din 1950, S&amp;P 500 a mai urcat atât de mult în trei zile de {rs_n} de ori, dintre care de {rs_after_fall} de ori după o scădere de peste 10%."
+   "Din 1950, S&amp;P 500 a mai urcat atât de mult în trei zile de {rs_n} de ori, aproape mereu după o scădere de peste 10%."
   ],
   "sides_label": "Bulls vs Bears",
   "sides": [
@@ -84,6 +84,6 @@
   },
   "caption": "Sursa: EconoBeats.",
   "lead": "Panica a trecut, încrederea nu s-a întors.",
-  "text": "VIX, prețul protecției împotriva scăderilor, a coborât la {si_vix}. Dar doar {si_sectors_up} din 11 sectoare sunt peste media pe 50 de zile: investitorii nu se mai tem de o prăbușire, dar nu cumpără toată bursa."
+  "text": "VIX, prețul protecției împotriva scăderilor, a coborât la {si_vix}. Doar {si_sectors_up} din 11 sectoare sunt peste media pe 50 de zile: investitorii nu se mai tem de o prăbușire, dar nu cumpără toată bursa."
  }
 }

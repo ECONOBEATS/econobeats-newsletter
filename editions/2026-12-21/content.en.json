@@ -19,8 +19,8 @@
  "pulse": {
   "title": "From Tuesday's low, the S&amp;P 500 has risen {spx_from_low_abs}. It is {spx_dd_abs} below its October high.",
   "explain": [
-   "It fell because of interest rates. On Tuesday, producer prices excluding food and energy rose twice as fast as forecast, and investors expect the Fed to raise rates again.",
-   "It rose because of AI stocks. We think Oracle mattered: it showed it has the money for its data centres, and the lack of that money had frightened investors. Since Tuesday, Nvidia has gained {nvda_from_low_abs}, three times as much as the index. The fear about rates remains: the 10-year Treasury yield rose to {ust10}."
+   "It fell because of interest rates. On Tuesday, producer prices excluding food and energy rose twice as fast as forecast. The Fed fights inflation by making credit dearer, to curb spending, so investors expect another rate rise.",
+   "It rose because of AI stocks. We think Oracle mattered: it showed it has the money for its data centres, and its lack had frightened investors. Since Tuesday, Nvidia has gained {nvda_from_low_abs}, three times as much as the index. The fear about rates remains: the 10-year yield rose to {ust10}."
   ]
  },
  "chart": {
@@ -33,7 +33,7 @@
   "question": "Was Tuesday the low?",
   "context": [
    "The saying goes that the biggest rallies happen in falling markets.",
-   "Since 1950 the S&amp;P 500 has risen this much in three days {rs_n} other times, {rs_after_fall} of them after a fall of more than 10%."
+   "Since 1950 the S&amp;P 500 has risen this much in three days {rs_n} other times, almost always after a fall of more than 10%."
   ],
   "sides_label": "Bulls vs Bears",
   "sides": [
@@ -84,6 +84,6 @@
   },
   "caption": "Source: EconoBeats.",
   "lead": "The panic has passed; confidence has not returned.",
-  "text": "The VIX, the price of protection against falls, dropped to {si_vix}. But only {si_sectors_up} of 11 sectors are above their 50-day average: investors no longer fear a crash, but they are not buying the whole market."
+  "text": "The VIX, the price of protection against falls, dropped to {si_vix}. But only {si_sectors_up} of 11 sectors are above their 50-day average: investors no longer fear a crash, but are not buying the whole market."
  }
 }

@@ -2,6 +2,14 @@
 
 Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la ediția următoare, dacă a funcționat.
 
+## 2026-12-21 (ediția din 21 decembrie 2026, după răspunsul editorului)
+
+### R27. Mecanismul din spatele cauzei, într-o propoziție
+- **Motiv:** Robert, 21 dec. 2026: „păstrează tema, poți pune și explicație scurtă ca de ce se crește dobânda dacă cresc așteptările de inflație”.
+- **Schimbare:** `WORKFLOW.md`, pasul 5: un mecanism economic se explică într-o propoziție, la prima apariție. În ediția din 21 dec.: „Fed combate inflația scumpind creditul, ca să reducă cheltuielile, așa că investitorii se așteaptă la o nouă majorare a dobânzii”. Tema „A fost marți minimul?” e confirmată.
+- **Criteriu de reușită:** un cititor fără pregătire economică poate spune de ce o cifră de inflație a coborât bursa.
+- **Verificare la ediția următoare:** de făcut.
+
 ## 2026-12-21 (ediția din 21 decembrie 2026, varianta a treia)
 
 ### R26. Cauza mișcării, spusă direct; tema, o ipoteză verificată, alta decât săptămâna trecută

@@ -103,7 +103,7 @@ După feedbackul editorului („Ce informatie spui diferit de ultimul rsport? As
 | „A crescut datorită acțiunilor AI […] De marți, Nvidia a urcat cu 18%, de trei ori mai mult decât indicele” | de la închiderea din 15 dec.: Nvidia +18,45%, S&P 500 +5,92% (de 3,1 ori); fondul de semiconductori SMH +14,9%, sectorul tehnologic XLK +10,7%, indicele cu ponderi egale RSP +3,66%, CoreWeave +34,6%, Nebius +24,1% | `data/rally_study.json` (`leaders`), `data/daily.csv` | da, recalculat |
 | „Credem că a contat Oracle: a arătat că are bani pentru centrele de date, iar lipsa lor îi speriase pe investitori” | judecata noastră. Se sprijină pe: comunicatul Oracle (20 mld. $ atrase, finanțare „fully funded” până în anul fiscal 2030); Oracle +9,9% marți, într-o zi în care indicele a scăzut; cel mai mult au urcat companiile care depind de finanțare (CoreWeave, Nebius); ediția din 14 dec. numise Oracle „testul” | rândurile Oracle de mai sus | interpretare. Pentru joi presa dă și alte cauze (rândul „joi, S&P 500 a urcat cu 3,2%”); niciuna confirmată ca unică |
 | „Petrolul Brent a urcat cu 6%, la 90 de dolari barilul” | 90,02 $, +6,19% pe săptămână | Yahoo Finance (BZ=F), `numbers.json` | da, recalculat. Cauza relatată (atacuri asupra unor petroliere) nu e pe pagină |
-| „Din 1950, S&P 500 a mai urcat atât de mult în trei zile de 29 de ori, dintre care de 27 de ori după o scădere de peste 10%” | episoade: prima ședință în care închiderea e cu cel puțin 5,92% peste cea de acum trei ședințe; un episod nou abia după 21 de ședințe. „Scădere”: cea mai joasă închidere din ultimele zece ședințe, față de maximul de până atunci | `scripts/rally_study.py` → `data/rally_study.json`; istoricul ^GSPC din 1950 (Yahoo Finance, `data/history/gspc.csv`) | da, calcul propriu, refăcut de două ori (o dată în afara repo-ului). Lista celor 29 de date e în fișier |
+| „Din 1950, S&P 500 a mai urcat atât de mult în trei zile de 29 de ori, aproape mereu după o scădere de peste 10%” (de 27 de ori din 29) | episoade: prima ședință în care închiderea e cu cel puțin 5,92% peste cea de acum trei ședințe; un episod nou abia după 21 de ședințe. „Scădere”: cea mai joasă închidere din ultimele zece ședințe, față de maximul de până atunci | `scripts/rally_study.py` → `data/rally_study.json`; istoricul ^GSPC din 1950 (Yahoo Finance, `data/history/gspc.csv`) | da, calcul propriu, refăcut de două ori (o dată în afara repo-ului). Lista celor 29 de date e în fișier |
 | „În 20 din 29 de cazuri, indicele nu a mai coborât sub minim în următoarele trei luni. După șase luni era mai sus în 23 dintre ele” | minimul (cea mai joasă închidere din cele zece ședințe) nu a fost depășit în jos la nicio închidere din următoarele 63 de ședințe: 20; în 126 de ședințe: 18; în 252: 17. Indicele mai sus după 63 de ședințe: 21; după 126: 23 | `data/rally_study.json` | da, calcul propriu |
 | „În criza din 2008–2009, trei asemenea creșteri au fost urmate de minime noi” | 14 oct. 2008, 25 nov. 2008, 2 ian. 2009: minimul a cedat în trei luni; a patra (12 mar. 2009) a ținut | `data/rally_study.json` | da |
 | „Credem că minimul de marți rezistă: când scăderea a fost sub 20%, ca acum, a rezistat în 8 cazuri din 9” | cele 9 episoade cu minimul la mai puțin de 20% sub maxim (1982-10, 1984, 1998, 1999, 2000, 2015, mar. 2020, nov. 2020, apr. 2025): minimul a ținut trei luni în 8; excepția: 4 mar. 2020. Acum: 11,8% sub maxim | `data/rally_study.json` (`fall_shallower_than_20pct`) | da pentru numărătoare. **Judecata e a noastră.** Limite: 9 cazuri; pragul de 20% a fost ales după ce am văzut datele; două dintre cele 9 aveau minimul la mai puțin de 10% sub maxim; pe un an, minimul a ținut în 6 din 9 |
@@ -114,35 +114,36 @@ După feedbackul editorului („Ce informatie spui diferit de ultimul rsport? As
 | „Scăderea din toamnă a fost a acțiunilor AI, nu a întregii burse” | judecata noastră, pe rândul de mai sus | | interpretare. De pus lângă: doar 3 din 11 sectoare sunt peste media pe 50 de zile (e pe pagină, la indicele de sentiment) |
 | „…investitorii nu se mai tem de o prăbușire, dar nu cumpără toată bursa” | judecata noastră, pe VIX 17,39 și pe 3 din 11 fonduri sectoriale peste media pe 50 de zile | `data/sentiment_index.json` | interpretare |
 
+**Adăugat după răspunsul editorului din 21 dec.** („pastreaza tema, poti pune si explicatie scurta ca de ce se creste dobanda daca cresc asteptarile de inflatie”): în primul paragraf din „Market Pulse”, „Fed combate inflația scumpind creditul, ca să reducă cheltuielile, așa că investitorii se așteaptă la o nouă majorare a dobânzii”. E explicația obișnuită a mecanismului (mandatul Fed de stabilitate a prețurilor; dobânda de politică monetară ca instrument), nu un fapt al săptămânii; nu are rând de verificare. Ca să încapă: „dintre care de 27 de ori” a devenit „aproape mereu”, iar „Petrolul Brent” a devenit „Petrolul”.
+
 **Ce a ieșit de pe pagină față de varianta a doua:** randamentul din ziua recordului (5,3%), cifrele Oracle (24,4 mld. $ cheltuite peste încasări), scăderea Micron de vineri, „joi, bursa se închide mai devreme”, statistica din 2006 de sub indicele de sentiment (23 de episoade), S&P 500 față de indicele cu ponderi egale pe săptămână (3,3% față de 1,5%), „cele mai bune trei zile din aprilie 2025”, minimul la 11,8% sub maxim, „joi +3,2%”.
 
 **Ce e la fel ca în ediția din 14 dec. și ce e nou** (răspunsul la întrebarea editorului): la fel au rămas forma paginii, Fed și inflația ca fundal, Oracle ca personaj, ideea că S&P 500 e dus de câteva companii. Noi sunt: cauza scăderii și cauza creșterii spuse separat; tema (minimul, cu numărătoarea din 1950); poziția noastră cu un prag verificabil (6.893); petrolul (lăsat pe dinafară două săptămâni la rând); comparația de la maximul din octombrie (Nvidia −41%, indicele cu ponderi egale +1,3%).
 
 **Teme propuse editorului pentru edițiile următoare, nefolosite acum:** „S&P 500 nu mai măsoară bursa, măsoară AI”; „al doilea val de inflație” (trei bănci centrale au majorat în zece zile, petrolul la 90 $); „Oracle își finanțează centrele de date vânzând acțiuni: cum arată sfârșitul unui ciclu de investiții”.
 
-
 ## Ce s-a publicat, cuvânt cu cuvânt
 
-De comparat cu ce se întâmplă, fără a modifica textul (`WORKFLOW.md`, pasul 8). Varianta a treia, trimisă editorului pe 21 dec. 2026. Variantele dinainte sunt în istoricul git (`5d0043d`, `31daccb`).
+De comparat cu ce se întâmplă, fără a modifica textul (`WORKFLOW.md`, pasul 8). Varianta a treia, cu explicația despre dobândă și inflație, trimisă editorului pe 21 dec. 2026. Variantele dinainte sunt în istoricul git (`5d0043d`, `31daccb`, `57f7304`).
 
 ### Română
 
 **Dobânzile au tras bursa în jos. Acțiunile AI au ridicat-o.**
 
 - **Oracle și Micron.** Rezultate peste așteptări. Oracle a atras 20 de miliarde de dolari și spune că are asigurată finanțarea centrelor de date până în 2030.
-- **Dobânzi și petrol.** BCE a majorat dobânda la 2,75%, iar Banca Japoniei la 1,5%. Petrolul Brent a urcat cu 6%, la 90 de dolari barilul.
-- **Săptămâna de Crăciun.** Miercuri apare inflația din SUA fără alimente și energie, estimată la 3,3%, ca în octombrie.
+- **Dobânzi și petrol.** BCE a majorat dobânda la 2,75%, iar Banca Japoniei la 1,5%. Petrolul a urcat cu 6%, la 90 de dolari barilul.
+- **Săptămâna de Crăciun.** Miercuri apare inflația fără alimente și energie din SUA, estimată la 3,3%, ca în octombrie.
 
 **Market Pulse. De la minimul de marți, S&P 500 a urcat cu 5,9%. E cu 6,6% sub maximul din octombrie.**
 
-- A scăzut din cauza dobânzilor. Marți, prețurile de producție fără alimente și energie au crescut de două ori mai mult decât se estima, iar investitorii se așteaptă ca Fed să majoreze din nou dobânda.
-- A crescut datorită acțiunilor AI. Credem că a contat Oracle: a arătat că are bani pentru centrele de date, iar lipsa lor îi speriase pe investitori. De marți, Nvidia a urcat cu 18%, de trei ori mai mult decât indicele. Teama de dobânzi a rămas: randamentul titlurilor americane pe 10 ani a urcat la 4,98%.
+- A scăzut din cauza dobânzilor. Marți, prețurile de producție fără alimente și energie au crescut de două ori mai mult decât se estima. Fed combate inflația scumpind creditul, ca să reducă cheltuielile, așa că investitorii se așteaptă la o nouă majorare a dobânzii.
+- A crescut datorită acțiunilor AI. Credem că a contat Oracle: a arătat că are bani pentru centrele de date, iar lipsa lor îi speriase pe investitori. De marți, Nvidia a urcat cu 18%, de trei ori cât indicele. Teama de dobânzi a rămas: randamentul titlurilor americane pe 10 ani a urcat la 4,98%.
 
-- **EconoBeats Sentiment Index: 42/100, Prudență.** **Panica a trecut, încrederea nu s-a întors.** VIX, prețul protecției împotriva scăderilor, a coborât la 17,4. Dar doar 3 din 11 sectoare sunt peste media pe 50 de zile: investitorii nu se mai tem de o prăbușire, dar nu cumpără toată bursa.
+- **EconoBeats Sentiment Index: 42/100, Prudență.** **Panica a trecut, încrederea nu s-a întors.** VIX, prețul protecției împotriva scăderilor, a coborât la 17,4. Doar 3 din 11 sectoare sunt peste media pe 50 de zile: investitorii nu se mai tem de o prăbușire, dar nu cumpără toată bursa.
 
 **A fost marți minimul?**
 
-- **Se spune că cele mai mari creșteri apar în piețele care scad.** Din 1950, S&P 500 a mai urcat atât de mult în trei zile de 29 de ori, dintre care de 27 de ori după o scădere de peste 10%.
+- **Se spune că cele mai mari creșteri apar în piețele care scad.** Din 1950, S&P 500 a mai urcat atât de mult în trei zile de 29 de ori, aproape mereu după o scădere de peste 10%.
 
 - **Bulls vs Bears. Optimiștii: de obicei, acolo a fost minimul.** În 20 din 29 de cazuri, indicele nu a mai coborât sub minim în următoarele trei luni. După șase luni era mai sus în 23 dintre ele.
 - **Bulls vs Bears. Pesimiștii: cauza scăderii nu a dispărut.** În criza din 2008–2009, trei asemenea creșteri au fost urmate de minime noi. Piața estimează la 84% probabilitatea unei noi majorări a Fed pe 27 ianuarie.
@@ -160,14 +161,14 @@ De comparat cu ce se întâmplă, fără a modifica textul (`WORKFLOW.md`, pasul
 
 **Market Pulse. From Tuesday's low, the S&P 500 has risen 5.9%. It is 6.6% below its October high.**
 
-- It fell because of interest rates. On Tuesday, producer prices excluding food and energy rose twice as fast as forecast, and investors expect the Fed to raise rates again.
-- It rose because of AI stocks. We think Oracle mattered: it showed it has the money for its data centres, and the lack of that money had frightened investors. Since Tuesday, Nvidia has gained 18%, three times as much as the index. The fear about rates remains: the 10-year Treasury yield rose to 4.98%.
+- It fell because of interest rates. On Tuesday, producer prices excluding food and energy rose twice as fast as forecast. The Fed fights inflation by making credit dearer, to curb spending, so investors expect another rate rise.
+- It rose because of AI stocks. We think Oracle mattered: it showed it has the money for its data centres, and its lack had frightened investors. Since Tuesday, Nvidia has gained 18%, three times as much as the index. The fear about rates remains: the 10-year yield rose to 4.98%.
 
-- **EconoBeats Sentiment Index: 42/100, Caution.** **The panic has passed; confidence has not returned.** The VIX, the price of protection against falls, dropped to 17.4. But only 3 of 11 sectors are above their 50-day average: investors no longer fear a crash, but they are not buying the whole market.
+- **EconoBeats Sentiment Index: 42/100, Caution.** **The panic has passed; confidence has not returned.** The VIX, the price of protection against falls, dropped to 17.4. But only 3 of 11 sectors are above their 50-day average: investors no longer fear a crash, but are not buying the whole market.
 
 **Was Tuesday the low?**
 
-- **The saying goes that the biggest rallies happen in falling markets.** Since 1950 the S&P 500 has risen this much in three days 29 other times, 27 of them after a fall of more than 10%.
+- **The saying goes that the biggest rallies happen in falling markets.** Since 1950 the S&P 500 has risen this much in three days 29 other times, almost always after a fall of more than 10%.
 
 - **Bulls vs Bears. Bulls: that was usually the low.** In 20 of the 29 cases the index did not close below its low in the following three months. Six months later it was higher in 23 of them.
 - **Bulls vs Bears. Bears: the cause of the fall is still here.** In the 2008–2009 crisis, three such rallies were followed by new lows. The market puts the probability of another Fed rate rise on 27 January at 84%.
