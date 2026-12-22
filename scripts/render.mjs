@@ -37,7 +37,7 @@ const report = await page.evaluate(() => {
     return mm(col.getBoundingClientRect().height - used);
   });
   // text that sticks out of its own box
-  const clipped = [...document.querySelectorAll("h1, .gc .t, .sent .meter span, .react .row span")]
+  const clipped = [...document.querySelectorAll("h1, .gc .t, .sent .meter span, .tile span")]
     .filter((el) => el.scrollWidth > el.clientWidth + 1)
     .map((el) => el.textContent.trim());
   // every size and weight of text actually on the page (chart text counted at its printed size)

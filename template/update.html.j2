@@ -11,7 +11,7 @@
   <header class="hero">
     <div class="top"><img src="{{ logo_href }}" alt="EconoBeats"><div>{{ c.kicker }}</div></div>
     <h1>{{ c.headline }}</h1>
-    <div class="glass">
+    <div class="glass flow">
       {% for g in c.cards %}
       <div class="gc"><div class="t">{{ g.title }}</div><p>{{ g.text }}</p></div>
       {% endfor %}
@@ -28,14 +28,17 @@
         {{ chart_svg }}
         <figcaption>{{ c.chart.caption }}</figcaption>
       </figure>
-      <div class="react">
-        <div class="row head"><span>{{ c.react.head[0] }}</span><span>{{ c.react.head[1] }}</span><span>{{ c.react.head[2] }}</span></div>
-        {% for r in c.react.rows %}
-        <div class="row"><span>{{ r[0] }}</span><span>{{ r[1] }}</span><span><b>{{ r[2] }}</b></span></div>
-        {% endfor %}
+      <div class="tiles">
+        <div class="cap">{{ c.react.head }}</div>
+        <div class="grid">
+          {% for r in c.react.rows %}
+          <div class="tile"><span class="n">{{ r[0] }}</span><span class="v">{{ r[2] }}</span><span class="l">{{ r[1] }}</span></div>
+          {% endfor %}
+        </div>
       </div>
-      <div class="explain">
-        {% for w in c.what.explain %}<p>{{ w }}</p>{% endfor %}
+      <div class="chain">
+        <div class="sec">{{ c.what.chain_label }}</div>
+        {% for w in c.what.chain %}<p{% if loop.last %} class="last"{% endif %}><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
       </div>
     </section>
 
@@ -45,8 +48,15 @@
         <h2>{{ c.answer.question }}</h2>
       </div>
       <div class="why">
-        <p><b>{{ c.answer.short[0] }}</b> {{ c.answer.short[1] }}</p>
+        <p class="verdict">{{ c.answer.short[0] }}</p>
+        <p>{{ c.answer.short[1] }}</p>
       </div>
+      {% if cmp_svg %}
+      <figure class="cmp">
+        {{ cmp_svg }}
+        <figcaption>{{ c.answer.compare.caption }}</figcaption>
+      </figure>
+      {% endif %}
       <div class="why">
         <div class="sec">{{ c.answer.changed_label }}</div>
         {% for w in c.answer.changed %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
@@ -55,12 +65,6 @@
         <div class="sec">{{ c.answer.means_label }}</div>
         {% for w in c.answer.means %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
       </div>
-      {% if c.answer.watch %}
-      <div class="why">
-        <div class="sec">{{ c.answer.watch_label }}</div>
-        {% for w in c.answer.watch %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
-      </div>
-      {% endif %}
     </section>
   </main>
 

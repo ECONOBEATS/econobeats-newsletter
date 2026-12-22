@@ -4,6 +4,15 @@ Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la e
 
 ## 2026-12-22 (produs nou: Market Update)
 
+### R31. Market Update: pagină mai dinamică și explicația pe pași
+- **Motiv:** Robert, 22 dec. 2026, despre model: „fa putin mai dinamic formatul, vino cu explicatie in plus si clara. Pastreaza in mare parte informatia”.
+- **Schimbare (formatul):** săgeți între cele trei carduri de pe copertă; pe grafic, minimul anterior ca linie punctată cu nume (`mark` în `line_svg`); cele șase cifre ale zilei ca grilă, cu schimbarea mare, în locul tabelului (`.tiles`); răspunsul la întrebare singur pe un rând, mare; o comparație desenată în cardul negru: ziua minimului din noiembrie față de ziua de marți, pe scăderea indicelui și pe VIX (`compare_svg` în `scripts/build.py`).
+- **Schimbare (explicația):** cele două paragrafe despre cauză au devenit patru pași numiți, legați între ei: cifra, ce urmează de obicei, ce a urmat de fapt, ce credem. Pasul al doilea e explicația în plus (de ce o inflație mai mare apasă de obicei pe acțiuni); pasul al treilea arată că marți nu s-a întâmplat așa.
+- **Ce a rămas:** aceleași fapte și aceeași interpretare. Scoase: blocul „Ce urmărim” (Micron e în cardul „Ce urmează”, randamentul în „Ne înșelăm dacă…”) și „de aproape trei ori mai puțin” (o arată barele). Corectat: „VIX a rămas sub 30”, nu „a rămas jos” (25,4 nu e un nivel scăzut).
+- **Verificat:** ambele limbi trec verificările (RO 442 de cuvinte, EN 451; coloane cu 10–16 mm liberi, niciun text tăiat); ediția de luni, reconstruită pe o copie, iese identică pixel cu pixel.
+- **Criteriu de reușită:** editorul nu mai cere nici „mai dinamic”, nici „mai clar” la următorul raport.
+- **Neconfirmat:** dacă cei patru pași și comparația desenată sunt ce a vrut; limita de 480 de cuvinte.
+
 ### R30. Market Update are fundalul luminat în roșu
 - **Motiv:** Robert, 22 dec. 2026, după ce a văzut modelul: „fa l cu rosu”. Am înțeles întâi accentul și l-am făcut roșu; el a corectat: „ma refeream la culoarea de fundal”.
 - **Schimbare:** `template/edition.css`: culoarea luminii din spatele suprafețelor negre e acum o variabilă (`--light`), albastrul siglei pentru ediția de luni și roșu (`214, 24, 32`) pe pagina `.update`. Accentul raportului a revenit la portocaliu (`UPDATE_ACC` scos din `scripts/build.py`; legenda graficului spune din nou „Portocaliu”). Ediția de luni iese identică, pixel cu pixel, cu cea de dinaintea schimbării (comparat pe o copie).

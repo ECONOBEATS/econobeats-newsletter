@@ -114,13 +114,27 @@ figcaption { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
    (the editor, 22 Dec 2026: "fa l cu rosu", then "ma refeream la culoarea de fundal"). The accent stays orange. */
 .update { --light: 214, 24, 32; }
 
-/* how the market answered, one line per asset ----------
-   name, level at the close, change on the day; the change carries its sign, so nothing is said by colour */
-.react .row { display: grid; grid-template-columns: minmax(0, 1fr) 22mm 24mm; align-items: baseline; padding: 1.15mm 0; }
-.react .row span { white-space: nowrap; }
-.react .row span + span { text-align: right; }
-.react .row + .row { border-top: .2mm solid #E4E6EA; }
-.react .head { padding-top: 0; font-size: var(--xs); color: var(--ink-2); }
+/* the three cover cards read as a sequence (what happened, why, what comes next): a small arrow in each gap */
+.flow .gc + .gc::before { content: ""; position: absolute; left: -2.35mm; top: 50%; margin-top: -1.3mm; width: 0; height: 0;
+  border-top: 1.3mm solid transparent; border-bottom: 1.3mm solid transparent; border-left: 1.5mm solid var(--acc); }
+/* how the market answered: six figures in a grid, the change large (it carries its sign), the level small under it */
+.tiles .cap { font-size: var(--xs); color: var(--ink-2); }
+.tiles .grid { margin-top: 1.6mm; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3.2mm 4mm; }
+.tile span { display: block; white-space: nowrap; }
+.tile .v { font-size: var(--lg); font-weight: 300; line-height: 1.15; letter-spacing: -.012em; }
+.tile .l { font-size: var(--xs); color: var(--ink-2); }
+/* why it happened, step by step: a line down the left joins the steps; the last one, our reading, has the orange dot */
+.chain .sec { margin-bottom: 2.8mm; }
+.chain p { position: relative; padding-left: 5mm; }
+.chain p + p { margin-top: 2.2mm; }
+.chain p::before { content: ""; position: absolute; left: 0; top: 1.5mm; width: 2mm; height: 2mm; border-radius: 50%; background: var(--ink); }
+.chain p:not(.last)::after { content: ""; position: absolute; left: .9mm; top: 4.3mm; bottom: -3.2mm; width: .2mm; background: #C9CDD3; }
+.chain p.last::before { background: var(--acc); }
+.chain b { color: var(--ink); }
+/* the answer in two or three words, then the proof: that day against the earlier one */
+.verdict { font-size: var(--md); font-weight: 600; color: var(--acc); line-height: 1.2; margin-bottom: 1.4mm; }
+.why .verdict + p { margin-top: 0; }
+.card figcaption { color: var(--d2); }
 
 /* ---------- base: the way to the platform (the reader is already subscribed); kept small ---------- */
 .base { padding: 3.6mm var(--side) 3mm; }

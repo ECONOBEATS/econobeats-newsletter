@@ -294,7 +294,7 @@ MONTHS = {"ro": ["ian.", "feb.", "mar.", "apr.", "mai", "iun.", "iul.", "aug.", 
           "en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]}
 
 
-def line_svg(dates, closes, week_from, lang, caption, width_mm, height, theme, high_word, acc=ACC):
+def line_svg(dates, closes, week_from, lang, caption, width_mm, height, theme, high_word, acc=ACC, mark=None):
     """One line of daily closes. The highest close and the last close are named on the chart; the part of the
     line from `week_from` (the close the week is measured from) to the end is orange. Months along the bottom.
     Text is drawn at the page's text size (--sm, 9.6 pt) for a figure `width_mm` wide."""
@@ -319,6 +319,11 @@ def line_svg(dates, closes, week_from, lang, caption, width_mm, height, theme, h
         if i == 0 and int(d[8:]) > 10:                    # the window starts late in a month: no room for its name
             continue
         o.append(f'<text x="{x(i):.1f}" y="{H - 6}" font-size="{fs}" fill="{theme["ink2"]}">{MONTHS[lang][int(d[5:7]) - 1]}</text>')
+    if mark:                                              # a level to compare with: a dashed line and its name at the left
+        my = y(mark[0])
+        o.append(f'<line x1="0" y1="{my:.1f}" x2="{W - right:.1f}" y2="{my:.1f}" stroke="{theme["ink2"]}" stroke-width="1.5" stroke-dasharray="6 6"/>')
+        o.append(f'<text x="0" y="{my - 10:.1f}" font-size="{fs}" fill="{theme["ink2"]}">{mark[1]} '
+                 f'<tspan font-weight="600" fill="{theme["ink"]}">{fmt(mark[0], 0, lang)}</tspan></text>')
     k = dates.index(week_from)
     stroke = 'fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"'
     o.append(f'<path d="{path(pts[:k + 1])}" stroke="{theme["bar"]}" {stroke}/>')
@@ -396,13 +401,13 @@ def index_series(edition_dir, numbers, months=6):
             if r["symbol"] == "^GSPC" and start <= r["date"] <= end.isoformat()]
 
 
-def index_chart(edition_dir, numbers, c, lang, acc=ACC):
+def index_chart(edition_dir, numbers, c, lang, acc=ACC, mark=None):
     """Market Pulse, in every edition: the S&P 500's daily closes over the last months, with the last high and the
     last close named and the week the edition is about in orange."""
     ch = c["chart"]
     rows = index_series(edition_dir, numbers, ch.get("months", 6))
     return line_svg([d for d, _ in rows], [v for _, v in rows], numbers["week_start_close"], lang, ch["caption"], COL_MM,
-                    c.get("layout", {}).get("chart_height", 300), LIGHT, ch["high_word"], acc)
+                    c.get("layout", {}).get("chart_height", 300), LIGHT, ch["high_word"], acc, mark)
 
 
 def days_chart(numbers, c, lang):
@@ -426,6 +431,35 @@ def week_chart(numbers, c, lang):
     return rows_svg(vals, [lab for _, lab in rows], lang, ch["caption"], COL_MM, LIGHT, dark=dark)
 
 
+CARD_MM = 82.6   # width of the text inside the black card: the 93 mm column minus 2 x 5.2 mm of padding (edition.css)
+
+
+def compare_svg(groups, lang, width_mm=CARD_MM):
+    """Then and now, on the black card: for each measure a short title and two thin bars, the earlier day in grey and
+    the day the update is about in orange, each named at the left and with its value at the end. Every measure has its
+    own scale from zero. `groups` = [(title, [(name, value, text), (name, value, text)]), ...]."""
+    W = 660
+    fs = round(9.6 * W / (width_mm / 25.4 * 72), 1)
+    pitch, x0 = fs * 1.3, fs * 3.6
+    room = fs * 3.2                                       # for the value after the longest bar
+    o, yy = [], fs
+    for title, rows in groups:
+        o.append(f'<text x="0" y="{yy:.1f}" font-size="{fs}" fill="#B4B8BF">{title}</text>')
+        top = max(v for _, v, _ in rows)
+        for i, (name, v, txt) in enumerate(rows):
+            yy += pitch
+            w = v / top * (W - x0 - room)
+            o.append(f'<text x="0" y="{yy:.1f}" font-size="{fs}" fill="#fff">{name}</text>')
+            o.append(f'<rect x="{x0:.1f}" y="{yy - fs * .62:.1f}" width="{w:.1f}" height="{fs * .62:.1f}" rx="{fs * .31:.1f}" '
+                     f'fill="{ACC if i == len(rows) - 1 else "#8A8F98"}"/>')
+            o.append(f'<text x="{x0 + w + fs * .4:.1f}" y="{yy:.1f}" font-size="{fs}" font-weight="600" fill="#fff">{txt}</text>')
+        yy += pitch * 1.2
+    H = round(yy - pitch * 1.2 + fs * .35)
+    label = "; ".join(f"{t}: " + ", ".join(f"{nm} {tx}" for nm, _, tx in rows) for t, rows in groups)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{label}" '
+            f'font-family="Geist, Arial, sans-serif">' + "\n".join(o) + "</svg>")
+
+
 # ---------- build ----------
 
 UPDATE_WORDS = 480   # the mid-week update: about a fifth shorter than the Monday edition (WORKFLOW.md, step 10)
@@ -439,11 +473,22 @@ def build_update(edition_dir, lang):
     c = fill(raw, update_figures(numbers, lang))
     env = Environment(loader=FileSystemLoader(os.path.join(ROOT, "template")), autoescape=False,
                       trim_blocks=True, lstrip_blocks=True)
+    u, pl = numbers["update"], numbers["update"].get("prior_six_month_low")
+    # the earlier six-month low, when the content names it: a dashed line on the chart, and that day against this one
+    mark = (pl["level"], c["chart"]["mark_label"]) if pl and c["chart"].get("mark_label") else None
+    cmp_svg = ""
+    if pl and c["answer"].get("compare"):
+        t, spx, vix = c["answer"]["compare"], u["day"]["^GSPC"], u["day"]["^VIX"]
+        cmp_svg = compare_svg([
+            (t["fall"], [(t["then"], abs(pl["day_pct"]), fmt(abs(pl["day_pct"]), 1, lang) + "%"),
+                         (t["now"], abs(spx["pct"]), fmt(abs(spx["pct"]), 1, lang) + "%")]),
+            (t["vix"], [(t["then"], pl["vix"], fmt(pl["vix"], 1, lang)), (t["now"], vix["close"], fmt(vix["close"], 1, lang))]),
+        ], lang)
     out_dir = os.path.join(edition_dir, "build")
     os.makedirs(out_dir, exist_ok=True)
     rel = os.path.relpath(ROOT, out_dir)
     html = env.get_template("update.html.j2").render(
-        lang=lang, c=c, chart_svg=index_chart(edition_dir, numbers, c, lang),
+        lang=lang, c=c, chart_svg=index_chart(edition_dir, numbers, c, lang, mark=mark), cmp_svg=cmp_svg,
         css_href=f"{rel}/template/edition.css", logo_href=f"{rel}/brand/logo.png")
     name = f"market-update-{date}-{lang}"
     html_path = os.path.join(out_dir, name + ".html")
