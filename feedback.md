@@ -256,7 +256,7 @@ Pagina spune: „A scăzut din cauza dobânzilor. Marți, prețurile de producț
 |---|---|---|---|
 | „Defineste inca un raport de update (emergency update) care are rol de a fi trimis la mijlocul saptamanii dar daor atunci cand avem un eveniment semnificativ care s a petrecut si despre care un investotior trebuie sa aiba raspuns atunci si intrepretare” | produs nou, „Market Update”: două porți (una măsurabilă, una a editorului), pagina lui, pașii, jurnalul deciziilor și un model pe evenimentul din 15 dec. 2026 (`updates/2026-12-16/`, netrimis) | 10 | definit; formatul așteaptă părerea editorului |
 | „Păstrează pragurile” (la întrebarea: „Rămân pragurile care dau cam trei rapoarte pe an într-un an obișnuit?”) | pragurile porții A rămân cele din `scripts/update_check.py`; marcate „confirmate” în `WORKFLOW.md`, pasul 10 | 10 | confirmat |
-| „fa l cu rosu” (despre modelul de Market Update) | accentul portocaliu al paginii a devenit roșu (`#FF3B30`): titlul mare, începuturile de paragraf din cardul negru, butonul, porțiunea marcată pe grafic; ediția de luni rămâne portocalie | 10 (**R30**) | aplicat; nuanța așteaptă părerea lui |
+| „fa l cu rosu” (despre modelul de Market Update), apoi „ma refeream la culoarea de fundal” | întâi am făcut roșu accentul (greșit înțeles); corectat: lumina din fundalul suprafețelor negre e roșie în loc de albastră, iar accentul a rămas portocaliu; ediția de luni neschimbată | 10 (**R30**) | aplicat; nuanța așteaptă părerea lui |
 
 ### De văzut cu editorul
 

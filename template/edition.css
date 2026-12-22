@@ -17,6 +17,7 @@
   --blue-d: #4A8FDB;     /* the same blue, as the platform uses it on black */
   --acc: #FF6A00;        /* neon orange; on black the headline and the button also glow */
   --glow: rgba(255, 106, 0, .55);
+  --light: 16, 96, 208;  /* the light behind the black surfaces: the blue of the logo (red on the Market Update) */
   --ink: #16181C;        /* text on white */
   --ink-2: #5A6069;      /* quiet text on white */
   --d2: #B4B8BF;         /* quiet text on black (platform --t2) */
@@ -45,8 +46,8 @@ h1, h2 { margin: 0; font-weight: 300; letter-spacing: -.012em; }
 .hero, .card, .base { position: relative; background: var(--black); color: #fff; overflow: hidden; }
 .hero::before, .card::before, .base::before { content: ""; position: absolute; inset: 0; }
 .hero::before { background:
-  radial-gradient(130mm 82mm at 90% -14%, rgba(16, 96, 208, .7), rgba(16, 96, 208, 0) 70%),
-  radial-gradient(150mm 56mm at 34% 112%, rgba(16, 96, 208, .7), rgba(16, 96, 208, 0) 72%); }  /* the light seen through the glass cards */
+  radial-gradient(130mm 82mm at 90% -14%, rgba(var(--light), .7), rgba(var(--light), 0) 70%),
+  radial-gradient(150mm 56mm at 34% 112%, rgba(var(--light), .7), rgba(var(--light), 0) 72%); }  /* the light seen through the glass cards */
 .hero::after { content: ""; position: absolute; inset: 0;
   background-image: linear-gradient(rgba(255, 255, 255, .08) 1px, transparent 1px),
                     linear-gradient(90deg, rgba(255, 255, 255, .08) 1px, transparent 1px);
@@ -79,7 +80,7 @@ figcaption { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
 
 .card { border-radius: 3mm; padding: 5mm 5.2mm 5mm; }
 .card::before { background:
-  radial-gradient(64mm 112mm at -8% 108%, rgba(16, 96, 208, .8), rgba(16, 96, 208, 0) 78%); }   /* from the middle of the left edge down; nothing in the top corners */
+  radial-gradient(64mm 112mm at -8% 108%, rgba(var(--light), .8), rgba(var(--light), 0) 78%); }   /* from the middle of the left edge down; nothing in the top corners */
 .why p + p { margin-top: 2.6mm; }
 .why .sec { margin-bottom: 2.8mm; }
 .why b { color: var(--acc); }
@@ -109,9 +110,9 @@ figcaption { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
 .explain b { color: var(--ink); }
 
 /* ---------- Market Update (template/update.html.j2) ----------
-   its accent is red where the Monday edition's is orange, so the two are told apart at a glance (the editor asked for red,
-   22 Dec 2026); the name "Market Update" on the cover says it in words. Same value as UPDATE_ACC in scripts/build.py. */
-.update { --acc: #FF3B30; --glow: rgba(255, 59, 48, .55); }
+   the light behind its black surfaces is red where the Monday edition's is blue, so the two are told apart at a glance
+   (the editor, 22 Dec 2026: "fa l cu rosu", then "ma refeream la culoarea de fundal"). The accent stays orange. */
+.update { --light: 214, 24, 32; }
 
 /* how the market answered, one line per asset ----------
    name, level at the close, change on the day; the change carries its sign, so nothing is said by colour */
@@ -123,7 +124,7 @@ figcaption { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
 
 /* ---------- base: the way to the platform (the reader is already subscribed); kept small ---------- */
 .base { padding: 3.6mm var(--side) 3mm; }
-.base::before { background: radial-gradient(74mm 26mm at 57% -14%, rgba(16, 96, 208, .6), rgba(16, 96, 208, 0) 74%); }   /* the card's light arrives here */
+.base::before { background: radial-gradient(74mm 26mm at 57% -14%, rgba(var(--light), .6), rgba(var(--light), 0) 74%); }   /* the card's light arrives here */
 .cta { display: flex; align-items: center; justify-content: space-between; gap: 8mm; }
 .cta p { color: var(--d2); }
 .cta p b, .cta p span { color: #fff; }

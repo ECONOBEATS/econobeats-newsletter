@@ -15,7 +15,7 @@
       "We think investors feared for the economy, not for rates. Those who fear rates sell bonds too; on Tuesday bonds were bought, which is why their yield fell. All {sectors_down} sectors lost ground, energy and materials the most, and both depend on how the economy does."
     ]
   },
-  "chart": {"kind": "line", "months": 3, "high_word": "High", "caption": "Source: Yahoo Finance. Red: since the close of Friday, 11 December."},
+  "chart": {"kind": "line", "months": 3, "high_word": "High", "caption": "Source: Yahoo Finance. Orange: since the close of Friday, 11 December."},
   "react": {
     "head": ["At the close of Tuesday, 15 December", "Level", "On the day"],
     "rows": [

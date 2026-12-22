@@ -217,7 +217,6 @@ def fill(o, f):
 COL_MM = 93   # width of a body column: (210 − 2 × 9 side − 6 gap) / 2, as in template/edition.css
 LIGHT = {"ink": "#16181C", "ink2": "#5A6069", "bar": "#1060D0", "zero": "#C9CDD3"}
 ACC = "#FF6A00"
-UPDATE_ACC = "#FF3B30"   # the Market Update's accent is red, not orange (editor, 22 Dec 2026); the same value as .update in edition.css
 
 
 def bars_svg(vals, labels, lang, caption, width_mm, height, theme, highlight=None, notes=()):
@@ -444,7 +443,7 @@ def build_update(edition_dir, lang):
     os.makedirs(out_dir, exist_ok=True)
     rel = os.path.relpath(ROOT, out_dir)
     html = env.get_template("update.html.j2").render(
-        lang=lang, c=c, chart_svg=index_chart(edition_dir, numbers, c, lang, UPDATE_ACC),
+        lang=lang, c=c, chart_svg=index_chart(edition_dir, numbers, c, lang),
         css_href=f"{rel}/template/edition.css", logo_href=f"{rel}/brand/logo.png")
     name = f"market-update-{date}-{lang}"
     html_path = os.path.join(out_dir, name + ".html")

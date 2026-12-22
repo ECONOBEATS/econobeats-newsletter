@@ -4,11 +4,12 @@ Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la e
 
 ## 2026-12-22 (produs nou: Market Update)
 
-### R30. Market Update are accentul roșu
-- **Motiv:** Robert, 22 dec. 2026, după ce a văzut modelul: „fa l cu rosu”.
-- **Schimbare:** `template/edition.css`: pe pagina `.update`, `--acc` e `#FF3B30` (roșu aprins, ales de noi ca pereche a portocaliului neon), cu strălucirea potrivită. `scripts/build.py`: `UPDATE_ACC`, folosit de graficul raportului; `line_svg` și `index_chart` primesc culoarea accentului. Legenda graficului din model spune „Roșu: de la închiderea de vineri”. Ediția de luni rămâne portocalie (reconstruită pe o copie: niciun roșu în pagină).
+### R30. Market Update are fundalul luminat în roșu
+- **Motiv:** Robert, 22 dec. 2026, după ce a văzut modelul: „fa l cu rosu”. Am înțeles întâi accentul și l-am făcut roșu; el a corectat: „ma refeream la culoarea de fundal”.
+- **Schimbare:** `template/edition.css`: culoarea luminii din spatele suprafețelor negre e acum o variabilă (`--light`), albastrul siglei pentru ediția de luni și roșu (`214, 24, 32`) pe pagina `.update`. Accentul raportului a revenit la portocaliu (`UPDATE_ACC` scos din `scripts/build.py`; legenda graficului spune din nou „Portocaliu”). Ediția de luni iese identică, pixel cu pixel, cu cea de dinaintea schimbării (comparat pe o copie).
 - **Criteriu de reușită:** editorul recunoaște din prima raportul de urgență față de ediția de luni și nu cere altă nuanță.
-- **Neconfirmat:** nuanța exactă (`#FF3B30`); dacă roșul trebuie și în altă parte (lumina albastră din fundal a rămas albastră).
+- **Neconfirmat:** nuanța și tăria roșului; dacă fundalul trebuia roșu cu totul, nu negru cu lumină roșie.
+- **Lecție:** la o cerere de culoare fără obiect („fă-l cu roșu”), întreb întâi ce anume, cu o captură, în loc să aleg eu.
 
 ### R29. Un al doilea raport, la mijlocul săptămânii, doar la un eveniment semnificativ
 - **Motiv:** Robert, 22 dec. 2026: „Definește încă un raport de update (emergency update) care are rol de a fi trimis la mijlocul săptămânii, dar doar atunci când avem un eveniment semnificativ care s-a petrecut și despre care un investitor trebuie să aibă răspuns atunci și interpretare.”
