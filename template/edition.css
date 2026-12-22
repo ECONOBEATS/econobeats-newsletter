@@ -114,26 +114,43 @@ figcaption { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
    (the editor, 22 Dec 2026: "fa l cu rosu", then "ma refeream la culoarea de fundal"). The accent stays orange. */
 .update { --light: 214, 24, 32; }
 
-/* the three cover cards read as a sequence (what happened, why, what comes next): a small arrow in each gap */
-.flow .gc + .gc::before { content: ""; position: absolute; left: -2.35mm; top: 50%; margin-top: -1.3mm; width: 0; height: 0;
-  border-top: 1.3mm solid transparent; border-bottom: 1.3mm solid transparent; border-left: 1.5mm solid var(--acc); }
-/* how the market answered: six figures in a grid, the change large (it carries its sign), the level small under it */
-.tiles .cap { font-size: var(--xs); color: var(--ink-2); }
-.tiles .grid { margin-top: 1.6mm; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3.2mm 4mm; }
+/* the cover leads with the figures of the day: under the title one sentence, then six figures on one glass strip,
+   the change large (it carries its sign) and the level small under it */
+.update h1 { margin-top: 6.4mm; }
+.deck { margin-top: 2.6mm; font-size: var(--md); line-height: 1.3; color: var(--d2); max-width: 168mm; }
+.pulse { margin-top: 4.2mm; padding: 2.8mm 5.2mm 2.6mm; display: flex; justify-content: space-between; }
 .tile span { display: block; white-space: nowrap; }
+.tile .n { color: var(--d2); }
 .tile .v { font-size: var(--lg); font-weight: 300; line-height: 1.15; letter-spacing: -.012em; }
-.tile .l { font-size: var(--xs); color: var(--ink-2); }
+.tile .l, .pulse-cap { font-size: var(--xs); color: var(--d2); }
+.pulse-cap { margin-top: 1.4mm; }
+.update .hero { padding-bottom: 3.6mm; }
+
+/* the page under it is three bands, not two columns: the chart beside the explanation, the dates ahead, the question */
+.update .body { display: flex; flex-direction: column; justify-content: space-between; gap: 0; padding-top: 4.6mm; padding-bottom: 4.2mm; }
+.update .card { padding-top: 4.6mm; padding-bottom: 4.6mm; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6mm; }
+.duo figure { margin-top: 3mm; }
 /* why it happened, step by step: a line down the left joins the steps; the last one, our reading, has the orange dot */
-.chain .sec { margin-bottom: 2.8mm; }
+.chain .sec { margin-bottom: 3.6mm; }
 .chain p { position: relative; padding-left: 5mm; }
-.chain p + p { margin-top: 2.2mm; }
+.chain p + p { margin-top: 2.4mm; }
 .chain p::before { content: ""; position: absolute; left: 0; top: 1.5mm; width: 2mm; height: 2mm; border-radius: 50%; background: var(--ink); }
-.chain p:not(.last)::after { content: ""; position: absolute; left: .9mm; top: 4.3mm; bottom: -3.2mm; width: .2mm; background: #C9CDD3; }
+.chain p:not(.last)::after { content: ""; position: absolute; left: .9mm; top: 4.3mm; bottom: -3.4mm; width: .2mm; background: #C9CDD3; }
 .chain p.last::before { background: var(--acc); }
 .chain b { color: var(--ink); }
-/* the answer in two or three words, then the proof: that day against the earlier one */
-.verdict { font-size: var(--md); font-weight: 600; color: var(--acc); line-height: 1.2; margin-bottom: 1.4mm; }
-.why .verdict + p { margin-top: 0; }
+/* what comes next: the dated events in a row, each behind an orange dot */
+.next { display: flex; align-items: center; justify-content: space-between; gap: 6mm; }
+.next .ev { position: relative; padding-left: 4mm; }
+.next .ev::before { content: ""; position: absolute; left: 0; top: 50%; margin-top: -1mm; width: 2mm; height: 2mm; border-radius: 50%; background: var(--acc); }
+.next .ev span { display: block; white-space: nowrap; line-height: 1.3; }
+.next .d { font-size: var(--xs); color: var(--ink-2); }
+.next .e { font-weight: 600; }
+/* the question and, on the same line, the answer in orange; under them three columns: the proof (that day against the
+   earlier one), what changed since Monday, what it means */
+.qa h2 em { font-style: normal; color: var(--acc); text-shadow: 0 0 4.5mm var(--glow); }
+.qcols { margin-top: 4mm; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr) minmax(0, 1fr); gap: 6mm; }
+.qcols .cmp { margin-top: 3.4mm; }
 .card figcaption { color: var(--d2); }
 
 /* ---------- base: the way to the platform (the reader is already subscribed); kept small ---------- */

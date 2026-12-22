@@ -3,49 +3,133 @@
   "date_long": "miercuri, 16 decembrie 2026",
   "kicker": "Market Update · Model, netrimis · Miercuri, 16 decembrie 2026",
   "headline": "S&amp;P 500, la un minim nou. <em>Fără panica din noiembrie.</em>",
-  "cards": [
-    {"title": "Ce s-a întâmplat", "text": "S&amp;P 500 a închis marți la {spx_close}, sub minimul din noiembrie. E cea mai joasă închidere din 13 aprilie."},
-    {"title": "De ce", "text": "Prețurile de producție din SUA, fără alimente și energie, au urcat în noiembrie cu 0,4%, dublu față de estimări."},
-    {"title": "Ce urmează", "text": "Joi: decizia BCE și rezultatele Micron, după închiderea bursei. Vineri: decizia Băncii Japoniei."}
-  ],
+  "deck": "S&amp;P 500 a închis marți la {spx_close}, sub minimul din noiembrie. E cea mai joasă închidere din 13 aprilie, după o cifră de inflație peste estimări.",
   "what": {
     "title": "S&amp;P 500 a pierdut {spx_2d_abs} în două zile. E cu {spx_dd_abs} sub maxim.",
     "chain_label": "De ce a scăzut",
     "chain": [
-      ["Cifra.", "Prețurile de producție, fără alimente și energie, au urcat cu 0,4% într-o lună, dublu față de estimări."],
-      ["Ce urmează de obicei.", "Inflație mai mare înseamnă dobânzi mai mari: Fed scumpește creditul ca să reducă cheltuielile. Randamentele urcă, acțiunile scad."],
-      ["Ce a urmat marți.", "Acțiunile au scăzut, dar randamentul la 10 ani a coborât la {ust10}: obligațiunile au fost cumpărate, nu vândute. Probabilitatea unei majorări a Fed în ianuarie a rămas {fed_hike_pct}."],
-      ["Ce credem.", "Investitorii s-au temut pentru economie, nu de dobânzi. Cel mai mult au pierdut energia și materialele, care depind de mersul economiei."]
+      [
+        "Cifra.",
+        "Prețurile de producție, fără alimente și energie, au urcat cu 0,4% într-o lună, dublu față de estimări."
+      ],
+      [
+        "Ce urmează de obicei.",
+        "Inflație mai mare înseamnă dobânzi mai mari: Fed scumpește creditul ca să reducă cheltuielile. Randamentele urcă, acțiunile scad."
+      ],
+      [
+        "Ce a urmat marți.",
+        "Acțiunile au scăzut, dar randamentul la 10 ani a coborât la {ust10}: obligațiunile au fost cumpărate, nu vândute. Probabilitatea unei majorări a Fed în ianuarie a rămas {fed_hike_pct}."
+      ],
+      [
+        "Ce credem.",
+        "Investitorii s-au temut pentru economie, nu de dobânzi. Cel mai mult au pierdut energia și materialele, care depind de mersul economiei."
+      ]
     ]
   },
-  "chart": {"kind": "line", "months": 3, "high_word": "Maxim", "mark_label": "Minimul din noiembrie", "caption": "Sursa: Yahoo Finance. Portocaliu: de la închiderea de vineri, 11 decembrie."},
+  "chart": {
+    "kind": "line",
+    "months": 3,
+    "high_word": "Maxim",
+    "mark_label": "Minimul din noiembrie",
+    "caption": "Sursa: Yahoo Finance. Portocaliu: de la închiderea de vineri, 11 decembrie."
+  },
   "react": {
     "head": "Marți, 15 decembrie: schimbarea din zi și nivelul la închidere",
     "rows": [
-      ["S&amp;P 500", "{spx_close}", "{spx_day}"],
-      ["Nvidia", "USD {nvda_close}", "{nvda_day}"],
-      ["Oracle", "USD {orcl_close}", "{orcl_day}"],
-      ["Randament 10 ani", "{ust10}", "{ust10_pp} pp"],
-      ["VIX", "{vix_close1}", "{vix_pts}"],
-      ["Petrol Brent", "USD {brent_close}", "{brent_day}"]
+      [
+        "S&amp;P 500",
+        "{spx_close}",
+        "{spx_day}"
+      ],
+      [
+        "Nvidia",
+        "USD {nvda_close}",
+        "{nvda_day}"
+      ],
+      [
+        "Oracle",
+        "USD {orcl_close}",
+        "{orcl_day}"
+      ],
+      [
+        "Randament 10 ani",
+        "{ust10}",
+        "{ust10_pp} pp"
+      ],
+      [
+        "VIX",
+        "{vix_close1}",
+        "{vix_pts}"
+      ],
+      [
+        "Petrol Brent",
+        "USD {brent_close}",
+        "{brent_day}"
+      ]
+    ]
+  },
+  "next": {
+    "label": "Ce urmează",
+    "events": [
+      [
+        "Joi, 17 decembrie",
+        "Decizia BCE"
+      ],
+      [
+        "Joi, după închiderea bursei",
+        "Rezultatele Micron"
+      ],
+      [
+        "Vineri, 18 decembrie",
+        "Decizia Băncii Japoniei"
+      ]
     ]
   },
   "answer": {
     "question": "Începe o scădere mai mare?",
-    "short": ["Credem că nu.", "Minimul din noiembrie a venit într-o zi de panică. Marți, indicele a coborât mai jos fără ea: VIX, prețul protecției împotriva scăderilor, a rămas sub 30."],
-    "compare": {"fall": "Cât a pierdut S&amp;P 500 în ziua minimului", "vix": "VIX la închidere", "then": "20 nov.", "now": "15 dec.", "caption": "Sursa: Yahoo Finance, Cboe."},
+    "short": [
+      "Credem că nu.",
+      "Minimul din noiembrie a venit într-o zi de panică. Marți, indicele a coborât mai jos fără ea: VIX, prețul protecției la scăderi, a rămas sub 30."
+    ],
+    "compare": {
+      "fall": "Scăderea din ziua minimului",
+      "vix": "VIX la închidere",
+      "then": "20 nov.",
+      "now": "15 dec.",
+      "caption": "Sursa: Yahoo Finance, Cboe."
+    },
     "changed_label": "Față de ediția de luni",
     "changed": [
-      ["Ce e nou.", "Vânzarea s-a întins de la acțiunile AI la toată bursa. Indicele în care toate companiile au aceeași pondere a scăzut marți cu {rsp_day_abs}, cât S&amp;P 500."],
-      ["Condiția noastră.", "Luni scriam că ne înșelăm dacă Oracle și Micron raportează cât se așteaptă, iar acțiunile AI tot scad. Oracle a raportat peste așteptări, dar Nvidia a pierdut {nvda_day_abs}: condiția e împlinită pe jumătate."]
+      [
+        "Ce e nou.",
+        "Vânzarea s-a întins de la acțiunile AI la toată bursa. Indicele în care toate companiile au aceeași pondere a scăzut marți cu {rsp_day_abs}, cât S&amp;P&nbsp;500."
+      ],
+      [
+        "Condiția noastră.",
+        "Luni scriam că ne înșelăm dacă Oracle și Micron raportează cât se așteaptă, iar acțiunile AI tot scad. Oracle a bătut așteptările, dar Nvidia a pierdut {nvda_day_abs}: condiția e pe jumătate împlinită."
+      ]
     ],
     "means_label": "Ce înseamnă",
     "means": [
-      ["Pentru piețe.", "Toate cele {sectors_down} sectoare au pierdut câte puțin: investitorii își reduc riscul, nu fug. Ne înșelăm dacă VIX închide peste 30 până vineri ori dacă randamentele urcă în timp ce acțiunile scad."],
-      ["Pentru investitor.", "Scăderea din toamnă e mai ales a companiilor mari. Din octombrie, S&amp;P 500 a pierdut {spx_dd_abs}, iar indicele cu ponderi egale doar {rsp_since_record_abs}."]
+      [
+        "Pentru piețe.",
+        "Toate cele {sectors_down} sectoare au pierdut câte puțin: investitorii își reduc riscul, nu fug. Ne înșelăm dacă VIX închide peste 30 până vineri ori dacă randamentele urcă în timp ce acțiunile scad."
+      ],
+      [
+        "Pentru investitor.",
+        "Scăderea din toamnă e mai ales a companiilor mari: din octombrie, S&amp;P 500 a pierdut {spx_dd_abs}, indicele cu ponderi egale doar {rsp_since_record_abs}."
+      ]
     ]
   },
-  "cta": {"title": "Pe platforma EconoBeats", "sub": "publicăm indicatorii de monitorizare și rapoartele concrete cu oportunități de investiții.", "button": "Explorează platforma"},
-  "footer": {"note": "Model alcătuit pe 22 decembrie 2026, după eveniment, ca să arate formatul; nu a fost trimis. Prețuri la închiderea din 15 decembrie 2026. Surse: BLS prin Reuters și CNBC, Trezoreria SUA, Yahoo Finance, Cboe, Oracle. Nu este consultanță de investiții."},
-  "layout": {"chart_height": 240}
+  "cta": {
+    "title": "Pe platforma EconoBeats",
+    "sub": "publicăm indicatorii de monitorizare și rapoartele concrete cu oportunități de investiții.",
+    "button": "Explorează platforma"
+  },
+  "footer": {
+    "note": "Model alcătuit pe 22 decembrie 2026, după eveniment, ca să arate formatul; nu a fost trimis. Prețuri la închiderea din 15 decembrie 2026. Surse: BLS prin Reuters și CNBC, Trezoreria SUA, Yahoo Finance, Cboe, Oracle. Nu este consultanță de investiții."
+  },
+  "layout": {
+    "chart_height": 300
+  }
 }

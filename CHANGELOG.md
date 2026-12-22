@@ -4,6 +4,14 @@ Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la e
 
 ## 2026-12-22 (produs nou: Market Update)
 
+### R32. Market Update: benzi pe toată lățimea, cifrele zilei pe copertă
+- **Motiv:** Robert, 22 dec. 2026, după R31: „schimba formatul putin mai mult”. R31 schimbase elementele, dar scheletul era tot cel al ediției de luni (copertă cu trei carduri, două coloane).
+- **Schimbare:** `template/update.html.j2` și stilurile `.update` din `template/edition.css`. Coperta: titlul, o propoziție-două (`deck`, în locul cardurilor „Ce s-a întâmplat” și „De ce”) și cele șase cifre ale zilei pe o bandă de sticlă. Corpul: trei benzi în loc de două coloane: graficul lângă explicația în patru pași; „Ce urmează” ca rând de evenimente cu dată (`next.events`, în locul cardului de pe copertă); cardul negru pe toată lățimea, cu întrebarea și răspunsul pe același rând și trei coloane dedesubt (dovada cu comparația desenată, „Față de ediția de luni”, „Ce înseamnă”).
+- **Ce a rămas:** aceleași fapte, aceeași interpretare, aceleași culori și fonturi; ediția de luni e neatinsă (reconstruită pe o copie, iese identică pixel cu pixel).
+- **Verificat:** RO 423 de cuvinte, EN 436; aerul dintre benzi 9,5 mm (RO) și 15,2 mm (EN); niciun text tăiat; o pagină A4 fiecare.
+- **Criteriu de reușită:** editorul recunoaște raportul de urgență dintr-o privire, ca alt produs decât ediția de luni, și nu mai cere schimbarea formatului.
+- **Neconfirmat:** dacă „puțin mai mult” însemna scheletul paginii (cum am înțeles) sau altceva; ordinea benzilor.
+
 ### R31. Market Update: pagină mai dinamică și explicația pe pași
 - **Motiv:** Robert, 22 dec. 2026, despre model: „fa putin mai dinamic formatul, vino cu explicatie in plus si clara. Pastreaza in mare parte informatia”.
 - **Schimbare (formatul):** săgeți între cele trei carduri de pe copertă; pe grafic, minimul anterior ca linie punctată cu nume (`mark` în `line_svg`); cele șase cifre ale zilei ca grilă, cu schimbarea mare, în locul tabelului (`.tiles`); răspunsul la întrebare singur pe un rând, mare; o comparație desenată în cardul negru: ziua minimului din noiembrie față de ziua de marți, pe scăderea indicelui și pe VIX (`compare_svg` în `scripts/build.py`).

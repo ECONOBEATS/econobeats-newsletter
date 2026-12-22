@@ -431,7 +431,7 @@ def week_chart(numbers, c, lang):
     return rows_svg(vals, [lab for _, lab in rows], lang, ch["caption"], COL_MM, LIGHT, dark=dark)
 
 
-CARD_MM = 82.6   # width of the text inside the black card: the 93 mm column minus 2 x 5.2 mm of padding (edition.css)
+CARD_MM = 50.88   # the first of the three columns of the update's black card: (192 − 2 × 5.2 padding − 2 × 6 gap) × .9 / 3 (edition.css)
 
 
 def compare_svg(groups, lang, width_mm=CARD_MM):

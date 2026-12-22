@@ -11,59 +11,59 @@
   <header class="hero">
     <div class="top"><img src="{{ logo_href }}" alt="EconoBeats"><div>{{ c.kicker }}</div></div>
     <h1>{{ c.headline }}</h1>
-    <div class="glass flow">
-      {% for g in c.cards %}
-      <div class="gc"><div class="t">{{ g.title }}</div><p>{{ g.text }}</p></div>
+    <p class="deck">{{ c.deck }}</p>
+    <div class="gc pulse">
+      {% for r in c.react.rows %}
+      <div class="tile"><span class="n">{{ r[0] }}</span><span class="v">{{ r[2] }}</span><span class="l">{{ r[1] }}</span></div>
       {% endfor %}
     </div>
+    <div class="pulse-cap">{{ c.react.head }}</div>
   </header>
 
-  <main class="body">
-    <section class="fit">
-      <div>
+  <main class="body fit">
+    <div class="duo">
+      <section>
         <div class="sec">What Happened</div>
         <h2>{{ c.what.title }}</h2>
-      </div>
-      <figure>
-        {{ chart_svg }}
-        <figcaption>{{ c.chart.caption }}</figcaption>
-      </figure>
-      <div class="tiles">
-        <div class="cap">{{ c.react.head }}</div>
-        <div class="grid">
-          {% for r in c.react.rows %}
-          <div class="tile"><span class="n">{{ r[0] }}</span><span class="v">{{ r[2] }}</span><span class="l">{{ r[1] }}</span></div>
-          {% endfor %}
-        </div>
-      </div>
-      <div class="chain">
+        <figure>
+          {{ chart_svg }}
+          <figcaption>{{ c.chart.caption }}</figcaption>
+        </figure>
+      </section>
+      <section class="chain">
         <div class="sec">{{ c.what.chain_label }}</div>
         {% for w in c.what.chain %}<p{% if loop.last %} class="last"{% endif %}><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
-      </div>
-    </section>
+      </section>
+    </div>
 
-    <section class="card fit">
-      <div>
-        <div class="sec">The Question</div>
-        <h2>{{ c.answer.question }}</h2>
-      </div>
-      <div class="why">
-        <p class="verdict">{{ c.answer.short[0] }}</p>
-        <p>{{ c.answer.short[1] }}</p>
-      </div>
-      {% if cmp_svg %}
-      <figure class="cmp">
-        {{ cmp_svg }}
-        <figcaption>{{ c.answer.compare.caption }}</figcaption>
-      </figure>
-      {% endif %}
-      <div class="why">
-        <div class="sec">{{ c.answer.changed_label }}</div>
-        {% for w in c.answer.changed %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
-      </div>
-      <div class="why">
-        <div class="sec">{{ c.answer.means_label }}</div>
-        {% for w in c.answer.means %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
+    <div class="next">
+      <div class="sec">{{ c.next.label }}</div>
+      {% for n in c.next.events %}
+      <div class="ev"><span class="d">{{ n[0] }}</span><span class="e">{{ n[1] }}</span></div>
+      {% endfor %}
+    </div>
+
+    <section class="card qa">
+      <div class="sec">The Question</div>
+      <h2>{{ c.answer.question }} <em>{{ c.answer.short[0] }}</em></h2>
+      <div class="qcols">
+        <div class="why">
+          <p>{{ c.answer.short[1] }}</p>
+          {% if cmp_svg %}
+          <figure class="cmp">
+            {{ cmp_svg }}
+            <figcaption>{{ c.answer.compare.caption }}</figcaption>
+          </figure>
+          {% endif %}
+        </div>
+        <div class="why">
+          <div class="sec">{{ c.answer.changed_label }}</div>
+          {% for w in c.answer.changed %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
+        </div>
+        <div class="why">
+          <div class="sec">{{ c.answer.means_label }}</div>
+          {% for w in c.answer.means %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
+        </div>
       </div>
     </section>
   </main>

@@ -3,49 +3,133 @@
   "date_long": "Wednesday, 16 December 2026",
   "kicker": "Market Update · Model, not sent · Wednesday, 16 December 2026",
   "headline": "A new low for the S&amp;P 500. <em>Without November's panic.</em>",
-  "cards": [
-    {"title": "What happened", "text": "The S&amp;P 500 closed at {spx_close} on Tuesday, below its November low. It is the lowest close since 13 April."},
-    {"title": "Why", "text": "US producer prices excluding food and energy rose 0.4% in November, twice as fast as forecast."},
-    {"title": "What comes next", "text": "Thursday: the ECB decision and Micron's results, after the close. Friday: the Bank of Japan decision."}
-  ],
+  "deck": "The S&amp;P 500 closed at {spx_close} on Tuesday, below its November low. It is the lowest close since 13 April, after an inflation figure above forecasts.",
   "what": {
     "title": "S&amp;P 500: down {spx_2d_abs} in two days, {spx_dd_abs} below its high.",
     "chain_label": "Why it fell",
     "chain": [
-      ["The figure.", "Producer prices excluding food and energy rose 0.4% in a month, twice as fast as forecast."],
-      ["What usually follows.", "Higher inflation means higher interest rates: the Fed makes credit dearer to curb spending. Yields rise, stocks fall."],
-      ["What followed on Tuesday.", "Stocks fell, but the 10-year yield slipped to {ust10}: bonds were bought, not sold. The probability of a Fed rate rise in January stayed at {fed_hike_pct}."],
-      ["What we think.", "Investors feared for the economy, not for rates. Energy and materials lost the most, and both depend on how the economy does."]
+      [
+        "The figure.",
+        "Producer prices excluding food and energy rose 0.4% in a month, twice as fast as forecast."
+      ],
+      [
+        "What usually follows.",
+        "Higher inflation means higher interest rates: the Fed makes credit dearer to curb spending. Yields rise, stocks fall."
+      ],
+      [
+        "What followed on Tuesday.",
+        "Stocks fell, but the 10-year yield slipped to {ust10}: bonds were bought, not sold. The probability of a Fed rate rise in January stayed at {fed_hike_pct}."
+      ],
+      [
+        "What we think.",
+        "Investors feared for the economy, not for rates. Energy and materials lost the most, and both depend on how the economy does."
+      ]
     ]
   },
-  "chart": {"kind": "line", "months": 3, "high_word": "High", "mark_label": "November low", "caption": "Source: Yahoo Finance. Orange: since the close of Friday, 11 December."},
+  "chart": {
+    "kind": "line",
+    "months": 3,
+    "high_word": "High",
+    "mark_label": "November low",
+    "caption": "Source: Yahoo Finance. Orange: since the close of Friday, 11 December."
+  },
   "react": {
     "head": "Tuesday, 15 December: the change on the day and the level at the close",
     "rows": [
-      ["S&amp;P 500", "{spx_close}", "{spx_day}"],
-      ["Nvidia", "USD {nvda_close}", "{nvda_day}"],
-      ["Oracle", "USD {orcl_close}", "{orcl_day}"],
-      ["10-year yield", "{ust10}", "{ust10_pp} pp"],
-      ["VIX", "{vix_close1}", "{vix_pts}"],
-      ["Brent oil", "USD {brent_close}", "{brent_day}"]
+      [
+        "S&amp;P 500",
+        "{spx_close}",
+        "{spx_day}"
+      ],
+      [
+        "Nvidia",
+        "USD {nvda_close}",
+        "{nvda_day}"
+      ],
+      [
+        "Oracle",
+        "USD {orcl_close}",
+        "{orcl_day}"
+      ],
+      [
+        "10-year yield",
+        "{ust10}",
+        "{ust10_pp} pp"
+      ],
+      [
+        "VIX",
+        "{vix_close1}",
+        "{vix_pts}"
+      ],
+      [
+        "Brent oil",
+        "USD {brent_close}",
+        "{brent_day}"
+      ]
+    ]
+  },
+  "next": {
+    "label": "What comes next",
+    "events": [
+      [
+        "Thursday, 17 December",
+        "ECB decision"
+      ],
+      [
+        "Thursday, after the close",
+        "Micron's results"
+      ],
+      [
+        "Friday, 18 December",
+        "Bank of Japan decision"
+      ]
     ]
   },
   "answer": {
     "question": "Is a bigger fall starting?",
-    "short": ["We think not.", "November's low came on a day of panic. On Tuesday the index closed lower without it: the VIX, the price of protection against falls, stayed below 30."],
-    "compare": {"fall": "What the S&amp;P 500 lost on the day of the low", "vix": "VIX at the close", "then": "20 Nov", "now": "15 Dec", "caption": "Source: Yahoo Finance, Cboe."},
+    "short": [
+      "We think not.",
+      "November's low came on a day of panic. On Tuesday the index closed lower without it: the VIX, the price of protection against falls, stayed below 30."
+    ],
+    "compare": {
+      "fall": "Fall on the day of the low",
+      "vix": "VIX at the close",
+      "then": "20 Nov",
+      "now": "15 Dec",
+      "caption": "Source: Yahoo Finance, Cboe."
+    },
     "changed_label": "Since Monday's edition",
     "changed": [
-      ["What is new.", "The selling has spread from AI stocks to the whole market. The index in which every company has the same weight fell {rsp_day_abs} on Tuesday, as much as the S&amp;P 500."],
-      ["Our condition.", "On Monday we wrote that we would be wrong if Oracle and Micron met expectations and AI stocks still fell. Oracle beat them, but Nvidia lost {nvda_day_abs}: half of the condition is met."]
+      [
+        "What is new.",
+        "The selling has spread from AI stocks to the whole market. The index in which every company has the same weight fell {rsp_day_abs} on Tuesday, as much as the S&amp;P&nbsp;500."
+      ],
+      [
+        "Our condition.",
+        "On Monday we wrote that we would be wrong if Oracle and Micron met expectations and AI stocks still fell. Oracle beat them, but Nvidia lost {nvda_day_abs}: half of the condition is met."
+      ]
     ],
     "means_label": "What it means",
     "means": [
-      ["For markets.", "All {sectors_down} sectors lost a little: investors are cutting risk, not running. We are wrong if the VIX closes above 30 by Friday, or if yields rise while stocks fall."],
-      ["For the investor.", "This autumn's fall belongs mostly to the large companies. Since October the S&amp;P 500 has lost {spx_dd_abs}, the equal-weight index only {rsp_since_record_abs}."]
+      [
+        "For markets.",
+        "All {sectors_down} sectors lost a little: investors are cutting risk, not running. We are wrong if the VIX closes above 30 by Friday, or if yields rise while stocks fall."
+      ],
+      [
+        "For the investor.",
+        "This autumn's fall belongs mostly to the large companies. Since October the S&amp;P&nbsp;500 has lost {spx_dd_abs}, the equal-weight index only {rsp_since_record_abs}."
+      ]
     ]
   },
-  "cta": {"title": "On the EconoBeats platform", "sub": "we publish the monitoring indicators and the reports on specific investment opportunities.", "button": "Explore the platform"},
-  "footer": {"note": "Model put together on 22 December 2026, after the event, to show the format; it was not sent. Prices at the close of 15 December 2026. Sources: BLS via Reuters and CNBC, US Treasury, Yahoo Finance, Cboe, Oracle. Not investment advice."},
-  "layout": {"chart_height": 240}
+  "cta": {
+    "title": "On the EconoBeats platform",
+    "sub": "we publish the monitoring indicators and the reports on specific investment opportunities.",
+    "button": "Explore the platform"
+  },
+  "footer": {
+    "note": "Model put together on 22 December 2026, after the event, to show the format; it was not sent. Prices at the close of 15 December 2026. Sources: BLS via Reuters and CNBC, US Treasury, Yahoo Finance, Cboe, Oracle. Not investment advice."
+  },
+  "layout": {
+    "chart_height": 300
+  }
 }
