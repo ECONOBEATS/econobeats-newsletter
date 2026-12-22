@@ -4,6 +4,12 @@ Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la e
 
 ## 2026-12-22 (produs nou: Market Update)
 
+### R30. Market Update are accentul roșu
+- **Motiv:** Robert, 22 dec. 2026, după ce a văzut modelul: „fa l cu rosu”.
+- **Schimbare:** `template/edition.css`: pe pagina `.update`, `--acc` e `#FF3B30` (roșu aprins, ales de noi ca pereche a portocaliului neon), cu strălucirea potrivită. `scripts/build.py`: `UPDATE_ACC`, folosit de graficul raportului; `line_svg` și `index_chart` primesc culoarea accentului. Legenda graficului din model spune „Roșu: de la închiderea de vineri”. Ediția de luni rămâne portocalie (reconstruită pe o copie: niciun roșu în pagină).
+- **Criteriu de reușită:** editorul recunoaște din prima raportul de urgență față de ediția de luni și nu cere altă nuanță.
+- **Neconfirmat:** nuanța exactă (`#FF3B30`); dacă roșul trebuie și în altă parte (lumina albastră din fundal a rămas albastră).
+
 ### R29. Un al doilea raport, la mijlocul săptămânii, doar la un eveniment semnificativ
 - **Motiv:** Robert, 22 dec. 2026: „Definește încă un raport de update (emergency update) care are rol de a fi trimis la mijlocul săptămânii, dar doar atunci când avem un eveniment semnificativ care s-a petrecut și despre care un investitor trebuie să aibă răspuns atunci și interpretare.”
 - **Schimbare:** `WORKFLOW.md`, pasul 10 (două porți: una măsurabilă, una a editorului; limite; pagina; pașii) și un rând nou la pasul 6. `scripts/update_check.py` (poarta A, cifrele raportului, `--history`). `scripts/week_numbers.py`: `compute` primește și alte capete decât vineri–vineri; ediția de luni dă aceleași cifre (comparat fișier cu fișier pe o copie a ediției din 21 dec.). `scripts/build.py`: folderele din `updates/` se construiesc cu `template/update.html.j2`, cu cifrele lor și cu limita de 480 de cuvinte. `scripts/render.mjs`: limita de cuvinte vine de la `build.py`. `template/edition.css`: tabelul zilei. `data/history/dgs10.csv` (randamentul la 10 ani, FRED). `updates/LOG.md`, `updates/2026-12-16/` (model, netrimis).

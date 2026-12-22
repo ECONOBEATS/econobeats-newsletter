@@ -15,7 +15,7 @@
       "Credem că investitorii s-au temut pentru economie, nu de dobânzi. Cine se teme de dobânzi vinde și obligațiuni; marți au fost cumpărate, de aceea randamentul lor a scăzut. Au pierdut toate cele {sectors_down} sectoare, cel mai mult energia și materialele, care depind de mersul economiei."
     ]
   },
-  "chart": {"kind": "line", "months": 3, "high_word": "Maxim", "caption": "Sursa: Yahoo Finance. Portocaliu: de la închiderea de vineri, 11 decembrie."},
+  "chart": {"kind": "line", "months": 3, "high_word": "Maxim", "caption": "Sursa: Yahoo Finance. Roșu: de la închiderea de vineri, 11 decembrie."},
   "react": {
     "head": ["La închiderea de marți, 15 decembrie", "Nivel", "Față de luni"],
     "rows": [

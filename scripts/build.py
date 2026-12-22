@@ -217,6 +217,7 @@ def fill(o, f):
 COL_MM = 93   # width of a body column: (210 − 2 × 9 side − 6 gap) / 2, as in template/edition.css
 LIGHT = {"ink": "#16181C", "ink2": "#5A6069", "bar": "#1060D0", "zero": "#C9CDD3"}
 ACC = "#FF6A00"
+UPDATE_ACC = "#FF3B30"   # the Market Update's accent is red, not orange (editor, 22 Dec 2026); the same value as .update in edition.css
 
 
 def bars_svg(vals, labels, lang, caption, width_mm, height, theme, highlight=None, notes=()):
@@ -294,7 +295,7 @@ MONTHS = {"ro": ["ian.", "feb.", "mar.", "apr.", "mai", "iun.", "iul.", "aug.", 
           "en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]}
 
 
-def line_svg(dates, closes, week_from, lang, caption, width_mm, height, theme, high_word):
+def line_svg(dates, closes, week_from, lang, caption, width_mm, height, theme, high_word, acc=ACC):
     """One line of daily closes. The highest close and the last close are named on the chart; the part of the
     line from `week_from` (the close the week is measured from) to the end is orange. Months along the bottom.
     Text is drawn at the page's text size (--sm, 9.6 pt) for a figure `width_mm` wide."""
@@ -322,14 +323,14 @@ def line_svg(dates, closes, week_from, lang, caption, width_mm, height, theme, h
     k = dates.index(week_from)
     stroke = 'fill="none" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"'
     o.append(f'<path d="{path(pts[:k + 1])}" stroke="{theme["bar"]}" {stroke}/>')
-    o.append(f'<path d="{path(pts[k:])}" stroke="{ACC}" {stroke}/>')
+    o.append(f'<path d="{path(pts[k:])}" stroke="{acc}" {stroke}/>')
     ih = closes.index(hi)                                 # the high: a dot and its name above it
     hx, hy = pts[ih]
     o.append(f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="6.5" fill="{theme["ink"]}" stroke="#fff" stroke-width="3"/>')
     o.append(f'<text x="{hx:.1f}" y="{hy - 14:.1f}" text-anchor="middle" font-size="{fs}" fill="{theme["ink"]}">'
              f'{high_word} <tspan font-weight="600">{fmt(hi, 0, lang)}</tspan></text>')
     ex, ey = pts[-1]                                      # the last close: an orange dot and the level beside it
-    o.append(f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="6.5" fill="{ACC}" stroke="#fff" stroke-width="3"/>')
+    o.append(f'<circle cx="{ex:.1f}" cy="{ey:.1f}" r="6.5" fill="{acc}" stroke="#fff" stroke-width="3"/>')
     o.append(f'<text x="{ex + 13:.1f}" y="{ey + fs * .35:.1f}" font-size="{fs}" font-weight="600" fill="{theme["ink"]}">{fmt(closes[-1], 0, lang)}</text>')
     o.append("</svg>")
     return "\n".join(o)
@@ -396,13 +397,13 @@ def index_series(edition_dir, numbers, months=6):
             if r["symbol"] == "^GSPC" and start <= r["date"] <= end.isoformat()]
 
 
-def index_chart(edition_dir, numbers, c, lang):
+def index_chart(edition_dir, numbers, c, lang, acc=ACC):
     """Market Pulse, in every edition: the S&P 500's daily closes over the last months, with the last high and the
     last close named and the week the edition is about in orange."""
     ch = c["chart"]
     rows = index_series(edition_dir, numbers, ch.get("months", 6))
     return line_svg([d for d, _ in rows], [v for _, v in rows], numbers["week_start_close"], lang, ch["caption"], COL_MM,
-                    c.get("layout", {}).get("chart_height", 300), LIGHT, ch["high_word"])
+                    c.get("layout", {}).get("chart_height", 300), LIGHT, ch["high_word"], acc)
 
 
 def days_chart(numbers, c, lang):
@@ -443,7 +444,7 @@ def build_update(edition_dir, lang):
     os.makedirs(out_dir, exist_ok=True)
     rel = os.path.relpath(ROOT, out_dir)
     html = env.get_template("update.html.j2").render(
-        lang=lang, c=c, chart_svg=index_chart(edition_dir, numbers, c, lang),
+        lang=lang, c=c, chart_svg=index_chart(edition_dir, numbers, c, lang, UPDATE_ACC),
         css_href=f"{rel}/template/edition.css", logo_href=f"{rel}/brand/logo.png")
     name = f"market-update-{date}-{lang}"
     html_path = os.path.join(out_dir, name + ".html")

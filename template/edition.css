@@ -108,7 +108,12 @@ figcaption { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
 .explain p + p { margin-top: 2.2mm; }   /* the explanation built under the index chart */
 .explain b { color: var(--ink); }
 
-/* ---------- Market Update (template/update.html.j2): how the market answered, one line per asset ----------
+/* ---------- Market Update (template/update.html.j2) ----------
+   its accent is red where the Monday edition's is orange, so the two are told apart at a glance (the editor asked for red,
+   22 Dec 2026); the name "Market Update" on the cover says it in words. Same value as UPDATE_ACC in scripts/build.py. */
+.update { --acc: #FF3B30; --glow: rgba(255, 59, 48, .55); }
+
+/* how the market answered, one line per asset ----------
    name, level at the close, change on the day; the change carries its sign, so nothing is said by colour */
 .react .row { display: grid; grid-template-columns: minmax(0, 1fr) 22mm 24mm; align-items: baseline; padding: 1.15mm 0; }
 .react .row span { white-space: nowrap; }

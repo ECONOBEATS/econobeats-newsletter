@@ -131,7 +131,7 @@ Ordinea de lucru pentru o ediție nouă, cu ce s-a învățat la primele două (
 
 Al doilea produs, pe lângă ediția de luni. Editorul, 22 dec. 2026: „Definește încă un raport de update (emergency update) care are rol de a fi trimis la mijlocul săptămânii, dar doar atunci când avem un eveniment semnificativ care s-a petrecut și despre care un investitor trebuie să aibă răspuns atunci și interpretare.”
 
-De la editor vin: că raportul există, că se trimite la mijlocul săptămânii, doar la un eveniment semnificativ, și că dă un răspuns și o interpretare. **Pragurile porții A sunt confirmate de editor** (22 dec. 2026: „Păstrează pragurile”, la întrebarea dacă rămân cele care dau cam trei rapoarte pe an într-un an obișnuit). Restul acestui pas (numele „Market Update”, lista evenimentelor fără mișcare de preț, limitele, pagina, limita de cuvinte) e propunerea noastră și rămâne **neconfirmat** până o vede editorul; ce corectează el devine regulă, cu numărul ei.
+De la editor vin: că raportul există, că se trimite la mijlocul săptămânii, doar la un eveniment semnificativ, și că dă un răspuns și o interpretare. **Pragurile porții A sunt confirmate de editor** (22 dec. 2026: „Păstrează pragurile”, la întrebarea dacă rămân cele care dau cam trei rapoarte pe an într-un an obișnuit). Restul acestui pas (numele „Market Update”, lista evenimentelor fără mișcare de preț, limitele, structura paginii, limita de cuvinte) e propunerea noastră și rămâne **neconfirmat** până o vede editorul; ce corectează el devine regulă, cu numărul ei.
 
 ### Când se scrie: două porți, amândouă obligatorii
 
@@ -162,7 +162,7 @@ Un singur „nu” oprește raportul: evenimentul intră în ediția de luni. Fi
 
 ### Ce conține pagina
 
-O pagină A4, pe aceeași identitate ca ediția de luni (aceleași fonturi, culori, carduri; `template/update.html.j2`, stilurile în `template/edition.css`). Cel mult 480 de cuvinte, cu un sfert mai puțin decât ediția de luni. Fiecare cifră vine din `data/numbers.json`, ca `{nume}`.
+O pagină A4, pe aceeași identitate ca ediția de luni (aceleași fonturi și carduri; `template/update.html.j2`, stilurile în `template/edition.css`), cu o singură deosebire de culoare. **[R30]** Accentul e **roșu** (`#FF3B30`), nu portocaliu: a doua parte a titlului mare, începuturile de paragraf din cardul negru, butonul și porțiunea marcată pe grafic. Editorul, 22 dec. 2026: „fă-l cu roșu”. Ediția de luni rămâne portocalie; negrul, albul și albastrul siglei nu se schimbă. Roșul e semnul produsului, nu al unei scăderi: sensul unei mișcări se spune tot prin semn și cuvinte. Cel mult 480 de cuvinte, cu un sfert mai puțin decât ediția de luni. Fiecare cifră vine din `data/numbers.json`, ca `{nume}`.
 
 - **Coperta:** „Market Update” și data trimiterii; titlul mare e răspunsul, nu știrea; trei carduri: ce s-a întâmplat, de ce, ce urmează (următoarele evenimente cu dată).
 - **Stânga, „What Happened”:** titlul cu cifrele mișcării; graficul S&P 500 pe trei luni, cu maximul și ultima închidere numite și zilele de la închiderea de vineri în portocaliu; tabelul zilei (șase rânduri: nivelul și schimbarea din zi, cu semn); două paragrafe: cauza spusă întâi (R26), mecanismul într-o propoziție (R27), ce e interpretare începe cu „Credem că”.
