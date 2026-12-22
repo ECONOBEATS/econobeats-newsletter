@@ -1,0 +1,147 @@
+{
+  "model": true,
+  "date_long": "Tuesday, 22 December 2026",
+  "kicker": "Market Update · <b>Example, not sent</b> · Tuesday, 22 December 2026",
+  "headline": "Four rises in a row. <em>Yields are back above 5%.</em>",
+  "deck": "The S&amp;P 500 closed at {spx_close} on Monday, its fourth rise in a row, and has won back almost half of its fall. The 10-year yield is above 5% again.",
+  "what": {
+    "title": "The S&amp;P 500 is up {rebound_abs} from its low. It is {spx_dd_abs} below its high.",
+    "chain_label": "Stocks up, yields up",
+    "chain": [
+      [
+        "The figure.",
+        "The US 10-year yield closed at {ust10} on Monday, its first close above 5% since 8 December."
+      ],
+      [
+        "What usually follows.",
+        "Higher yields make companies' borrowing dearer and bonds more attractive than stocks. Normally, that weighs on share prices."
+      ],
+      [
+        "What followed on Monday.",
+        "The S&amp;P 500 rose {spx_day_abs}. Ten of its 11 sectors gained, led by large technology companies and energy."
+      ],
+      [
+        "What we think.",
+        "A 5% yield is nothing new: on the day of October's record it was {ust10_record_day}. What matters is whether it climbs further: that depends on Wednesday's inflation."
+      ]
+    ]
+  },
+  "chart": {
+    "kind": "line",
+    "months": 3,
+    "high_word": "High",
+    "mark_label": "Low of 15 December",
+    "orange_from_low": true,
+    "caption": "Orange: since the low of 15 December."
+  },
+  "react": {
+    "head": "Monday, 21 December: the change on the day and the level at the close",
+    "rows": [
+      [
+        "S&amp;P 500",
+        "{spx_close}",
+        "{spx_day}"
+      ],
+      [
+        "Nvidia",
+        "USD {nvda_close}",
+        "{nvda_day}"
+      ],
+      [
+        "10-year yield",
+        "{ust10}",
+        "{ust10_pp} pp"
+      ],
+      [
+        "2-year yield",
+        "{ust2}",
+        "{ust2_pp} pp"
+      ],
+      [
+        "VIX",
+        "{vix_close1}",
+        "{vix_pts}"
+      ],
+      [
+        "Brent oil",
+        "USD {brent_close}",
+        "{brent_day}"
+      ]
+    ]
+  },
+  "next": {
+    "label": "What comes next",
+    "events": [
+      [
+        "Tuesday, 22 December",
+        "Consumer confidence"
+      ],
+      [
+        "Wednesday, 23 December",
+        "November PCE inflation"
+      ],
+      [
+        "Thursday, 24 December",
+        "Markets close early"
+      ]
+    ]
+  },
+  "answer": {
+    "question": "Do 5% yields stop the recovery?",
+    "short": [
+      "We think not.",
+      "Since the low, yields and stocks have risen together. The VIX, the price of protection against falls, is far lower."
+    ],
+    "compare": {
+      "then": "15 Dec",
+      "now": "21 Dec",
+      "rows": [
+        [
+          "VIX at the close",
+          "vix"
+        ],
+        [
+          "S&amp;P 500, below its high",
+          "below_record"
+        ],
+        [
+          "10-year yield",
+          "y10"
+        ]
+      ]
+    },
+    "changed_label": "Since Monday's edition",
+    "changed": [
+      [
+        "What is new.",
+        "The 10-year yield has crossed 5% and Brent oil has risen to USD {brent_close}, as attacks on tankers in the Persian Gulf go on. Dear oil lifts inflation. The probability of a Fed rate rise in January stayed at {fed_hike_pct}."
+      ],
+      [
+        "Our condition.",
+        "On Monday we wrote that we would be wrong if the S&amp;P 500 closed below {prior_low_level} in the next three months. The index is {rebound_abs} above it."
+      ]
+    ],
+    "means_label": "What it means",
+    "means": [
+      [
+        "For markets.",
+        "Wednesday brings inflation excluding food and energy, forecast at 3.3%; a higher figure would lift yields. We are wrong if, by Monday's edition, the S&amp;P&nbsp;500 closes below {rebound_half}: it would have lost half of its rise."
+      ],
+      [
+        "For the investor.",
+        "The week is short, with few participants: an unexpected figure can move prices more than usual."
+      ]
+    ]
+  },
+  "cta": {
+    "title": "On the EconoBeats platform",
+    "sub": "we publish the monitoring indicators and the reports on specific investment opportunities.",
+    "button": "Explore the platform"
+  },
+  "footer": {
+    "note": "An example of the format on today's data, not sent: at the close of 21 December 2026 no Market Update threshold was crossed. Prices at the close of 21 December 2026. Sources: US Treasury, Yahoo Finance, Cboe, BEA, NYSE, Conference Board, Trading Economics, Investrade, The Edge, Eurasia Business News. Not investment advice."
+  },
+  "layout": {
+    "chart_height": 300
+  }
+}

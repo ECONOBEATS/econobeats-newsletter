@@ -254,23 +254,25 @@ Pagina spune: „A scăzut din cauza dobânzilor. Marți, prețurile de producț
 
 | Ce a spus | Corectura | Pasul care răspunde | Stare |
 |---|---|---|---|
-| „Defineste inca un raport de update (emergency update) care are rol de a fi trimis la mijlocul saptamanii dar daor atunci cand avem un eveniment semnificativ care s a petrecut si despre care un investotior trebuie sa aiba raspuns atunci si intrepretare” | produs nou, „Market Update”: două porți (una măsurabilă, una a editorului), pagina lui, pașii, jurnalul deciziilor și un model pe evenimentul din 15 dec. 2026 (`updates/2026-12-16/`, netrimis) | 10 | definit; formatul așteaptă părerea editorului |
+| „Defineste inca un raport de update (emergency update) care are rol de a fi trimis la mijlocul saptamanii dar daor atunci cand avem un eveniment semnificativ care s a petrecut si despre care un investotior trebuie sa aiba raspuns atunci si intrepretare” | produs nou, „Market Update”: două porți (una măsurabilă, una a editorului), pagina lui, pașii, jurnalul deciziilor și un model pe evenimentul din 15 dec. 2026 (`updates/2026-12-16/`, netrimis; înlocuit pe 22 dec. de exemplul pe datele zilei, R35) | 10 | definit; formatul așteaptă părerea editorului |
 | „Păstrează pragurile” (la întrebarea: „Rămân pragurile care dau cam trei rapoarte pe an într-un an obișnuit?”) | pragurile porții A rămân cele din `scripts/update_check.py`; marcate „confirmate” în `WORKFLOW.md`, pasul 10 | 10 | confirmat |
 | „fa l cu rosu” (despre modelul de Market Update), apoi „ma refeream la culoarea de fundal” | întâi am făcut roșu accentul (greșit înțeles); corectat: lumina din fundalul suprafețelor negre e roșie în loc de albastră, iar accentul a rămas portocaliu; ediția de luni neschimbată | 10 (**R30**) | aplicat; nuanța așteaptă părerea lui |
 | „fa putin mai dinamic formatul, vino cu explicatie in plus si clara. Pastreaza in mare parte informatia” | săgeți între cardurile copertei; minimul anterior marcat pe grafic; cifrele zilei ca grilă în locul tabelului; răspunsul mare, singur pe rând; comparație desenată noiembrie / marți; cauza explicată în patru pași (cifra, ce urmează de obicei, ce a urmat, ce credem); informația păstrată, fără blocul „Ce urmărim” | 10 (**R31**) | aplicat; așteaptă părerea lui |
 | „schimba formatul putin mai mult” | scheletul paginii e altul decât al ediției de luni: cifrele zilei pe copertă, pe o bandă de sticlă; corpul în trei benzi pe toată lățimea (grafic lângă explicația pe pași; „Ce urmează” ca rând de date; cardul negru cu întrebarea, răspunsul și trei coloane); informația aceeași | 10 (**R32**) | aplicat; așteaptă părerea lui |
 | „sursele pune le doar jos” | „Sursa: …” scoasă de sub grafic și de sub comparație; toate sursele sunt în nota din subsol; sub grafic rămâne doar cheia culorii; ediția de luni neschimbată, confirmat de el: „Doar pe Market Update” | 10 (**R33**) | aplicat |
 | „e ciudat ca luni arata asa graficul si acum il prezinti ca si cum n ar fi urcat” (cu graficul ediției de luni, S&P 500 la 7.301) | exemplul e pe evenimentul din 15 dec., dinaintea urcării, dar pagina nu o spunea destul de vizibil; acum scrie în portocaliu „Exemplu pe 15 decembrie, netrimis”, iar subsolul spune că de atunci indicele a urcat cu 5,9% | 10 (**R34**) | aplicat |
+| „Refă pe datele de azi” | exemplul e acum pe închiderea de luni, 21 dec. (`updates/2026-12-22/`): patru creșteri la rând, randamentul la 10 ani iar peste 5%; pe pagină scrie „Exemplu, netrimis” și că niciun prag nu s-a deschis; primul exemplu rămâne în istoricul git | 10 (**R35**) | aplicat; formatul așteaptă părerea lui |
 
 ### De văzut cu editorul
 
 - Numele: „Market Update” (el a spus „raport de update”, „emergency update”).
-- Pagina din model: tabelul zilei, „Față de ediția de luni”, „Ce urmărim”; fără indicele de sentiment.
+- Pagina din exemplu (benzile din R32): cifrele zilei pe copertă, graficul cu pașii explicației, „Ce urmează”, cardul cu întrebarea; fără indicele de sentiment.
 - Cine apasă pe „trimite” și până la ce oră.
 
 ### Evaluare proprie (nu e feedback extern)
 
-- Modelul a fost scris pe 22 dec., cu o săptămână după eveniment. Am folosit doar date până la închiderea din 15 dec., dar judecata („Credem că nu”) e a cuiva care știa că bursa a urcat apoi cu 5,9%. Un raport adevărat se scrie fără acest avantaj.
+- Exemplul din 22 dec. (R35) e pe o zi fără eveniment: întrebarea („Opresc dobânzile de 5% revenirea bursei?”) e aleasă de noi ca să umple formatul, nu impusă de piață. Arată cum arată pagina, nu cât de bine alegem momentul.
+- Primul model a fost scris pe 22 dec., cu o săptămână după eveniment. Am folosit doar date până la închiderea din 15 dec., dar judecata („Credem că nu”) e a cuiva care știa că bursa a urcat apoi cu 5,9%. Un raport adevărat se scrie fără acest avantaj.
 - „Credem că investitorii s-au temut pentru economie, nu de dobânzi” se sprijină pe o singură zi (randamente în scădere, energia și materialele cel mai jos). E o interpretare, marcată ca atare.
 - Cifra prețurilor de producție vine din două relatări, nu din comunicatul BLS.
 

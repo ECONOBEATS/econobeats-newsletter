@@ -4,6 +4,14 @@ Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la e
 
 ## 2026-12-22 (produs nou: Market Update)
 
+### R35. Exemplul de Market Update, refăcut pe datele zilei
+- **Motiv:** Robert, 22 dec. 2026, după R34: „Refă pe datele de azi”. Exemplul pe evenimentul din 15 dec. arăta o piață care între timp urcase.
+- **Schimbare:** `updates/2026-12-16/` a devenit `updates/2026-12-22/`, cu datele descărcate azi (închiderea de luni, 21 dec.): S&P 500 la 7.349 (+0,7%, a patra creștere la rând, +6,6% de la minimul din 15 dec.), randamentul la 10 ani la 5,02% (prima închidere peste 5% din 8 dec.). Întrebarea: „Opresc dobânzile de 5% revenirea bursei? Credem că nu.”, cu pragul „sub 7.121 până la ediția de luni”. Pe grafic, portocaliul pornește de la minim (`chart.orange_from_low`), iar comparația din card e 15 dec. față de 21 dec. pe trei măsuri alese din conținut (`answer.compare.rows`: VIX, distanța sub maxim, randamentul la 10 ani). `update_check.py` scrie în plus `update.now`, `update.rebound_from_prior_low`, `update.spx_rises_in_a_row`, `update.y10_on_spx_record_day`.
+- **Ce spune pagina despre sine:** „Exemplu, netrimis” în portocaliu și, în subsol, că la închiderea din 21 dec. niciun prag nu s-a deschis. Un raport adevărat nu s-ar fi scris azi.
+- **Ce nu am pus pe pagină:** cauza creșterii de luni (relatările se contrazic: „acțiuni AI” după AP, dar producătorii de cipuri au scăzut) și explicația „Fed” pentru randamente (probabilitatea majorării din ianuarie a rămas 84%). Detalii în `updates/2026-12-22/sources.md`.
+- **Lecție nouă:** schimbarea pe o zi a unui fond nu se folosește în ziua dividendului (`WORKFLOW.md`, pasul 10, „Fondurile, în ziua dividendului”): fondurile sectoriale arătau 5 din 11 în scădere, relatările unul singur.
+- **Verificare:** RO 439 de cuvinte, EN 449 (limita 480); 9,5 și 10,4 mm liberi; nimic tăiat; o pagină fiecare. Ediția de luni, reconstruită dintr-o copie, e identică pixel cu pixel; `editions/` neatins.
+
 ### R34. Exemplul de Market Update spune că e exemplu și ce a urmat
 - **Motiv:** Robert, 22 dec. 2026, cu graficul ediției de luni (S&P 500 la 7.301, +5,9% de la minimul de marți) alături: „e ciudat ca luni arata asa graficul si acum il prezinti ca si cum n ar fi urcat”. Exemplul e scris pe evenimentul din 15 dec., cu datele tăiate la acea zi; „Model, netrimis” era un rând gri, ușor de trecut cu vederea, așa că pagina se citea ca raportul de azi.
 - **Schimbare:** lângă dată scrie în portocaliu „Exemplu pe 15 decembrie, netrimis”; nota din subsol începe cu „Exemplu de format pe evenimentul din 15 decembrie 2026, scris ulterior și netrimis. De atunci, S&P 500 a urcat cu 5,9%, la 7.301 (18 decembrie).” Conținutul exemplului nu s-a schimbat.

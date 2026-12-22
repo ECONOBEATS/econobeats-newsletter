@@ -3,7 +3,7 @@
 
     python3 scripts/build.py editions/2026-12-14            # every content.<lang>.json found
     python3 scripts/build.py editions/2026-12-14 ro
-    python3 scripts/build.py updates/2026-12-16             # a mid-week Market Update (WORKFLOW.md, step 10)
+    python3 scripts/build.py updates/2026-12-22             # a mid-week Market Update (WORKFLOW.md, step 10)
 
 Reads   <edition>/content.<lang>.json, <edition>/data/numbers.json, <edition>/data/sentiment.json,
         <edition>/data/sentiment_index.json (scripts/sentiment_index.py) and, when the edition has one,
@@ -180,6 +180,12 @@ def update_figures(numbers, lang):
         f["prior_low_day_abs"] = fmt(abs(pl["day_pct"]), 1, lang) + "%"
         if pl["vix"] is not None:
             f["prior_low_vix1"] = fmt(pl["vix"], 1, lang)
+        if pl.get("below_record_pct") is not None:
+            f["prior_low_dd_abs"] = fmt(pl["below_record_pct"], 1, lang) + "%"
+    rb = u.get("rebound_from_prior_low")
+    if rb:                                                # how much has been won back since that low, and the half-way level
+        f["rebound_abs"] = fmt(rb["pct"], 1, lang) + "%"
+        f["rebound_half"] = fmt(rb["half_level"], 0, lang)
     f["spx_2d_abs"] = fmt(abs(u["spx_two_sessions_pct"]), 1, lang) + "%"
     f["spx_dd_abs"] = fmt(abs(facts["spx_record_close"]["drawdown_pct"]), 1, lang) + "%"
     f["spx_record"] = fmt(facts["spx_record_close"]["level"], 0, lang)
@@ -193,6 +199,8 @@ def update_figures(numbers, lang):
             f[k + "_bp_abs"] = str(abs(y["change_bp"]))
             f[k + "_pp"] = fmt(y["change_bp"] / 100, 2, lang, sign=True) if y["change_bp"] else fmt(0, 2, lang)
     f["sectors_down"] = str(u["sector_funds_down"])
+    if u.get("y10_on_spx_record_day") is not None:        # the 10-year yield on the day of the S&P 500's record close
+        f["ust10_record_day"] = fmt(u["y10_on_spx_record_day"], 2, lang) + "%"
     fed = facts.get("fed_next_meeting")
     if fed:                                               # the futures-implied chance of a 25-point move at the next meeting
         f["fed_hike_pct"] = "%d%%" % fed["hike_25bp_pct"]
@@ -401,12 +409,12 @@ def index_series(edition_dir, numbers, months=6):
             if r["symbol"] == "^GSPC" and start <= r["date"] <= end.isoformat()]
 
 
-def index_chart(edition_dir, numbers, c, lang, acc=ACC, mark=None):
+def index_chart(edition_dir, numbers, c, lang, acc=ACC, mark=None, orange_from=None):
     """Market Pulse, in every edition: the S&P 500's daily closes over the last months, with the last high and the
     last close named and the week the edition is about in orange."""
     ch = c["chart"]
     rows = index_series(edition_dir, numbers, ch.get("months", 6))
-    return line_svg([d for d, _ in rows], [v for _, v in rows], numbers["week_start_close"], lang, ch["caption"], COL_MM,
+    return line_svg([d for d, _ in rows], [v for _, v in rows], orange_from or numbers["week_start_close"], lang, ch["caption"], COL_MM,
                     c.get("layout", {}).get("chart_height", 300), LIGHT, ch["high_word"], acc, mark)
 
 
@@ -441,7 +449,7 @@ def compare_svg(groups, lang, width_mm=CARD_MM):
     W = 660
     fs = round(9.6 * W / (width_mm / 25.4 * 72), 1)
     pitch, x0 = fs * 1.3, fs * 3.6
-    room = fs * 3.2                                       # for the value after the longest bar
+    room = fs * (.62 * max(len(tx) for _, rows in groups for _, _, tx in rows) + .7)   # for the value after the longest bar
     o, yy = [], fs
     for title, rows in groups:
         o.append(f'<text x="0" y="{yy:.1f}" font-size="{fs}" fill="#B4B8BF">{title}</text>')
@@ -478,17 +486,20 @@ def build_update(edition_dir, lang):
     mark = (pl["level"], c["chart"]["mark_label"]) if pl and c["chart"].get("mark_label") else None
     cmp_svg = ""
     if pl and c["answer"].get("compare"):
-        t, spx, vix = c["answer"]["compare"], u["day"]["^GSPC"], u["day"]["^VIX"]
-        cmp_svg = compare_svg([
-            (t["fall"], [(t["then"], abs(pl["day_pct"]), fmt(abs(pl["day_pct"]), 1, lang) + "%"),
-                         (t["now"], abs(spx["pct"]), fmt(abs(spx["pct"]), 1, lang) + "%")]),
-            (t["vix"], [(t["then"], pl["vix"], fmt(pl["vix"], 1, lang)), (t["now"], vix["close"], fmt(vix["close"], 1, lang))]),
-        ], lang)
+        # the day of that low against the day the update is about, on the measures the content lists:
+        # day_fall (the day's loss), vix, below_record (distance under the record close), y10 (the 10-year yield)
+        t, now = c["answer"]["compare"], u["now"]
+        shape = {"day_fall": lambda d: (abs(d["day_pct"]), fmt(abs(d["day_pct"]), 1, lang) + "%"),
+                 "vix": lambda d: (d["vix"], fmt(d["vix"], 1, lang)),
+                 "below_record": lambda d: (d["below_record_pct"], fmt(d["below_record_pct"], 1, lang) + "%"),
+                 "y10": lambda d: (d["y10"], fmt(d["y10"], 2, lang) + "%")}
+        cmp_svg = compare_svg([(title, [(t["then"],) + shape[m](pl), (t["now"],) + shape[m](now)]) for title, m in t["rows"]], lang)
     out_dir = os.path.join(edition_dir, "build")
     os.makedirs(out_dir, exist_ok=True)
     rel = os.path.relpath(ROOT, out_dir)
     html = env.get_template("update.html.j2").render(
-        lang=lang, c=c, chart_svg=index_chart(edition_dir, numbers, c, lang, mark=mark), cmp_svg=cmp_svg,
+        lang=lang, c=c, chart_svg=index_chart(edition_dir, numbers, c, lang, mark=mark,
+                              orange_from=pl["date"] if pl and c["chart"].get("orange_from_low") else None), cmp_svg=cmp_svg,
         css_href=f"{rel}/template/edition.css", logo_href=f"{rel}/brand/logo.png")
     name = f"market-update-{date}-{lang}"
     html_path = os.path.join(out_dir, name + ".html")

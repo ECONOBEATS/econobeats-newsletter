@@ -16,7 +16,7 @@ Al doilea produs: **Market Update**, raportul de urgență de la mijlocul săpt�
 | `editions/<data>/data/` | datele descărcate (închideri zilnice, date la 30 de minute, randamente oficiale), `numbers.json` și `sentiment.json` (sondajul AAII al săptămânii, copiat de mână, cu sursa) |
 | `editions/<data>/sources.md` | ora-limită, sursa fiecărei cifre, temele comparate, textul temei așa cum a fost publicat |
 | `editions/<data>/market-outlook-<data>-<limbă>.pdf` | documentul final |
-| `updates/<data trimiterii>/` | un Market Update: aceleași fișiere ca o ediție (`content.<limbă>.json`, `data/`, `sources.md`, `market-update-<data>-<limbă>.pdf`); `updates/2026-12-16/` e modelul, netrimis |
+| `updates/<data trimiterii>/` | un Market Update: aceleași fișiere ca o ediție (`content.<limbă>.json`, `data/`, `sources.md`, `market-update-<data>-<limbă>.pdf`); `updates/2026-12-22/` e exemplul, netrimis |
 | `updates/LOG.md` | de fiecare dată când s-a deschis poarta A: ce a declanșat-o, cele trei răspunsuri ale porții B, decizia |
 | `template/` | șabloanele paginilor (`edition.html.j2` pentru ediția de luni, `update.html.j2` pentru Market Update) și stilurile comune (`edition.css`) |
 | `brand/` | sigla și fontul Geist, copiate din repo-ul platformei |
@@ -48,15 +48,15 @@ python3 scripts/build.py editions/2026-12-21
 Market Update (doar când cele două porți din `WORKFLOW.md`, pasul 10, sunt trecute):
 
 ```bash
-python3 scripts/fetch_data.py updates/2026-12-16
+python3 scripts/fetch_data.py updates/2026-12-22
 ```
 
 ```bash
-python3 scripts/update_check.py updates/2026-12-16            # poarta A și tabelul zilei; cu --write scrie data/numbers.json
+python3 scripts/update_check.py updates/2026-12-22            # poarta A și tabelul zilei; cu --write scrie data/numbers.json
 ```
 
 ```bash
-python3 scripts/build.py updates/2026-12-16
+python3 scripts/build.py updates/2026-12-22
 ```
 
 ```bash

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Market Update, the mid-week report: is there a reason to write one, and the figures it may quote.
 
-    python3 scripts/update_check.py updates/2026-12-16            # prints the triggers and the day's table
-    python3 scripts/update_check.py updates/2026-12-16 --write    # also writes data/numbers.json
+    python3 scripts/update_check.py updates/2026-12-22            # prints the triggers and the day's table
+    python3 scripts/update_check.py updates/2026-12-22 --write    # also writes data/numbers.json
     python3 scripts/update_check.py --history                     # how often each trigger fired since 2003
 
 The folder is named after the day the update is sent; it is about the last close before that day
@@ -111,8 +111,19 @@ def compute(update_dir):
     back = days[max(0, i - LOW_WINDOW):i]
     pl = min(back, key=lambda d: daily["^GSPC"][d])
     k = days.index(pl)
+    below_record = lambda j: round((1 - spx[j] / max(spx[:j + 1])) * 100, 2)
     prior_low = {"date": pl.isoformat(), "level": round(spx[k], 2), "day_pct": round((spx[k] / spx[k - 1] - 1) * 100, 2),
-                 "vix": vix[k], "below": spx[i] < spx[k]}
+                 "vix": vix[k], "y10": y10[k], "below_record_pct": below_record(k), "below": spx[i] < spx[k]}
+    # the same measures at this close, and how much of the fall to that low has been won back since
+    now = {"vix": vix[i], "y10": y10[i], "below_record_pct": below_record(i), "day_pct": round((spx[i] / spx[i - 1] - 1) * 100, 2)}
+    rebound = None
+    if spx[i] > spx[k]:
+        rebound = {"pct": round((spx[i] / spx[k] - 1) * 100, 2), "half_level": round((spx[i] + spx[k]) / 2, 2),
+                   "recovered_pct": round((spx[i] - spx[k]) / (max(spx[:k + 1]) - spx[k]) * 100, 1)}
+    up = 0                                                # sessions in a row the S&P 500 has closed higher
+    while i - up > 0 and spx[i - up] > spx[i - up - 1]:
+        up += 1
+    y10_higher = [d for j, d in enumerate(days[:i]) if y10[j] is not None and y10[i] is not None and y10[j] >= y10[i]]
     yields = {}
     for tenor in ("2 Yr", "10 Yr", "30 Yr"):
         if close in tsy and prev in tsy:
@@ -128,7 +139,9 @@ def compute(update_dir):
         "sent": os.path.basename(os.path.normpath(update_dir)), "close": close.isoformat(), "previous_close": prev.isoformat(),
         "since": start.isoformat(), "fired": bool(fired), "triggers": [{"rule": k, "what": w} for k, w in fired],
         "day": day, "yields_day": yields,
-        "prior_six_month_low": prior_low,
+        "prior_six_month_low": prior_low, "now": now, "rebound_from_prior_low": rebound, "spx_rises_in_a_row": up,
+        "y10_highest_close_since": max(y10_higher).isoformat() if y10_higher else None,
+        "y10_on_spx_record_day": y10[days.index(record)],
         "spx_two_sessions_pct": round((spx[i] / spx[i - 2] - 1) * 100, 2),
         "spx_lowest_close_since": max(lows).isoformat() if lows else None,
         "sector_funds_down": sum(1 for f in funds if f in day and day[f]["pct"] < 0),
