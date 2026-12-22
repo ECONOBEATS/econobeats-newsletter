@@ -51,7 +51,7 @@ S&P 500 a închis marți la 6.893, sub minimul din noiembrie. E cea mai joasă �
 
 **What Happened. S&P 500 a pierdut 2,4% în două zile. E cu 11,8% sub maxim.**
 
-Graficul: S&P 500 pe trei luni, cu „Maxim 7.819”, linia punctată „Minimul din noiembrie 6.910” și ultima închidere, 6.893. Sursa: Yahoo Finance. Portocaliu: de la închiderea de vineri, 11 decembrie.
+Graficul: S&P 500 pe trei luni, cu „Maxim 7.819”, linia punctată „Minimul din noiembrie 6.910” și ultima închidere, 6.893. Portocaliu: de la închiderea de vineri, 11 decembrie.
 
 **De ce a scăzut**
 
@@ -70,7 +70,7 @@ Graficul: S&P 500 pe trei luni, cu „Maxim 7.819”, linia punctată „Minimul
 
 Minimul din noiembrie a venit într-o zi de panică. Marți, indicele a coborât mai jos fără ea: VIX, prețul protecției la scăderi, a rămas sub 30.
 
-Comparația: Scăderea din ziua minimului: 20 nov. 3,7%, 15 dec. 1,3%; VIX la închidere: 20 nov. 35,9, 15 dec. 25,4. Sursa: Yahoo Finance, Cboe.
+Comparația: Scăderea din ziua minimului: 20 nov. 3,7%, 15 dec. 1,3%; VIX la închidere: 20 nov. 35,9, 15 dec. 25,4.
 
 **Față de ediția de luni**
 
@@ -103,7 +103,7 @@ The S&P 500 closed at 6,893 on Tuesday, below its November low. It is the lowest
 
 **What Happened. S&P 500: down 2.4% in two days, 11.8% below its high.**
 
-The chart: the S&P 500 over three months, with "High 7,819", the dashed line "November low 6,910" and the last close, 6,893. Source: Yahoo Finance. Orange: since the close of Friday, 11 December.
+The chart: the S&P 500 over three months, with "High 7,819", the dashed line "November low 6,910" and the last close, 6,893. Orange: since the close of Friday, 11 December.
 
 **Why it fell**
 
@@ -122,7 +122,7 @@ The chart: the S&P 500 over three months, with "High 7,819", the dashed line "No
 
 November's low came on a day of panic. On Tuesday the index closed lower without it: the VIX, the price of protection against falls, stayed below 30.
 
-The comparison: Fall on the day of the low: 20 Nov 3.7%, 15 Dec 1.3%; VIX at the close: 20 Nov 35.9, 15 Dec 25.4. Source: Yahoo Finance, Cboe.
+The comparison: Fall on the day of the low: 20 Nov 3.7%, 15 Dec 1.3%; VIX at the close: 20 Nov 35.9, 15 Dec 25.4.
 
 **Since Monday's edition**
 

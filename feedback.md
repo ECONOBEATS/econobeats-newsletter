@@ -259,6 +259,7 @@ Pagina spune: „A scăzut din cauza dobânzilor. Marți, prețurile de producț
 | „fa l cu rosu” (despre modelul de Market Update), apoi „ma refeream la culoarea de fundal” | întâi am făcut roșu accentul (greșit înțeles); corectat: lumina din fundalul suprafețelor negre e roșie în loc de albastră, iar accentul a rămas portocaliu; ediția de luni neschimbată | 10 (**R30**) | aplicat; nuanța așteaptă părerea lui |
 | „fa putin mai dinamic formatul, vino cu explicatie in plus si clara. Pastreaza in mare parte informatia” | săgeți între cardurile copertei; minimul anterior marcat pe grafic; cifrele zilei ca grilă în locul tabelului; răspunsul mare, singur pe rând; comparație desenată noiembrie / marți; cauza explicată în patru pași (cifra, ce urmează de obicei, ce a urmat, ce credem); informația păstrată, fără blocul „Ce urmărim” | 10 (**R31**) | aplicat; așteaptă părerea lui |
 | „schimba formatul putin mai mult” | scheletul paginii e altul decât al ediției de luni: cifrele zilei pe copertă, pe o bandă de sticlă; corpul în trei benzi pe toată lățimea (grafic lângă explicația pe pași; „Ce urmează” ca rând de date; cardul negru cu întrebarea, răspunsul și trei coloane); informația aceeași | 10 (**R32**) | aplicat; așteaptă părerea lui |
+| „sursele pune le doar jos” | „Sursa: …” scoasă de sub grafic și de sub comparație; toate sursele sunt în nota din subsol; sub grafic rămâne doar cheia culorii; ediția de luni neschimbată | 10 (**R33**) | aplicat |
 
 ### De văzut cu editorul
 

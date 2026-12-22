@@ -4,6 +4,12 @@ Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la e
 
 ## 2026-12-22 (produs nou: Market Update)
 
+### R33. Market Update: sursele doar în subsol
+- **Motiv:** Robert, 22 dec. 2026, despre pagina în benzi: „sursele pune le doar jos”.
+- **Schimbare:** sub graficul indicelui nu mai scrie „Sursa: Yahoo Finance.” (rămâne cheia culorii), iar sub comparația din cardul negru nu mai e niciun rând; sursele sunt toate în nota din subsol, care le avea deja pe fiecare (BLS prin Reuters și CNBC, Trezoreria SUA, Yahoo Finance, Cboe, Oracle).
+- **Ce nu am schimbat:** ediția de luni, unde regula lui din 13 dec. 2026 e „pune sub grafice doar sursa, foarte mică”; rămâne așa până spune altfel.
+- **Criteriu de reușită:** nicio sursă în altă parte a paginii decât în subsol.
+
 ### R32. Market Update: benzi pe toată lățimea, cifrele zilei pe copertă
 - **Motiv:** Robert, 22 dec. 2026, după R31: „schimba formatul putin mai mult”. R31 schimbase elementele, dar scheletul era tot cel al ediției de luni (copertă cu trei carduri, două coloane).
 - **Schimbare:** `template/update.html.j2` și stilurile `.update` din `template/edition.css`. Coperta: titlul, o propoziție-două (`deck`, în locul cardurilor „Ce s-a întâmplat” și „De ce”) și cele șase cifre ale zilei pe o bandă de sticlă. Corpul: trei benzi în loc de două coloane: graficul lângă explicația în patru pași; „Ce urmează” ca rând de evenimente cu dată (`next.events`, în locul cardului de pe copertă); cardul negru pe toată lățimea, cu întrebarea și răspunsul pe același rând și trei coloane dedesubt (dovada cu comparația desenată, „Față de ediția de luni”, „Ce înseamnă”).

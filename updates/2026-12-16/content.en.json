@@ -31,7 +31,7 @@
     "months": 3,
     "high_word": "High",
     "mark_label": "November low",
-    "caption": "Source: Yahoo Finance. Orange: since the close of Friday, 11 December."
+    "caption": "Orange: since the close of Friday, 11 December."
   },
   "react": {
     "head": "Tuesday, 15 December: the change on the day and the level at the close",
@@ -95,8 +95,7 @@
       "fall": "Fall on the day of the low",
       "vix": "VIX at the close",
       "then": "20 Nov",
-      "now": "15 Dec",
-      "caption": "Source: Yahoo Finance, Cboe."
+      "now": "15 Dec"
     },
     "changed_label": "Since Monday's edition",
     "changed": [

@@ -31,7 +31,7 @@
     "months": 3,
     "high_word": "Maxim",
     "mark_label": "Minimul din noiembrie",
-    "caption": "Sursa: Yahoo Finance. Portocaliu: de la închiderea de vineri, 11 decembrie."
+    "caption": "Portocaliu: de la închiderea de vineri, 11 decembrie."
   },
   "react": {
     "head": "Marți, 15 decembrie: schimbarea din zi și nivelul la închidere",
@@ -95,8 +95,7 @@
       "fall": "Scăderea din ziua minimului",
       "vix": "VIX la închidere",
       "then": "20 nov.",
-      "now": "15 dec.",
-      "caption": "Sursa: Yahoo Finance, Cboe."
+      "now": "15 dec."
     },
     "changed_label": "Față de ediția de luni",
     "changed": [
