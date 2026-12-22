@@ -131,7 +131,7 @@ Ordinea de lucru pentru o ediție nouă, cu ce s-a învățat la primele două (
 
 Al doilea produs, pe lângă ediția de luni. Editorul, 22 dec. 2026: „Definește încă un raport de update (emergency update) care are rol de a fi trimis la mijlocul săptămânii, dar doar atunci când avem un eveniment semnificativ care s-a petrecut și despre care un investitor trebuie să aibă răspuns atunci și interpretare.”
 
-De la editor vin: că raportul există, că se trimite la mijlocul săptămânii, doar la un eveniment semnificativ, și că dă un răspuns și o interpretare. Tot restul acestui pas (numele „Market Update”, pragurile, pagina, limita de cuvinte) e propunerea noastră și rămâne **neconfirmat** până o vede editorul; ce corectează el devine regulă, cu numărul ei.
+De la editor vin: că raportul există, că se trimite la mijlocul săptămânii, doar la un eveniment semnificativ, și că dă un răspuns și o interpretare. **Pragurile porții A sunt confirmate de editor** (22 dec. 2026: „Păstrează pragurile”, la întrebarea dacă rămân cele care dau cam trei rapoarte pe an într-un an obișnuit). Restul acestui pas (numele „Market Update”, lista evenimentelor fără mișcare de preț, limitele, pagina, limita de cuvinte) e propunerea noastră și rămâne **neconfirmat** până o vede editorul; ce corectează el devine regulă, cu numărul ei.
 
 ### Când se scrie: două porți, amândouă obligatorii
 

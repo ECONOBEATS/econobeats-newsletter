@@ -254,12 +254,12 @@ Pagina spune: „A scăzut din cauza dobânzilor. Marți, prețurile de producț
 
 | Ce a spus | Corectura | Pasul care răspunde | Stare |
 |---|---|---|---|
-| „Defineste inca un raport de update (emergency update) care are rol de a fi trimis la mijlocul saptamanii dar daor atunci cand avem un eveniment semnificativ care s a petrecut si despre care un investotior trebuie sa aiba raspuns atunci si intrepretare” | produs nou, „Market Update”: două porți (una măsurabilă, una a editorului), pagina lui, pașii, jurnalul deciziilor și un model pe evenimentul din 15 dec. 2026 (`updates/2026-12-16/`, netrimis) | 10 | definit; formatul și pragurile așteaptă părerea editorului |
+| „Defineste inca un raport de update (emergency update) care are rol de a fi trimis la mijlocul saptamanii dar daor atunci cand avem un eveniment semnificativ care s a petrecut si despre care un investotior trebuie sa aiba raspuns atunci si intrepretare” | produs nou, „Market Update”: două porți (una măsurabilă, una a editorului), pagina lui, pașii, jurnalul deciziilor și un model pe evenimentul din 15 dec. 2026 (`updates/2026-12-16/`, netrimis) | 10 | definit; formatul așteaptă părerea editorului |
+| „Păstrează pragurile” (la întrebarea: „Rămân pragurile care dau cam trei rapoarte pe an într-un an obișnuit?”) | pragurile porții A rămân cele din `scripts/update_check.py`; marcate „confirmate” în `WORKFLOW.md`, pasul 10 | 10 | confirmat |
 
 ### De văzut cu editorul
 
 - Numele: „Market Update” (el a spus „raport de update”, „emergency update”).
-- Pragurile porții A: pe istoric dau 3 săptămâni pe an într-un an obișnuit. Prea des, prea rar?
 - Pagina din model: tabelul zilei, „Față de ediția de luni”, „Ce urmărim”; fără indicele de sentiment.
 - Cine apasă pe „trimite” și până la ce oră.
 
