@@ -81,7 +81,7 @@ De la minim, randamentul și acțiunile au urcat împreună. VIX, prețul protec
 
 Pe platforma EconoBeats publicăm indicatorii de monitorizare și rapoartele concrete cu oportunități de investiții.
 
-Exemplu de format pe datele de azi, netrimis: la închiderea din 21 decembrie 2026 niciun prag de Market Update nu s-a deschis. Prețuri la închiderea din 21 decembrie 2026. Surse: Trezoreria SUA, Yahoo Finance, Cboe, BEA, NYSE, Conference Board, Trading Economics, Investrade, The Edge, Eurasia Business News. Nu este consultanță de investiții.
+Exemplu de format, netrimis: la închiderea din 21 decembrie 2026, de la care sunt prețurile, niciun prag de Market Update nu s-a deschis. Surse: Trezoreria SUA, Yahoo Finance, Cboe, BEA, NYSE, Conference Board, Trading Economics, Investrade, The Edge, Eurasia Business News. Nu este consultanță de investiții.
 
 ### English
 
