@@ -162,6 +162,8 @@ Un singur „nu” oprește raportul: evenimentul intră în ediția de luni. Fi
 
 ### Ce conține pagina
 
+**Formatul de mai jos e aprobat de editor** (22 dec. 2026, pe exemplul din `updates/2026-12-22/`, la întrebarea „Rămâne acesta formatul pentru Market Update?”: „Păstrează formatul”). Un Market Update nou pornește de la acest exemplu; nu se propune alt aspect fără ca el să-l ceară.
+
 O pagină A4, pe aceeași identitate ca ediția de luni (aceleași fonturi și carduri; `template/update.html.j2`, stilurile în `template/edition.css`), cu o singură deosebire de culoare. **[R30]** Lumina din spatele suprafețelor negre (copertă, cardul negru, subsol) e **roșie**, nu albastră (`--light: 214, 24, 32` pe `.update`). Editorul, 22 dec. 2026: „fă-l cu roșu”, apoi, după ce schimbasem accentul: „mă refeream la culoarea de fundal”. Accentul rămâne portocaliu, ca în ediția de luni; negrul, albul, sigla și linia albastră a graficului nu se schimbă. Cel mult 480 de cuvinte, cu un sfert mai puțin decât ediția de luni. Fiecare cifră vine din `data/numbers.json`, ca `{nume}`.
 
 Pagina e alcătuită din benzi pe toată lățimea, nu din cele două coloane ale ediției de luni **[R32]** (editorul, 22 dec. 2026, după R31: „schimbă formatul puțin mai mult”):

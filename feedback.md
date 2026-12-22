@@ -261,12 +261,13 @@ Pagina spune: „A scăzut din cauza dobânzilor. Marți, prețurile de producț
 | „schimba formatul putin mai mult” | scheletul paginii e altul decât al ediției de luni: cifrele zilei pe copertă, pe o bandă de sticlă; corpul în trei benzi pe toată lățimea (grafic lângă explicația pe pași; „Ce urmează” ca rând de date; cardul negru cu întrebarea, răspunsul și trei coloane); informația aceeași | 10 (**R32**) | aplicat; așteaptă părerea lui |
 | „sursele pune le doar jos” | „Sursa: …” scoasă de sub grafic și de sub comparație; toate sursele sunt în nota din subsol; sub grafic rămâne doar cheia culorii; ediția de luni neschimbată, confirmat de el: „Doar pe Market Update” | 10 (**R33**) | aplicat |
 | „e ciudat ca luni arata asa graficul si acum il prezinti ca si cum n ar fi urcat” (cu graficul ediției de luni, S&P 500 la 7.301) | exemplul e pe evenimentul din 15 dec., dinaintea urcării, dar pagina nu o spunea destul de vizibil; acum scrie în portocaliu „Exemplu pe 15 decembrie, netrimis”, iar subsolul spune că de atunci indicele a urcat cu 5,9% | 10 (**R34**) | aplicat |
-| „Refă pe datele de azi” | exemplul e acum pe închiderea de luni, 21 dec. (`updates/2026-12-22/`): patru creșteri la rând, randamentul la 10 ani iar peste 5%; pe pagină scrie „Exemplu, netrimis” și că niciun prag nu s-a deschis; primul exemplu rămâne în istoricul git | 10 (**R35**) | aplicat; formatul așteaptă părerea lui |
+| „Refă pe datele de azi” | exemplul e acum pe închiderea de luni, 21 dec. (`updates/2026-12-22/`): patru creșteri la rând, randamentul la 10 ani iar peste 5%; pe pagină scrie „Exemplu, netrimis” și că niciun prag nu s-a deschis; primul exemplu rămâne în istoricul git | 10 (**R35**) | aplicat |
+| „Păstrează formatul” (la întrebarea „Rămâne acesta formatul pentru Market Update?”, după exemplul din R35) | formatul paginii Market Update e aprobat: benzile, lumina roșie, pașii explicației, comparația desenată, sursele în subsol; `updates/2026-12-22/` e reperul | 10 (**R36**) | aprobat de el, 22 dec. 2026 |
 
 ### De văzut cu editorul
 
 - Numele: „Market Update” (el a spus „raport de update”, „emergency update”).
-- Pagina din exemplu (benzile din R32): cifrele zilei pe copertă, graficul cu pașii explicației, „Ce urmează”, cardul cu întrebarea; fără indicele de sentiment.
+- Limita de 480 de cuvinte și lista de evenimente verificate de mână.
 - Cine apasă pe „trimite” și până la ce oră.
 
 ### Evaluare proprie (nu e feedback extern)

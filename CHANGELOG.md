@@ -4,6 +4,11 @@ Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la e
 
 ## 2026-12-22 (produs nou: Market Update)
 
+### R36. Formatul Market Update, aprobat
+- **Decizie:** Robert, 22 dec. 2026, după exemplul pe datele zilei (R35), la întrebarea „Rămâne acesta formatul pentru Market Update?”: „Păstrează formatul”.
+- **Ce înseamnă:** pagina în benzi (R32), lumina roșie (R30), explicația în pași și comparația desenată (R31), sursele doar în subsol (R33) rămân așa. `updates/2026-12-22/` e reperul pentru un raport nou, cum e ediția aprobată pentru cea de luni.
+- **Ce rămâne neconfirmat:** numele „Market Update”, limita de 480 de cuvinte, lista de evenimente verificate de mână, cine trimite și până la ce oră.
+
 ### R35. Exemplul de Market Update, refăcut pe datele zilei
 - **Motiv:** Robert, 22 dec. 2026, după R34: „Refă pe datele de azi”. Exemplul pe evenimentul din 15 dec. arăta o piață care între timp urcase.
 - **Schimbare:** `updates/2026-12-16/` a devenit `updates/2026-12-22/`, cu datele descărcate azi (închiderea de luni, 21 dec.): S&P 500 la 7.349 (+0,7%, a patra creștere la rând, +6,6% de la minimul din 15 dec.), randamentul la 10 ani la 5,02% (prima închidere peste 5% din 8 dec.). Întrebarea: „Opresc dobânzile de 5% revenirea bursei? Credem că nu.”, cu pragul „sub 7.121 până la ediția de luni”. Pe grafic, portocaliul pornește de la minim (`chart.orange_from_low`), iar comparația din card e 15 dec. față de 21 dec. pe trei măsuri alese din conținut (`answer.compare.rows`: VIX, distanța sub maxim, randamentul la 10 ani). `update_check.py` scrie în plus `update.now`, `update.rebound_from_prior_low`, `update.spx_rises_in_a_row`, `update.y10_on_spx_record_day`.
