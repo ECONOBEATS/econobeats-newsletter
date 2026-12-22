@@ -4,6 +4,12 @@ Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la e
 
 ## 2026-12-22 (produs nou: Market Update)
 
+### R34. Exemplul de Market Update spune că e exemplu și ce a urmat
+- **Motiv:** Robert, 22 dec. 2026, cu graficul ediției de luni (S&P 500 la 7.301, +5,9% de la minimul de marți) alături: „e ciudat ca luni arata asa graficul si acum il prezinti ca si cum n ar fi urcat”. Exemplul e scris pe evenimentul din 15 dec., cu datele tăiate la acea zi; „Model, netrimis” era un rând gri, ușor de trecut cu vederea, așa că pagina se citea ca raportul de azi.
+- **Schimbare:** lângă dată scrie în portocaliu „Exemplu pe 15 decembrie, netrimis”; nota din subsol începe cu „Exemplu de format pe evenimentul din 15 decembrie 2026, scris ulterior și netrimis. De atunci, S&P 500 a urcat cu 5,9%, la 7.301 (18 decembrie).” Conținutul exemplului nu s-a schimbat.
+- **De ce exemplul e pe o zi trecută:** 15–17 dec. sunt ultimele zile în care poarta A s-a deschis; la închiderea de luni, 21 dec., nu s-a deschis (`updates/LOG.md`), deci azi nu există un eveniment pe care să se scrie un raport adevărat.
+- **Lecție:** un exemplu cu date vechi se etichetează la vedere, nu în literele mici.
+
 ### R33. Market Update: sursele doar în subsol
 - **Motiv:** Robert, 22 dec. 2026, despre pagina în benzi: „sursele pune le doar jos”.
 - **Schimbare:** sub graficul indicelui nu mai scrie „Sursa: Yahoo Finance.” (rămâne cheia culorii), iar sub comparația din cardul negru nu mai e niciun rând; sursele sunt toate în nota din subsol, care le avea deja pe fiecare (BLS prin Reuters și CNBC, Trezoreria SUA, Yahoo Finance, Cboe, Oracle).

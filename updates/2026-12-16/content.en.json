@@ -1,7 +1,7 @@
 {
   "model": true,
   "date_long": "Wednesday, 16 December 2026",
-  "kicker": "Market Update · Model, not sent · Wednesday, 16 December 2026",
+  "kicker": "Market Update · <b>Example on 15 December, not sent</b> · Wednesday, 16 December 2026",
   "headline": "A new low for the S&amp;P 500. <em>Without November's panic.</em>",
   "deck": "The S&amp;P 500 closed at {spx_close} on Tuesday, below its November low. It is the lowest close since 13 April, after an inflation figure above forecasts.",
   "what": {
@@ -126,7 +126,7 @@
     "button": "Explore the platform"
   },
   "footer": {
-    "note": "Model put together on 22 December 2026, after the event, to show the format; it was not sent. Prices at the close of 15 December 2026. Sources: BLS via Reuters and CNBC, US Treasury, Yahoo Finance, Cboe, Oracle. Not investment advice."
+    "note": "An example of the format on the event of 15 December 2026, written afterwards and not sent. Since then the S&amp;P 500 has risen 5.9%, to 7,301 (18 December). Prices at the close of 15 December 2026. Sources: BLS via Reuters and CNBC, US Treasury, Yahoo Finance, Cboe, Oracle. Not investment advice."
   },
   "layout": {
     "chart_height": 300

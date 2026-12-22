@@ -1,7 +1,7 @@
 {
   "model": true,
   "date_long": "miercuri, 16 decembrie 2026",
-  "kicker": "Market Update · Model, netrimis · Miercuri, 16 decembrie 2026",
+  "kicker": "Market Update · <b>Exemplu pe 15 decembrie, netrimis</b> · Miercuri, 16 decembrie 2026",
   "headline": "S&amp;P 500, la un minim nou. <em>Fără panica din noiembrie.</em>",
   "deck": "S&amp;P 500 a închis marți la {spx_close}, sub minimul din noiembrie. E cea mai joasă închidere din 13 aprilie, după o cifră de inflație peste estimări.",
   "what": {
@@ -126,7 +126,7 @@
     "button": "Explorează platforma"
   },
   "footer": {
-    "note": "Model alcătuit pe 22 decembrie 2026, după eveniment, ca să arate formatul; nu a fost trimis. Prețuri la închiderea din 15 decembrie 2026. Surse: BLS prin Reuters și CNBC, Trezoreria SUA, Yahoo Finance, Cboe, Oracle. Nu este consultanță de investiții."
+    "note": "Exemplu de format pe evenimentul din 15 decembrie 2026, scris ulterior și netrimis. De atunci, S&amp;P 500 a urcat cu 5,9%, la 7.301 (18 decembrie). Prețuri la închiderea din 15 decembrie 2026. Surse: BLS prin Reuters și CNBC, Trezoreria SUA, Yahoo Finance, Cboe, Oracle. Nu este consultanță de investiții."
   },
   "layout": {
     "chart_height": 300

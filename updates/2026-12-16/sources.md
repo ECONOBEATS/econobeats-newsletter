@@ -18,6 +18,7 @@
 | Cele șase cifre ale zilei | S&P 500 −1,30%; Nvidia 119,22 (−3,56%); Oracle 108,32 (+9,86%); VIX 25,40 (+0,79); Brent 83,17 (−1,90%) | Yahoo Finance, `numbers.json` (`update.day`) | da, recalculat |
 | „Minimul din noiembrie a venit într-o zi de panică”; comparația 20 nov. / 15 dec. (3,7% față de 1,3%; VIX 35,9 față de 25,4); linia „Minimul din noiembrie 6.910” de pe grafic; „VIX a rămas sub 30” | 20 nov. 2026: S&P 500 −3,70%, VIX 35,89 | `numbers.json` (`update.prior_six_month_low`) | da, recalculat |
 | „Indicele cu ponderi egale a scăzut marți cu 1,3%, cât S&P 500”; „din octombrie: −11,8% față de −2,3%” | RSP −1,33% marți; de la 6 oct.: −2,30% | Yahoo Finance (RSP) | da, recalculat. RSP e un fond, nu indicele: diferă prin comision și dividende |
+| Nota din subsol: „De atunci, S&P 500 a urcat cu 5,9%, la 7.301 (18 decembrie)” | 6.893,46 (15 dec.) → 7.301,33 (18 dec.): +5,92% | `editions/2026-12-21/data/numbers.json` (`facts.spx_week_low.to_week_close_pct`, `assets.^GSPC.close`); scrisă de mână, fiindcă e după data la care sunt tăiate datele exemplului | da, citit din ediția publicată |
 | Condiția ediției din 14 dec. | „Ne înșelăm dacă Oracle și Micron raportează cât se așteaptă, iar acțiunile AI tot scad.” | `editions/2026-12-14/content.ro.json` | da, citat |
 | Oracle a raportat peste așteptări | venituri 22,1 față de 21,32 mld. $ așteptate; raportat luni, 14 dec., după închidere | comunicatul Oracle (8-K); consensul: CNBC | cifra: sursă primară; consensul: secundară |
 | „Ce urmează”: joi, 17 decembrie: decizia BCE; joi, după închiderea bursei: rezultatele Micron; vineri, 18 decembrie: decizia Băncii Japoniei | 17 și 18 dec. | calendarele verificate pentru ediția din 14 dec. (`editions/2026-12-14/sources.md`) | da; orele deciziilor, neconfirmate, nu sunt pe pagină |
@@ -84,7 +85,7 @@ Comparația: Scăderea din ziua minimului: 20 nov. 3,7%, 15 dec. 1,3%; VIX la î
 
 Pe platforma EconoBeats publicăm indicatorii de monitorizare și rapoartele concrete cu oportunități de investiții. www.econobeats.com [Explorează platforma]
 
-Model alcătuit pe 22 decembrie 2026, după eveniment, ca să arate formatul; nu a fost trimis. Prețuri la închiderea din 15 decembrie 2026. Surse: BLS prin Reuters și CNBC, Trezoreria SUA, Yahoo Finance, Cboe, Oracle. Nu este consultanță de investiții.
+Exemplu de format pe evenimentul din 15 decembrie 2026, scris ulterior și netrimis. De atunci, S&P 500 a urcat cu 5,9%, la 7.301 (18 decembrie). Prețuri la închiderea din 15 decembrie 2026. Surse: BLS prin Reuters și CNBC, Trezoreria SUA, Yahoo Finance, Cboe, Oracle. Nu este consultanță de investiții.
 
 ### English
 
@@ -136,4 +137,4 @@ The comparison: Fall on the day of the low: 20 Nov 3.7%, 15 Dec 1.3%; VIX at the
 
 On the EconoBeats platform we publish the monitoring indicators and the reports on specific investment opportunities. www.econobeats.com [Explore the platform]
 
-Model put together on 22 December 2026, after the event, to show the format; it was not sent. Prices at the close of 15 December 2026. Sources: BLS via Reuters and CNBC, US Treasury, Yahoo Finance, Cboe, Oracle. Not investment advice.
+An example of the format on the event of 15 December 2026, written afterwards and not sent. Since then the S&P 500 has risen 5.9%, to 7,301 (18 December). Prices at the close of 15 December 2026. Sources: BLS via Reuters and CNBC, US Treasury, Yahoo Finance, Cboe, Oracle. Not investment advice.

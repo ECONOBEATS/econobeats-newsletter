@@ -113,6 +113,7 @@ figcaption { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
    the light behind its black surfaces is red where the Monday edition's is blue, so the two are told apart at a glance
    (the editor, 22 Dec 2026: "fa l cu rosu", then "ma refeream la culoarea de fundal"). The accent stays orange. */
 .update { --light: 214, 24, 32; }
+.update .top b { color: var(--acc); }   /* an example that was not sent says so where it cannot be missed */
 
 /* the cover leads with the figures of the day: under the title one sentence, then six figures on one glass strip,
    the change large (it carries its sign) and the level small under it */

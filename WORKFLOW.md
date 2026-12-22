@@ -193,5 +193,5 @@ Lecția de la construirea modelului (`updates/2026-12-16/`): pentru marți, 15 d
 
 ### Modelul
 
-`updates/2026-12-16/` e un model, nu un raport trimis: arată formatul pe evenimentul din 15 dec. 2026 (S&P 500 la cea mai joasă închidere din șase luni), cu datele tăiate la închiderea acelei zile. A fost scris pe 22 dec., când se știa ce a urmat, deci nu dovedește nimic despre cât de bine nimerim; pe pagină scrie „Model, netrimis”. Se poate reconstrui și modifica până când editorul aprobă formatul.
+`updates/2026-12-16/` e un model, nu un raport trimis: arată formatul pe evenimentul din 15 dec. 2026 (S&P 500 la cea mai joasă închidere din șase luni), cu datele tăiate la închiderea acelei zile. A fost scris pe 22 dec., când se știa ce a urmat, deci nu dovedește nimic despre cât de bine nimerim; **[R34]** pe pagină scrie, în portocaliu, lângă dată, „Exemplu pe 15 decembrie, netrimis”, iar nota din subsol spune ce a urmat (de atunci indicele a urcat cu 5,9%). Un exemplu pe un eveniment trecut trebuie să nu poată fi citit drept raportul de azi: editorul, 22 dec. 2026, cu graficul ediției de luni alături: „e ciudat că luni arată așa graficul și acum îl prezinți ca și cum n-ar fi urcat”. Se poate reconstrui și modifica până când editorul aprobă formatul.
 
