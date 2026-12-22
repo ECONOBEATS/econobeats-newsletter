@@ -3,6 +3,7 @@
 
     python3 scripts/build.py editions/2026-12-14            # every content.<lang>.json found
     python3 scripts/build.py editions/2026-12-14 ro
+    python3 scripts/build.py updates/2026-12-16             # a mid-week Market Update (WORKFLOW.md, step 10)
 
 Reads   <edition>/content.<lang>.json, <edition>/data/numbers.json, <edition>/data/sentiment.json,
         <edition>/data/sentiment_index.json (scripts/sentiment_index.py) and, when the edition has one,
@@ -144,6 +145,59 @@ def figures(numbers, lang, series=()):
             for name, key, dec in (("from_low", "from_week_low_pct", 0), ("since_record", "since_spx_record_pct", 0)):
                 if v[key] is not None:
                     f["%s_%s_abs" % (k, name)] = fmt(abs(v[key]), 1 if abs(v[key]) < 5 else dec, lang) + "%"
+    return f
+
+
+UPDATE_NAMES = {"^GSPC": "spx", "^IXIC": "nasdaq", "^RUT": "russell", "^VIX": "vix", "BZ=F": "brent", "DX-Y.NYB": "dxy",
+                "GC=F": "gold", "BTC-USD": "btc"}
+
+
+def update_figures(numbers, lang):
+    """Figures of a mid-week update (data/numbers.json written by scripts/update_check.py): the day the update is
+    about, and the days since the Friday before it. For every asset: {x_close}, {x_day} (signed), {x_day_abs},
+    {x_since_abs} (since Friday's close); x is the lower-case symbol, or the short name in UPDATE_NAMES."""
+    u, a, facts = numbers["update"], numbers["assets"], numbers["facts"]
+    pct1 = lambda v: fmt(abs(v), 1 if abs(v) < 5 else 0, lang) + "%"
+    f = {}
+    for sym, d in u["day"].items():
+        k = UPDATE_NAMES.get(sym, sym.lower())
+        if not k.isidentifier():
+            continue
+        dec = 0 if d["close"] >= 1000 else 2
+        f[k + "_close"] = fmt(d["close"], dec, lang)
+        f[k + "_close1"] = fmt(d["close"], 1, lang)
+        f[k + "_day"] = fmt(d["pct"], 1, lang, sign=True) + "%"
+        f[k + "_day_abs"] = fmt(abs(d["pct"]), 1, lang) + "%"   # one decimal, as in the table of the day
+        f[k + "_pts"] = fmt(d["diff"], 1, lang, sign=True)
+        f[k + "_pts_abs"] = fmt(abs(d["diff"]), 1, lang)
+        if sym in a:
+            f[k + "_since_abs"] = pct1(a[sym]["week_pct"])
+        if "since_spx_record_pct" in d:                   # since the day of the S&P 500's record close
+            f[k + "_since_record_abs"] = pct1(d["since_spx_record_pct"])
+    pl = u.get("prior_six_month_low")
+    if pl:                                                # the day the earlier low was made: its fall and its VIX
+        f["prior_low_level"] = fmt(pl["level"], 0, lang)
+        f["prior_low_day_abs"] = fmt(abs(pl["day_pct"]), 1, lang) + "%"
+        if pl["vix"] is not None:
+            f["prior_low_vix1"] = fmt(pl["vix"], 1, lang)
+    f["spx_2d_abs"] = fmt(abs(u["spx_two_sessions_pct"]), 1, lang) + "%"
+    f["spx_dd_abs"] = fmt(abs(facts["spx_record_close"]["drawdown_pct"]), 1, lang) + "%"
+    f["spx_record"] = fmt(facts["spx_record_close"]["level"], 0, lang)
+    bp = lambda v: ("+" if v > 0 else MINUS if v < 0 else "") + str(abs(v))
+    for tenor, k in (("2 Yr", "ust2"), ("10 Yr", "ust10"), ("30 Yr", "ust30")):
+        if tenor in u["yields_day"]:
+            y = u["yields_day"][tenor]
+            f[k] = fmt(y["level"], 2, lang) + "%"
+            f[k + "_prev"] = fmt(y["prev"], 2, lang) + "%"
+            f[k + "_bp"] = bp(y["change_bp"])
+            f[k + "_bp_abs"] = str(abs(y["change_bp"]))
+            f[k + "_pp"] = fmt(y["change_bp"] / 100, 2, lang, sign=True) if y["change_bp"] else fmt(0, 2, lang)
+    f["sectors_down"] = str(u["sector_funds_down"])
+    fed = facts.get("fed_next_meeting")
+    if fed:                                               # the futures-implied chance of a 25-point move at the next meeting
+        f["fed_hike_pct"] = "%d%%" % fed["hike_25bp_pct"]
+        if fed.get("hike_25bp_pct_day_before") is not None:
+            f["fed_hike_pct_prev"] = "%d%%" % fed["hike_25bp_pct_day_before"]
     return f
 
 
@@ -374,8 +428,40 @@ def week_chart(numbers, c, lang):
 
 # ---------- build ----------
 
+UPDATE_WORDS = 480   # the mid-week update: about a fifth shorter than the Monday edition (WORKFLOW.md, step 10)
+
+
+def build_update(edition_dir, lang):
+    """A mid-week Market Update (a folder under updates/): its own template and figures, the same page checks."""
+    date = os.path.basename(edition_dir)
+    numbers = json.load(open(os.path.join(edition_dir, "data", "numbers.json")))
+    raw = json.load(open(os.path.join(edition_dir, f"content.{lang}.json")))
+    c = fill(raw, update_figures(numbers, lang))
+    env = Environment(loader=FileSystemLoader(os.path.join(ROOT, "template")), autoescape=False,
+                      trim_blocks=True, lstrip_blocks=True)
+    out_dir = os.path.join(edition_dir, "build")
+    os.makedirs(out_dir, exist_ok=True)
+    rel = os.path.relpath(ROOT, out_dir)
+    html = env.get_template("update.html.j2").render(
+        lang=lang, c=c, chart_svg=index_chart(edition_dir, numbers, c, lang),
+        css_href=f"{rel}/template/edition.css", logo_href=f"{rel}/brand/logo.png")
+    name = f"market-update-{date}-{lang}"
+    html_path = os.path.join(out_dir, name + ".html")
+    open(html_path, "w", encoding="utf-8").write(html)
+    pdf_path = os.path.join(edition_dir, name + ".pdf")
+    subprocess.run(["node", os.path.join(ROOT, "scripts", "render.mjs"), html_path, pdf_path,
+                    os.path.join(out_dir, name + ".png"), str(UPDATE_WORDS)], check=True)
+    from pypdf import PdfReader
+    pages = len(PdfReader(pdf_path).pages)
+    if pages != 1:
+        raise SystemExit(f"{pdf_path}: {pages} pages, the update must be exactly one A4 page")
+    return pdf_path
+
+
 def build(edition_dir, lang):
     edition_dir = os.path.abspath(edition_dir)
+    if os.path.basename(os.path.dirname(edition_dir)) == "updates":
+        return build_update(edition_dir, lang)
     date = os.path.basename(edition_dir)
     numbers = json.load(open(os.path.join(edition_dir, "data", "numbers.json")))
     sent_path = os.path.join(edition_dir, "data", "sentiment.json")

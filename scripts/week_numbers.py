@@ -50,9 +50,11 @@ def week_bounds(edition_date):
     return end - dt.timedelta(days=7), end
 
 
-def compute(edition_dir):
+def compute(edition_dir, bounds=None):
+    """`bounds` = (start close, end close) replaces the Monday-Friday week: a mid-week update (scripts/update_check.py)
+    runs from the Friday before to the close it is about, and the names below keep saying "fri" for that last close."""
     edition_date = dt.date.fromisoformat(os.path.basename(os.path.normpath(edition_dir)))
-    prev_fri, fri = week_bounds(edition_date)
+    prev_fri, fri = bounds or week_bounds(edition_date)
     daily = load_daily(edition_dir)
     tsy = load_treasury(edition_dir)
     year_end = dt.date(fri.year - 1, 12, 31)

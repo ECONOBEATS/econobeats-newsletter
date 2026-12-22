@@ -240,7 +240,32 @@ Nu există.
 - Petrolul (+6%, la 90 de dolari) lipsește a doua săptămână la rând.
 - La construire am rulat din greșeală scriptul indicelui și pe folderul ediției din 14 dec.; scriptul s-a oprit cu o eroare și a lăsat fișierul `sentiment_index.json` al ei trunchiat. L-am readus imediat din git, identic; PDF-urile ei nu au fost atinse. Regula e acum în `WORKFLOW.md`, pasul 9.
 
+### Constatare proprie, 22 dec. 2026 (după publicare; ediția nu se modifică)
+
+Pagina spune: „A scăzut din cauza dobânzilor. Marți, prețurile de producție fără alimente și energie au crescut de două ori mai mult decât se estima […] așa că investitorii se așteaptă la o nouă majorare a dobânzii.” Cauza venea din relatările zilei (CNBC, Reuters). La construirea modelului de Market Update pe aceeași zi am pus-o lângă prețuri: marți, 15 dec., randamentul la 10 ani a coborât de la 4,86% la 4,84%, cel la 2 ani de la 4,72% la 4,67%, iar șansa dedusă din futures pentru majorarea din ianuarie a rămas 82% (80% vineri). În timpul zilei, după cifră, randamentul a urcat cel mult la 4,88%, apoi a coborât (Yahoo Finance, ^TNX la 30 de minute). Randamentele au urcat abia joi (4,90% → 4,99%), în ziua în care S&P 500 a câștigat 3,19%. Pentru ziua de marți, fraza de pe pagină e deci mai slab susținută decât părea: cifra de inflație a fost reală și peste estimări, dar prețurile obligațiunilor nu arată o teamă de dobânzi în acea zi. Rămâne adevărat că peste săptămână randamentul la 10 ani a urcat de la 4,88% la 4,98% și că probabilitatea majorării a ajuns la 84%. Regula care ar fi prins-o e acum la pasul 6 (**R29**).
+
 ### De comparat după 25 decembrie
 
 „Credem că minimul de marți rezistă: când scăderea a fost sub 20%, ca acum, a rezistat în 8 cazuri din 9. Riscul e inflația de miercuri: o cifră peste estimări ar ridica dobânzile. Ne înșelăm dacă S&P 500 închide sub 6.893 în următoarele trei luni.” De urmărit până în jurul datei de 23 martie 2027 (63 de ședințe), nu doar după 25 decembrie; de notat și cifra inflației de miercuri și ce a făcut randamentul pe 10 ani.
+
+## Market Update (produsul de la mijlocul săptămânii)
+
+### Editor (Robert), 22 dec. 2026
+
+| Ce a spus | Corectura | Pasul care răspunde | Stare |
+|---|---|---|---|
+| „Defineste inca un raport de update (emergency update) care are rol de a fi trimis la mijlocul saptamanii dar daor atunci cand avem un eveniment semnificativ care s a petrecut si despre care un investotior trebuie sa aiba raspuns atunci si intrepretare” | produs nou, „Market Update”: două porți (una măsurabilă, una a editorului), pagina lui, pașii, jurnalul deciziilor și un model pe evenimentul din 15 dec. 2026 (`updates/2026-12-16/`, netrimis) | 10 | definit; formatul și pragurile așteaptă părerea editorului |
+
+### De văzut cu editorul
+
+- Numele: „Market Update” (el a spus „raport de update”, „emergency update”).
+- Pragurile porții A: pe istoric dau 3 săptămâni pe an într-un an obișnuit. Prea des, prea rar?
+- Pagina din model: tabelul zilei, „Față de ediția de luni”, „Ce urmărim”; fără indicele de sentiment.
+- Cine apasă pe „trimite” și până la ce oră.
+
+### Evaluare proprie (nu e feedback extern)
+
+- Modelul a fost scris pe 22 dec., cu o săptămână după eveniment. Am folosit doar date până la închiderea din 15 dec., dar judecata („Credem că nu”) e a cuiva care știa că bursa a urcat apoi cu 5,9%. Un raport adevărat se scrie fără acest avantaj.
+- „Credem că investitorii s-au temut pentru economie, nu de dobânzi” se sprijină pe o singură zi (randamente în scădere, energia și materialele cel mai jos). E o interpretare, marcată ca atare.
+- Cifra prețurilor de producție vine din două relatări, nu din comunicatul BLS.
 

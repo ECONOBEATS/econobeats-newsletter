@@ -2,6 +2,8 @@
 
 Ediția de luni a newsletterului **EconoBeats — Market Outlook**: o pagină A4, în engleză și în română.
 
+Al doilea produs: **Market Update**, raportul de urgență de la mijlocul săptămânii, scris doar când un eveniment semnificativ cere un răspuns înainte de luni (`WORKFLOW.md`, pasul 10; jurnalul deciziilor: [`updates/LOG.md`](updates/LOG.md)).
+
 - Cum se lucrează, pas cu pas: [`WORKFLOW.md`](WORKFLOW.md)
 - Ce s-a schimbat în proces și de ce: [`CHANGELOG.md`](CHANGELOG.md)
 - Feedback primit, pe ediții: [`feedback.md`](feedback.md)
@@ -14,7 +16,9 @@ Ediția de luni a newsletterului **EconoBeats — Market Outlook**: o pagină A4
 | `editions/<data>/data/` | datele descărcate (închideri zilnice, date la 30 de minute, randamente oficiale), `numbers.json` și `sentiment.json` (sondajul AAII al săptămânii, copiat de mână, cu sursa) |
 | `editions/<data>/sources.md` | ora-limită, sursa fiecărei cifre, temele comparate, textul temei așa cum a fost publicat |
 | `editions/<data>/market-outlook-<data>-<limbă>.pdf` | documentul final |
-| `template/` | șablonul paginii (`edition.html.j2`, `edition.css`) |
+| `updates/<data trimiterii>/` | un Market Update: aceleași fișiere ca o ediție (`content.<limbă>.json`, `data/`, `sources.md`, `market-update-<data>-<limbă>.pdf`); `updates/2026-12-16/` e modelul, netrimis |
+| `updates/LOG.md` | de fiecare dată când s-a deschis poarta A: ce a declanșat-o, cele trei răspunsuri ale porții B, decizia |
+| `template/` | șabloanele paginilor (`edition.html.j2` pentru ediția de luni, `update.html.j2` pentru Market Update) și stilurile comune (`edition.css`) |
 | `brand/` | sigla și fontul Geist, copiate din repo-ul platformei |
 | `scripts/` | descărcarea datelor, calculele, construirea paginii |
 
@@ -39,6 +43,24 @@ python3 scripts/rally_study.py editions/2026-12-21        # doar când tema edi�
 
 ```bash
 python3 scripts/build.py editions/2026-12-21
+```
+
+Market Update (doar când cele două porți din `WORKFLOW.md`, pasul 10, sunt trecute):
+
+```bash
+python3 scripts/fetch_data.py updates/2026-12-16
+```
+
+```bash
+python3 scripts/update_check.py updates/2026-12-16            # poarta A și tabelul zilei; cu --write scrie data/numbers.json
+```
+
+```bash
+python3 scripts/build.py updates/2026-12-16
+```
+
+```bash
+python3 scripts/update_check.py --history                     # de câte ori ar fi pornit fiecare declanșator din 2003
 ```
 
 Construirea se oprește dacă pagina nu încape pe un A4, dacă un text iese din caseta lui, dacă fontul nu s-a încărcat, dacă ediția are peste 540 de cuvinte sau dacă pe pagină apar mai mult de cinci mărimi de literă ori trei grosimi (`scripts/render.mjs`).

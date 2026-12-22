@@ -1,5 +1,6 @@
 # previews produced by scripts/build.py (HTML + PNG); the PDFs next to the content are the deliverable
 editions/*/build/
+updates/*/build/
 __pycache__/
 *.pyc
 node_modules/

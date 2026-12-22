@@ -108,6 +108,14 @@ figcaption { margin-top: 1mm; font-size: var(--xs); color: var(--ink-2); }
 .explain p + p { margin-top: 2.2mm; }   /* the explanation built under the index chart */
 .explain b { color: var(--ink); }
 
+/* ---------- Market Update (template/update.html.j2): how the market answered, one line per asset ----------
+   name, level at the close, change on the day; the change carries its sign, so nothing is said by colour */
+.react .row { display: grid; grid-template-columns: minmax(0, 1fr) 22mm 24mm; align-items: baseline; padding: 1.15mm 0; }
+.react .row span { white-space: nowrap; }
+.react .row span + span { text-align: right; }
+.react .row + .row { border-top: .2mm solid #E4E6EA; }
+.react .head { padding-top: 0; font-size: var(--xs); color: var(--ink-2); }
+
 /* ---------- base: the way to the platform (the reader is already subscribed); kept small ---------- */
 .base { padding: 3.6mm var(--side) 3mm; }
 .base::before { background: radial-gradient(74mm 26mm at 57% -14%, rgba(16, 96, 208, .6), rgba(16, 96, 208, 0) 74%); }   /* the card's light arrives here */

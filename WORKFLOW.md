@@ -67,6 +67,7 @@ Regulile marcate cu **[R1]**, **[R2]**… au fost adăugate după feedback; moti
 - Se verifică datele și orele (fusul orar scris lângă oră). **[R5]** O oră care nu a putut fi confirmată din sursa oficială nu se publică; rămâne doar ziua.
 - Textul se compară cu graficul și cu rândul de cifre de sus.
 - Ce nu a putut fi verificat se trece în `sources.md`, nu în ediție.
+- **[R29]** O cauză luată dintr-o relatare se compară cu prețul care ar fi trebuit să se miște dacă ea e adevărată (pentru „dobânzile”: randamentele din aceeași zi, din `treasury.csv`). Dacă prețul nu s-a mișcat așa, pagina spune ce arată prețurile. Detalii la pasul 10, „Cauza se verifică pe prețuri”.
 
 ## 7. Producția documentului
 
@@ -125,3 +126,67 @@ Ordinea de lucru pentru o ediție nouă, cu ce s-a învățat la primele două (
 7. **Analiza de sub indicele de sentiment** pornește de la ce e neobișnuit în citirea de acum (unde se despart grupele). Dacă `analysis` nu are statistica pentru asta, se adaugă în `sentiment_index.py` (fără a schimba metoda indicelui), cu praguri rotunde, fixate înainte de a vedea ce a urmat, și cu regula scrisă în json. Lângă „distanța s-a micșorat” se spune și ce a făcut S&P 500 și cât de des face asta oricum („cât de obicei”), ca propoziția să nu sune a semnal.
 8. **Potrivirea pe pagină.** Prima variantă iese de regulă prea lungă: se taie, nu se micșorează litera. Un card de sticlă cu mai mult de patru rânduri înalță coperta și ia circa 4,6 mm din ambele coloane: cardurile se țin la cel mult patru rânduri. Nota de subsol rămâne pe un rând. Ultimul rând al unui paragraf nu rămâne dintr-un singur cuvânt. După fiecare tăiere se reconstruiesc ambele limbi; engleza iese mai scurtă decât româna.
 9. **Livrarea:** se verifică PNG-ul și PDF-ul ambelor limbi, se scriu `sources.md` (ora-limită, tabelul faptelor cu starea verificării, ce nu a intrat, previzualizările citite, temele comparate, textul publicat cuvânt cu cuvânt), `feedback.md` și `CHANGELOG.md`, apoi commit și push pe ramura de lucru. La livrare se spune ce e neconfirmat.
+
+## 10. Market Update: raportul de urgență de la mijlocul săptămânii [R29]
+
+Al doilea produs, pe lângă ediția de luni. Editorul, 22 dec. 2026: „Definește încă un raport de update (emergency update) care are rol de a fi trimis la mijlocul săptămânii, dar doar atunci când avem un eveniment semnificativ care s-a petrecut și despre care un investitor trebuie să aibă răspuns atunci și interpretare.”
+
+De la editor vin: că raportul există, că se trimite la mijlocul săptămânii, doar la un eveniment semnificativ, și că dă un răspuns și o interpretare. Tot restul acestui pas (numele „Market Update”, pragurile, pagina, limita de cuvinte) e propunerea noastră și rămâne **neconfirmat** până o vede editorul; ce corectează el devine regulă, cu numărul ei.
+
+### Când se scrie: două porți, amândouă obligatorii
+
+**Poarta A, măsurabilă** (`python3 scripts/update_check.py updates/<data trimiterii>`). S-a întâmplat ceva mare la ultima închidere a burselor americane dacă e adevărat cel puțin unul:
+
+| Declanșator | Prag | De câte ori din 2003 |
+|---|---|---|
+| S&P 500, într-o zi | ±3% sau mai mult | 150 de zile (6,2 pe an, adunate în crize) |
+| S&P 500, în trei ședințe | −5% sau mai mult, prima oară în 5 ședințe | 30 |
+| S&P 500, minim | cea mai joasă închidere din ultimele 126 de ședințe (șase luni), prima oară în 10 ședințe | 26 |
+| S&P 500, față de record | închide la 10% sau la 20% sub recordul închiderilor, prima oară în 63 de ședințe | 11, respectiv 4 |
+| VIX | închide la 30 sau peste, prima oară în 21 de ședințe; ori urcă 35% într-o zi | 24, respectiv 29 |
+| Randamentul SUA la 10 ani | ±0,20 puncte procentuale într-o zi | 33 |
+
+Fără mișcare de preț, poarta A se deschide și la unul dintre aceste evenimente, verificate de mână: o bancă centrală mare (Fed, BCE) decide între ședințe; tranzacționarea e oprită pe o bursă mare; o bancă de importanță sistemică sau un stat din G7 nu își plătește o datorie.
+
+Pragurile sunt puse pe istoric, nu din ochi: `python3 scripts/update_check.py --history` arată că, din 2003 până în decembrie 2026, au fost 137 de săptămâni cu un declanșator la o închidere de luni până joi, adică 3 într-un an obișnuit (mediana), niciuna în 2005, 2012 și 2014 și 26 în 2008. În 2026: patru (5 nov., 19 nov., 23 nov., 15–17 dec.). Un prag se schimbă doar cu această numărătoare refăcută și cu o intrare în `CHANGELOG.md`.
+
+**Poarta B, a editorului.** Poarta A spune că s-a mișcat ceva, nu că avem ce spune. Raportul se scrie doar dacă răspunsul e „da” la toate trei:
+
+1. **Cauza poate fi numită și verificată?** Două surse, una primară unde există. Și cauza se potrivește cu ce au făcut prețurile în aceeași zi: dacă spunem „dobânzile”, randamentele trebuie să fi urcat; dacă spunem „panică”, VIX trebuie să fi sărit (vezi „Cauza se verifică pe prețuri”, mai jos).
+2. **Investitorul are o întrebare care nu poate aștepta până luni?** Da, dacă evenimentul schimbă teza sau atinge condiția („Ne înșelăm dacă…”) ediției de luni, ori dacă nu era în calendarul ei. Nu, dacă e un eveniment programat care a ieșit cât se aștepta.
+3. **Avem un răspuns, nu doar o relatare?** O poziție („Credem că…”), pe ce se sprijină și un prag verificabil cu termen scurt.
+
+Un singur „nu” oprește raportul: evenimentul intră în ediția de luni. Fiecare deschidere a porții A se notează în `updates/LOG.md`, cu cele trei răspunsuri, fie că s-a trimis, fie că nu.
+
+**Limite.** Cel mult un raport pe săptămână; al doilea doar dacă a fost atins pragul „Ne înșelăm dacă” al primului. Niciunul pentru închiderea de vineri: aceea e a ediției de luni. Se trimite înainte de deschiderea burselor americane din ziua următoare (16:30, ora României); dacă nu e gata până atunci, nu se mai trimite. Trimiterea o hotărăște editorul, ca la orice ediție.
+
+### Ce conține pagina
+
+O pagină A4, pe aceeași identitate ca ediția de luni (aceleași fonturi, culori, carduri; `template/update.html.j2`, stilurile în `template/edition.css`). Cel mult 480 de cuvinte, cu un sfert mai puțin decât ediția de luni. Fiecare cifră vine din `data/numbers.json`, ca `{nume}`.
+
+- **Coperta:** „Market Update” și data trimiterii; titlul mare e răspunsul, nu știrea; trei carduri: ce s-a întâmplat, de ce, ce urmează (următoarele evenimente cu dată).
+- **Stânga, „What Happened”:** titlul cu cifrele mișcării; graficul S&P 500 pe trei luni, cu maximul și ultima închidere numite și zilele de la închiderea de vineri în portocaliu; tabelul zilei (șase rânduri: nivelul și schimbarea din zi, cu semn); două paragrafe: cauza spusă întâi (R26), mecanismul într-o propoziție (R27), ce e interpretare începe cu „Credem că”.
+- **Dreapta, cardul negru, „The Question”:** întrebarea investitorului ca titlu; răspunsul în primele două cuvinte („Credem că nu.”), apoi dovada; „Față de ediția de luni”: ce e nou și cum stă condiția publicată luni, spusă cinstit, și când ne infirmă; „Ce înseamnă”: pentru piețe, încheiat cu „Ne înșelăm dacă…” și un termen (până vineri, până la următoarea ediție), și pentru investitor, fără recomandări; „Ce urmărim”: două repere care ne-ar schimba răspunsul.
+- **Ce nu are:** indicele de sentiment (sondajul și pozițiile lui sunt săptămânale; rămâne al ediției de luni), tema săptămânii, „Bulls vs Bears”.
+
+Regulile de scris ale ediției de luni se aplică toate: româna întâi (R25), fără „săptămâna aceasta”, niciun cuvânt singur pe ultimul rând, fără recomandări de investiții, fiecare cifră cu data ei.
+
+### Pașii (două-trei ore, nu o zi)
+
+1. `python3 scripts/fetch_data.py updates/<data trimiterii>`, după închiderea burselor americane (după 23:20, ora României; o descărcare din timpul ședinței aduce un preț în mers, pe care `update_check.py` îl ignoră și o spune).
+2. `python3 scripts/update_check.py updates/<data>`: poarta A și tabelul zilei.
+3. Poarta B, cu răspunsurile scrise în `updates/LOG.md`. La un „nu”, folderul se șterge și rândul din jurnal rămâne.
+4. Cercetare doar pe eveniment: comunicatul sau datele de la sursă, două relatări din ziua respectivă, ediția de luni recitită (teza, condiția, calendarul). Fără studii noi: o numărătoare intră pe pagină doar dacă un script din repo o dă deja.
+5. `update_check.py updates/<data> --write`, apoi `content.ro.json`, apoi `content.en.json`.
+6. `python3 scripts/build.py updates/<data>`: aceleași verificări ca la ediția de luni (o pagină, fontul, nimic tăiat, 6–40 mm liberi pe coloană, 480 de cuvinte). Se citesc PNG-urile ambelor limbi.
+7. `sources.md` în folderul raportului (ora-limită, faptele cu starea verificării, ce e interpretare), apoi editorul.
+8. După: ediția de luni spune ce s-a întâmplat cu condiția raportului; `feedback.md` primește rândul lui „De comparat”. Un raport trimis nu se mai modifică și niciun script nu se mai rulează pe folderul lui (pasul 9, punctul 1).
+
+### Cauza se verifică pe prețuri
+
+Lecția de la construirea modelului (`updates/2026-12-16/`): pentru marți, 15 dec. 2026, relatările spuneau că bursa a scăzut de teama dobânzilor, după prețurile de producție. În aceeași zi însă randamentul la 10 ani a coborât (4,86% → 4,84%), cel la 2 ani la fel (4,72% → 4,67%), iar șansa dedusă din futures pentru majorarea din ianuarie a rămas 82%. O cauză preluată dintr-o relatare se compară, înainte de a ajunge pe pagină, cu prețul care ar fi trebuit să se miște dacă ea e adevărată; dacă nu s-a mișcat, pagina spune ce arată prețurile și numește relatarea ca relatare. Regula e valabilă și pentru ediția de luni (pasul 6).
+
+### Modelul
+
+`updates/2026-12-16/` e un model, nu un raport trimis: arată formatul pe evenimentul din 15 dec. 2026 (S&P 500 la cea mai joasă închidere din șase luni), cu datele tăiate la închiderea acelei zile. A fost scris pe 22 dec., când se știa ce a urmat, deci nu dovedește nimic despre cât de bine nimerim; pe pagină scrie „Model, netrimis”. Se poate reconstrui și modifica până când editorul aprobă formatul.
+

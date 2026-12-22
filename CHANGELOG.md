@@ -2,6 +2,16 @@
 
 Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la ediția următoare, dacă a funcționat.
 
+## 2026-12-22 (produs nou: Market Update)
+
+### R29. Un al doilea raport, la mijlocul săptămânii, doar la un eveniment semnificativ
+- **Motiv:** Robert, 22 dec. 2026: „Definește încă un raport de update (emergency update) care are rol de a fi trimis la mijlocul săptămânii, dar doar atunci când avem un eveniment semnificativ care s-a petrecut și despre care un investitor trebuie să aibă răspuns atunci și interpretare.”
+- **Schimbare:** `WORKFLOW.md`, pasul 10 (două porți: una măsurabilă, una a editorului; limite; pagina; pașii) și un rând nou la pasul 6. `scripts/update_check.py` (poarta A, cifrele raportului, `--history`). `scripts/week_numbers.py`: `compute` primește și alte capete decât vineri–vineri; ediția de luni dă aceleași cifre (comparat fișier cu fișier pe o copie a ediției din 21 dec.). `scripts/build.py`: folderele din `updates/` se construiesc cu `template/update.html.j2`, cu cifrele lor și cu limita de 480 de cuvinte. `scripts/render.mjs`: limita de cuvinte vine de la `build.py`. `template/edition.css`: tabelul zilei. `data/history/dgs10.csv` (randamentul la 10 ani, FRED). `updates/LOG.md`, `updates/2026-12-16/` (model, netrimis).
+- **Criteriu de reușită:** editorul aprobă formatul din model; într-un an obișnuit poarta A se deschide de câteva ori, nu săptămânal (pe istoric: 3 săptămâni pe an, mediana 2003–2026); primul raport adevărat e gata în două-trei ore de la închidere și înainte de deschiderea de a doua zi.
+- **Verificare la primul raport adevărat:** de făcut.
+- **Neconfirmat (propunerile noastre, nu ale editorului):** numele „Market Update”; pragurile porții A; lista evenimentelor fără mișcare de preț; „cel mult unul pe săptămână”; ora-limită a trimiterii; structura paginii (tabelul zilei, „Față de ediția de luni”, „Ce urmărim”); limita de 480 de cuvinte; lipsa indicelui de sentiment; graficul pe trei luni în loc de șase. `fetch_data.py` a fost rulat pe un folder de probă din afara repo-ului (22 dec.), nu pe un raport trimis.
+- **Lecție ieșită din construirea modelului:** cauza scrisă în ediția din 21 dec. pentru scăderea de marți („A scăzut din cauza dobânzilor”) nu se potrivește cu randamentele din acea zi, care au coborât. Ediția publicată nu se modifică; regula nouă de verificare e la pasul 6, iar constatarea e în `feedback.md`.
+
 ## 2026-12-21 (ediția din 21 decembrie 2026, cardul temei completat)
 
 ### R28. Locul liber dintr-o coloană se umple cu conținut; limita de cuvinte urcă la 540

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<title>EconoBeats Market Update, {{ c.date_long }}</title>
+<link rel="stylesheet" href="{{ css_href }}">
+</head>
+<body>
+<div class="page update">
+
+  <header class="hero">
+    <div class="top"><img src="{{ logo_href }}" alt="EconoBeats"><div>{{ c.kicker }}</div></div>
+    <h1>{{ c.headline }}</h1>
+    <div class="glass">
+      {% for g in c.cards %}
+      <div class="gc"><div class="t">{{ g.title }}</div><p>{{ g.text }}</p></div>
+      {% endfor %}
+    </div>
+  </header>
+
+  <main class="body">
+    <section class="fit">
+      <div>
+        <div class="sec">What Happened</div>
+        <h2>{{ c.what.title }}</h2>
+      </div>
+      <figure>
+        {{ chart_svg }}
+        <figcaption>{{ c.chart.caption }}</figcaption>
+      </figure>
+      <div class="react">
+        <div class="row head"><span>{{ c.react.head[0] }}</span><span>{{ c.react.head[1] }}</span><span>{{ c.react.head[2] }}</span></div>
+        {% for r in c.react.rows %}
+        <div class="row"><span>{{ r[0] }}</span><span>{{ r[1] }}</span><span><b>{{ r[2] }}</b></span></div>
+        {% endfor %}
+      </div>
+      <div class="explain">
+        {% for w in c.what.explain %}<p>{{ w }}</p>{% endfor %}
+      </div>
+    </section>
+
+    <section class="card fit">
+      <div>
+        <div class="sec">The Question</div>
+        <h2>{{ c.answer.question }}</h2>
+      </div>
+      <div class="why">
+        <p><b>{{ c.answer.short[0] }}</b> {{ c.answer.short[1] }}</p>
+      </div>
+      <div class="why">
+        <div class="sec">{{ c.answer.changed_label }}</div>
+        {% for w in c.answer.changed %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
+      </div>
+      <div class="why">
+        <div class="sec">{{ c.answer.means_label }}</div>
+        {% for w in c.answer.means %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
+      </div>
+      {% if c.answer.watch %}
+      <div class="why">
+        <div class="sec">{{ c.answer.watch_label }}</div>
+        {% for w in c.answer.watch %}<p><b>{{ w[0] }}</b> {{ w[1] }}</p>{% endfor %}
+      </div>
+      {% endif %}
+    </section>
+  </main>
+
+  <footer class="base">
+    <div class="cta">
+      <p><b>{{ c.cta.title }}</b> {{ c.cta.sub }} <span>www.econobeats.com</span></p>
+      <a class="btn" href="https://www.econobeats.com">{{ c.cta.button }}</a>
+    </div>
+    <div class="fine">{{ c.footer.note }}</div>
+  </footer>
+
+</div>
+</body>
+</html>

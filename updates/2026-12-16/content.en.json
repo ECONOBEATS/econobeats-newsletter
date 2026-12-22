@@ -1,0 +1,52 @@
+{
+  "model": true,
+  "date_long": "Wednesday, 16 December 2026",
+  "kicker": "Market Update · Model, not sent · Wednesday, 16 December 2026",
+  "headline": "A new low for the S&amp;P 500. <em>Without November's panic.</em>",
+  "cards": [
+    {"title": "What happened", "text": "The S&amp;P 500 closed at {spx_close} on Tuesday, below its November low. It is the lowest close since 13 April."},
+    {"title": "Why", "text": "US producer prices excluding food and energy rose 0.4% in November, twice as fast as forecast."},
+    {"title": "What comes next", "text": "Thursday: the ECB decision and Micron's results, after the close. Friday: the Bank of Japan decision."}
+  ],
+  "what": {
+    "title": "In two days the S&amp;P 500 has lost {spx_2d_abs}. It is {spx_dd_abs} below its October high.",
+    "explain": [
+      "It fell after an inflation figure above forecasts, but interest rates did not rise. The 10-year Treasury yield slipped to {ust10}, and the market still puts the probability of a Fed rate rise in January at {fed_hike_pct}.",
+      "We think investors feared for the economy, not for rates. Those who fear rates sell bonds too; on Tuesday bonds were bought, which is why their yield fell. All {sectors_down} sectors lost ground, energy and materials the most, and both depend on how the economy does."
+    ]
+  },
+  "chart": {"kind": "line", "months": 3, "high_word": "High", "caption": "Source: Yahoo Finance. Orange: since the close of Friday, 11 December."},
+  "react": {
+    "head": ["At the close of Tuesday, 15 December", "Level", "On the day"],
+    "rows": [
+      ["S&amp;P 500", "{spx_close}", "{spx_day}"],
+      ["Nvidia", "USD {nvda_close}", "{nvda_day}"],
+      ["Oracle", "USD {orcl_close}", "{orcl_day}"],
+      ["US 10-year yield", "{ust10}", "{ust10_pp} pp"],
+      ["VIX", "{vix_close1}", "{vix_pts}"],
+      ["Brent oil", "USD {brent_close}", "{brent_day}"]
+    ]
+  },
+  "answer": {
+    "question": "Is a bigger fall starting?",
+    "short": ["We think not.", "November's low came on a day of panic: the index lost {prior_low_day_abs} that day and the VIX, the price of protection against falls, rose to {prior_low_vix1}. On Tuesday the index closed lower with the VIX at {vix_close1}."],
+    "changed_label": "Since Monday's edition",
+    "changed": [
+      ["What is new.", "The selling has spread from AI stocks to the whole market. The index in which every company has the same weight fell {rsp_day_abs} on Tuesday, as much as the S&amp;P 500."],
+      ["Our condition.", "On Monday we wrote that we would be wrong if Oracle and Micron reported in line with expectations and AI stocks still fell. Oracle beat expectations and rose {orcl_day_abs}; Nvidia still lost {nvda_day_abs}. Half of the condition is met."]
+    ],
+    "means_label": "What it means",
+    "means": [
+      ["For markets.", "A day on which every sector loses a little, while protection gets only {vix_pts_abs} points dearer, shows investors cutting risk, not running. We are wrong if the VIX closes above 30 by Friday."],
+      ["For the investor.", "This autumn's fall belongs mostly to the large companies. Since October the S&amp;P 500 has lost {spx_dd_abs}, the equal-weight index only {rsp_since_record_abs}."]
+    ],
+    "watch_label": "What we watch",
+    "watch": [
+      ["Micron, Thursday.", "The rest of Monday's condition."],
+      ["The 10-year yield.", "If it rises while stocks fall, the fear is about rates and our answer changes."]
+    ]
+  },
+  "cta": {"title": "On the EconoBeats platform", "sub": "we publish the monitoring indicators and the reports on specific investment opportunities.", "button": "Explore the platform"},
+  "footer": {"note": "Model put together on 22 December 2026, after the event, to show the format; it was not sent. Prices at the close of 15 December 2026. Sources: BLS via Reuters and CNBC, US Treasury, Yahoo Finance, Cboe, Oracle. Not investment advice."},
+  "layout": {"chart_height": 290}
+}
