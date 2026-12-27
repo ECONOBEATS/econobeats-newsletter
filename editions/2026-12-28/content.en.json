@@ -1,0 +1,89 @@
+{
+ "date_long": "Monday, 28 December 2026",
+ "kicker": "Market Outlook · Monday, 28 December 2026",
+ "headline": "The chip bill hit Nvidia. <em>The truce lifted the market.</em>",
+ "cards": [
+  {
+   "title": "The chip bill",
+   "text": "Congress voted to ban sales of the most powerful chips to China. Beijing is threatening countermeasures."
+  },
+  {
+   "title": "Inflation and growth",
+   "text": "Prices excluding food and energy rose 3.4% in a year, above estimates. The US economy grew at a 4.3% annual rate in Q3."
+  },
+  {
+   "title": "Year-end",
+   "text": "Wednesday: the Fed's December minutes. Thursday: jobless claims, estimated at 185,000. Friday: the exchange is closed."
+  }
+ ],
+ "pulse": {
+  "title": "The S&amp;P 500 rose {spx_week_abs}. It is {spx_dd_abs} below its October high.",
+  "explain": [
+   "On Tuesday it fell because of the chip bill: Nvidia lost {nvda_tue_abs1}. It won back {nvda_wed_abs1} on Wednesday, after President Trump hesitated to sign the bill; on Thursday he said he would.",
+   "On Thursday it rose because of the trade truce with China, extended by six months late on Wednesday: nearly nine in ten stocks went up. Inflation above estimates, which pushes the Fed to make credit dearer, did not stop the rise. We think investors already expected another hike: the market put the chance at {fed_hike_pct_prev} a week ago and at {fed_hike_pct} today."
+  ]
+ },
+ "chart": {
+  "kind": "line",
+  "months": 6,
+  "high_word": "High",
+  "caption": "Source: Yahoo Finance."
+ },
+ "theme": {
+  "question": "What does the Santa Claus rally say about 2027?",
+  "context": [
+   "The saying goes that stocks rise in the last five sessions of the year and the first two of January, and that when they do not, a weak year follows.",
+   "Since 1950 the S&amp;P 500 has risen in {ss_up} of {ss_n} such windows, with an average gain of {ss_mean}, against {ss_any_mean} in any seven sessions."
+  ],
+  "sides_label": "Bulls vs Bears",
+  "sides": [
+   {
+    "side": "bull",
+    "lead": "Bulls: usually nothing bad followed.",
+    "text": "After {ss_fail_years} failed windows the year ended higher {ss_fail_up} times; after the ones that rose, {ss_ok_up} times out of {ss_ok_years}. The last three windows ended lower, and the market rose {ss_y2024_abs} in 2024 and {ss_y2025_abs} in 2025."
+   },
+   {
+    "side": "bear",
+    "lead": "Bears: the window failed before 2000 and before 2008.",
+    "text": "The index lost {ss_y2000_abs} and {ss_y2008_abs} in those years. After a failed window the year brought {ss_fail_mean} on average, against {ss_ok_mean} after one that rose."
+   }
+  ],
+  "means_label": "What it means",
+  "means": [
+   [
+    "For markets.",
+    "We think this window ends higher: three in four have, and it opened with +{ss_so_far_abs}. We do not read 2027 into it: falls of over 10% came about as often after windows that rose ({ss_ok_bad} of {ss_ok_years}) as after failed ones ({ss_fail_bad} of {ss_fail_years}). The risk is China's answer to the chip bill. We are wrong if on 5 January the S&amp;P 500 closes below {ss_base}, its level before the window."
+   ],
+   [
+    "For investors.",
+    "A habit of the market is not a rule: in the last ten windows the average gain was {ss_10_mean}, less than half the average since 1950."
+   ]
+  ]
+ },
+ "cta": {
+  "title": "On the EconoBeats platform",
+  "sub": "we publish the monitoring indicators and the reports on specific investment opportunities.",
+  "button": "Explore the platform"
+ },
+ "footer": {
+  "note": "Prices to 24 December 2026. Sources: Fed, BEA, Yahoo Finance, Cboe, CFTC, AAII, AP, CNBC, NBC, ABC. Not investment advice."
+ },
+ "layout": {
+  "chart_height": 255
+ },
+ "sentiment": {
+  "title": "EconoBeats Sentiment Index",
+  "index": {
+   "label": "EconoBeats Sentiment Index",
+   "states": {
+    "fear": "Fear",
+    "caution": "Caution",
+    "optimism": "Optimism",
+    "euphoria": "Euphoria"
+   }
+  },
+  "caption": "Source: EconoBeats.",
+  "lead": "Optimism came back before prices did.",
+  "text": "The VIX, the price of protection against falls, dropped to {si_vix}, and in Wednesday's AAII survey bulls outnumbered bears. Yet the S&amp;P 500 is {si_spx_vs_avg_abs} below its six-month average. After days of optimism the market was higher a month later {si_state_up21} of the time, about as often as usual ({si_all_up21})."
+ }
+}

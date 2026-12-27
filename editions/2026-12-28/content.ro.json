@@ -1,0 +1,89 @@
+{
+ "date_long": "luni, 28 decembrie 2026",
+ "kicker": "Market Outlook · Luni, 28 decembrie 2026",
+ "headline": "Legea cipurilor a lovit Nvidia. <em>Armistițiul a ridicat bursa.</em>",
+ "cards": [
+  {
+   "title": "Legea cipurilor",
+   "text": "Congresul a votat interzicerea vânzării celor mai puternice cipuri în China. Beijingul amenință cu măsuri de răspuns."
+  },
+  {
+   "title": "Inflație și creștere",
+   "text": "Inflația fără alimente și energie: 3,4% în noiembrie, peste estimări. Economia SUA a crescut în ritm anual de 4,3% în trimestrul trei."
+  },
+  {
+   "title": "Sfârșit de an",
+   "text": "Miercuri apare procesul-verbal al ședinței Fed din decembrie. Joi: cererile de șomaj, estimate la 185.000. Vineri, bursa e închisă."
+  }
+ ],
+ "pulse": {
+  "title": "S&amp;P 500 a urcat cu {spx_week_abs}. E cu {spx_dd_abs} sub maximul din octombrie.",
+  "explain": [
+   "Marți a scăzut din cauza legii cipurilor: Nvidia a pierdut {nvda_tue_abs1}. Miercuri a recuperat {nvda_wed_abs1}, după ce președintele Trump a ezitat să semneze legea; joi a anunțat că o va semna.",
+   "Joi a crescut datorită armistițiului comercial cu China, prelungit cu șase luni miercuri, spre închidere: au urcat aproape nouă din zece acțiuni. Inflația peste estimări, care îl împinge pe Fed să scumpească creditul, n-a oprit creșterea. Credem că investitorii se așteptau deja la o nouă majorare: piața îi dădea {fed_hike_pct_prev} șanse acum o săptămână și {fed_hike_pct} azi."
+  ]
+ },
+ "chart": {
+  "kind": "line",
+  "months": 6,
+  "high_word": "Maxim",
+  "caption": "Sursa: Yahoo Finance."
+ },
+ "theme": {
+  "question": "Ce spune raliul de Moș Crăciun despre 2027?",
+  "context": [
+   "Se spune că bursa urcă în ultimele cinci ședințe din an și în primele două din ianuarie, iar când nu urcă, urmează un an slab.",
+   "Din 1950, S&amp;P 500 a urcat în {ss_up} din {ss_n} de astfel de ferestre, cu un câștig mediu de {ss_mean}, față de {ss_any_mean} în șapte ședințe oarecare."
+  ],
+  "sides_label": "Bulls vs Bears",
+  "sides": [
+   {
+    "side": "bull",
+    "lead": "Optimiștii: de obicei, n-a urmat nimic rău.",
+    "text": "După {ss_fail_years} ferestre ratate, anul s-a încheiat pe plus de {ss_fail_up} ori; după cele reușite, de {ss_ok_up} de ori din {ss_ok_years}. Ultimele trei ferestre au fost pe minus, iar bursa a urcat cu {ss_y2024_abs} în 2024 și cu {ss_y2025_abs} în 2025."
+   },
+   {
+    "side": "bear",
+    "lead": "Pesimiștii: fereastra a fost ratată înainte de 2000 și de 2008.",
+    "text": "Indicele a pierdut atunci {ss_y2000_abs} și {ss_y2008_abs}. După o fereastră ratată, anul a adus în medie {ss_fail_mean}, față de {ss_ok_mean} după una reușită."
+   }
+  ],
+  "means_label": "Ce înseamnă",
+  "means": [
+   [
+    "Pentru piețe.",
+    "Credem că fereastra de acum se încheie pe plus: a urcat în trei cazuri din patru și a început cu +{ss_so_far_abs}. Nu citim însă în ea anul 2027: scăderile de peste 10% au venit cam la fel de des după ferestrele reușite ({ss_ok_bad} din {ss_ok_years}) ca după cele ratate ({ss_fail_bad} din {ss_fail_years}). Riscul e răspunsul Chinei la legea cipurilor. Ne înșelăm dacă pe 5 ianuarie S&amp;P 500 închide sub {ss_base}, nivelul de dinaintea ferestrei."
+   ],
+   [
+    "Pentru investitor.",
+    "Un obicei al bursei nu e o regulă: în ultimele zece ferestre, câștigul mediu a fost de {ss_10_mean}, sub jumătate din media de după 1950."
+   ]
+  ]
+ },
+ "cta": {
+  "title": "Pe platforma EconoBeats",
+  "sub": "publicăm indicatorii de monitorizare și rapoartele concrete cu oportunități de investiții.",
+  "button": "Explorează platforma"
+ },
+ "footer": {
+  "note": "Prețuri la 24 decembrie 2026. Surse: Fed, BEA, Yahoo Finance, Cboe, CFTC, AAII, AP, CNBC, NBC, ABC. Nu este consultanță de investiții."
+ },
+ "layout": {
+  "chart_height": 255
+ },
+ "sentiment": {
+  "title": "EconoBeats Sentiment Index",
+  "index": {
+   "label": "Indicele de sentiment EconoBeats",
+   "states": {
+    "fear": "Teamă",
+    "caution": "Prudență",
+    "optimism": "Optimism",
+    "euphoria": "Euforie"
+   }
+  },
+  "caption": "Sursa: EconoBeats.",
+  "lead": "Optimismul s-a întors înaintea prețurilor.",
+  "text": "VIX, prețul protecției împotriva scăderilor, a coborât la {si_vix}, iar în sondajul AAII de miercuri optimiștii i-au depășit pe pesimiști. S&amp;P 500 e însă cu {si_spx_vs_avg_abs} sub media ultimelor șase luni. După zilele cu optimism, bursa era mai sus peste o lună în {si_state_up21} din cazuri, cam cât de obicei ({si_all_up21})."
+ }
+}

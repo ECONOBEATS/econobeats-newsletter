@@ -6,6 +6,7 @@
 
 The week is the last full Monday-Friday before the edition date. Changes compare the
 last close of that week with the last close of the week before (WORKFLOW.md, step 3).
+When the exchange is closed on a Friday, the last S&P 500 close before it stands in for it.
 """
 import csv
 import datetime as dt
@@ -57,6 +58,9 @@ def compute(edition_dir, bounds=None):
     prev_fri, fri = bounds or week_bounds(edition_date)
     daily = load_daily(edition_dir)
     tsy = load_treasury(edition_dir)
+    if not bounds:
+        # a Friday on which New York is closed (25 Dec 2026): the week ends, or starts, on the last S&P 500 close before it
+        prev_fri, fri = (last_on_or_before(daily["^GSPC"], d)[0] for d in (prev_fri, fri))
     year_end = dt.date(fri.year - 1, 12, 31)
     out = {"edition": edition_date.isoformat(), "week_start_close": prev_fri.isoformat(),
            "week_end_close": fri.isoformat(), "assets": {}, "treasury": {}, "fed_funds": {}, "facts": {}}

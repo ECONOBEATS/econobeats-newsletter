@@ -248,6 +248,42 @@ Pagina spune: „A scăzut din cauza dobânzilor. Marți, prețurile de producț
 
 „Credem că minimul de marți rezistă: când scăderea a fost sub 20%, ca acum, a rezistat în 8 cazuri din 9. Riscul e inflația de miercuri: o cifră peste estimări ar ridica dobânzile. Ne înșelăm dacă S&P 500 închide sub 6.893 în următoarele trei luni.” De urmărit până în jurul datei de 23 martie 2027 (63 de ședințe), nu doar după 25 decembrie; de notat și cifra inflației de miercuri și ce a făcut randamentul pe 10 ani.
 
+**Ce a urmat, notat pe 27 dec. 2026 (textul ediției nu se modifică):**
+
+- Inflația de miercuri, 23 dec. (PCE fără alimente și energie): 3,4%, peste estimarea de 3,3% scrisă în ediție. Cifra s-a produs, urmarea nu: randamentul la 10 ani a urcat de la 5,02% la 5,03% în ziua cifrei (5,04% joi), probabilitatea majorării din ianuarie de la 84% la 86%, iar S&P 500 a crescut cu 0,8% în acea zi și cu 1,8% pe săptămână. Riscul numit de noi („o cifră peste estimări ar ridica dobânzile”) a fost supraestimat: majorarea era deja în prețuri.
+- Condiția („sub 6.893 în următoarele trei luni”): neatinsă. Cea mai joasă închidere a săptămânii: 7.318,07 (22 dec.). Se urmărește în continuare, până pe 23 martie 2027.
+
+## Ediția din 28 decembrie 2026
+
+### Editor (Robert), 27 dec. 2026
+
+| Ce a spus | Ce am înțeles | Ce am făcut |
+|---|---|---|
+| „Fa market outlook pentru maine” | Ediția de luni, 28 dec., pe formatul aprobat (R1–R28), fără schimbări de format. | Ediție nouă în `editions/2026-12-28/`, RO și EN, câte o pagină. Tema: „Ce spune raliul de Moș Crăciun despre 2027?”, numărată de noi pe S&P 500 din 1950 (`scripts/santa_study.py`). Nicio regulă nouă de la editor. |
+
+### Cititori
+
+Nimic încă.
+
+### Cifre de audiență
+
+Nimic încă.
+
+### Evaluare proprie (nu e feedback extern)
+
+- Săptămâna a avut patru ședințe (vineri, 25 dec., bursa a fost închisă). `week_numbers.py` se oprea cu eroare; l-am corectat să ia ultima închidere a S&P 500 dinaintea vinerii. Titlul „Market Pulse” nu mai spune „în patru ședințe” (tăiat pentru spațiu): cititorul vede doar „a urcat cu 1,8%”.
+- Prima variantă a avut 615 cuvinte (limita: 540) și a cerut nouă runde de tăieri în română și patru în engleză. Tot nu scriu scurt din prima.
+- Cauza creșterii: relatările leagă și miercurea, și joia de armistițiul cu China. Pe barele de 30 de minute, creșterea de miercuri vine în mare parte înaintea anunțului (făcut spre închidere), iar cea de joi e un salt la deschidere. Pagina leagă armistițiul doar de joi. E regula „cauza se pune lângă prețuri” (R29), aplicată prima dată la ediția de luni.
+- Am scris întâi „Pesimiștii: după ferestrele ratate au venit cei mai răi ani”. Fals: din cei mai răi ani de după 1950, doar 2008 a urmat unei ferestre ratate (1974, 2002 și 2022 nu). Corectat înainte de livrare în „fereastra a fost ratată înainte de 2000 și de 2008”. Un titlu de argument se verifică pe aceeași numărătoare ca textul lui.
+- Cel mai bun argument al pesimiștilor (în cele trei luni de după o fereastră ratată, bursa a urcat doar în 9 cazuri din 18, față de 36 din 58) a ieșit de pe pagină la tăiere. Cele două tabere nu mai sunt la fel de tari: pesimiștii au rămas cu doi ani și o medie trasă în jos de 2008. E notat în `sources.md`.
+- „Credem că fereastra se încheie pe plus” se sprijină pe frecvența de bază (76%) și pe avansul din prima zi, nu pe o analiză a săptămânii. E o poziție cinstită, dar ieftină.
+- Din surse secundare: „aproape nouă din zece acțiuni”, estimarea de 185.000 pentru cererile de șomaj, estimarea de 3,3% pentru inflație, ziua procesului-verbal al Fed (dedusă din regulă și confirmată de două calendare). Comunicatul oficial al prelungirii armistițiului nu l-am găsit pe site-urile Trezoreriei și USTR; faptul vine din NBC și CNBC.
+- Nu știm dacă legea cipurilor a fost semnată după joi seara.
+
+### De comparat după 5 ianuarie
+
+„Credem că fereastra de acum se încheie pe plus: a urcat în trei cazuri din patru și a început cu +0,7%. Nu citim însă în ea anul 2027 […] Riscul e răspunsul Chinei la legea cipurilor. Ne înșelăm dacă pe 5 ianuarie S&P 500 închide sub 7.378, nivelul de dinaintea ferestrei.” De notat: închiderea din 5 ian. 2027, dacă legea a fost semnată și ce a răspuns China, cererile de șomaj de joi (estimate la 185.000).
+
 ## Market Update (produsul de la mijlocul săptămânii)
 
 ### Editor (Robert), 22 dec. 2026

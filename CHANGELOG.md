@@ -2,6 +2,23 @@
 
 Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la ediția următoare, dacă a funcționat.
 
+## 2026-12-27 (ediția din 28 decembrie)
+
+Nicio regulă nouă de la editor („Fa market outlook pentru maine”). Trei schimbări în unelte, toate ale noastre:
+
+### Săptămâna care se încheie într-o zi de sărbătoare
+- **Motiv:** vineri, 25 dec. 2026, bursa din New York a fost închisă; `week_numbers.py` căuta închiderea de vineri și se oprea cu eroare.
+- **Schimbare:** când vinerea (sau vinerea dinainte) nu are ședință, scriptul ia ultima închidere a S&P 500 dinaintea ei. Ediția din 28 dec. compară 18 dec. cu joi, 24 dec. `WORKFLOW.md`, pasul 9, punctul 3, spune ce se verifică de mână într-o astfel de săptămână.
+- **Cum se vede că a funcționat:** `numbers.json` are `week_end_close` 2026-12-24 și patru zile la fiecare activ; cifrele se potrivesc cu relatările (S&P 500 +1,8%, Nasdaq +1,2%, Dow +2,0% după CNBC).
+
+### `scripts/santa_study.py`: fereastra de sfârșit de an, numărată din 1950
+- **Motiv:** tema ediției (R26: idee contestată, verificată cu numărătoarea noastră, printr-un script din repo).
+- **Schimbare:** script nou, după modelul `rally_study.py`: randamentul fiecărei ferestre (ultimele cinci ședințe din decembrie și primele două din ianuarie), ce a urmat după cele ratate și după cele reușite (anul, următoarele 63 de ședințe), reperul (orice șapte ședințe), fereastra deschisă acum. Scrie `<ediție>/data/santa_study.json`; `build.py` îi citește cifrele ca `{ss_*}`.
+- **Cum se vede că a funcționat:** 58 din 76 de ferestre pe plus (76%; Carson dă 76,3%), medie 1,25% (Admirals: 1,3%); ultimele trei: −0,9%, −0,5%, −0,1%, ca la CNBC.
+
+### Cifre noi pentru text în `build.py`
+- `{fed_hike_pct_prev}` (probabilitatea majorării cu o săptămână înainte), `{si_state_up21}`, `{si_all_up21}`, `{si_state_vol}`, `{si_all_vol}`, `{si_spx_vs_avg_abs}` (din analiza indicelui de sentiment). Edițiile vechi nu le folosesc; ediția din 21 dec. nu a fost reconstruită.
+
 ## 2026-12-22 (produs nou: Market Update)
 
 ### R36. Formatul Market Update, aprobat

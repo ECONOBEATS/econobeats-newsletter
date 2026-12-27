@@ -39,6 +39,7 @@ python3 scripts/sentiment_data.py
 ```bash
 python3 scripts/sentiment_index.py editions/2026-12-21
 python3 scripts/rally_study.py editions/2026-12-21        # doar când tema ediției folosește numărătoarea (R26)
+python3 scripts/santa_study.py editions/2026-12-28        # la fel: fereastra de sfârșit de an, din 1950 (ediția din 28 dec.)
 ```
 
 ```bash

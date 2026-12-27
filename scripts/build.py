@@ -120,16 +120,47 @@ def figures(numbers, lang, series=()):
         f["ust10_record_day"] = fmt(facts["ust10_on_spx_record_day"]["level"], 1, lang) + "%"
     if facts.get("fed_next_meeting"):                     # the futures-implied chance of a 25-point move at the next meeting
         f["fed_hike_pct"] = "%d%%" % facts["fed_next_meeting"]["hike_25bp_pct"]
+        if facts["fed_next_meeting"].get("hike_25bp_pct_week_ago") is not None:
+            f["fed_hike_pct_prev"] = "%d%%" % facts["fed_next_meeting"]["hike_25bp_pct_week_ago"]
     if si:                                                # what stands behind the index, for the analysis under it
         i = si["inputs"]
         f["si_vix"] = fmt(i["vix"], 1, lang)
         f["si_sectors_up"] = str(round(i["sector_funds_above_50d_avg_share"] * 11))
+        st, al = si["analysis"]["after_each_state"].get(si["state"]), si["analysis"]["all_days"]
+        if st:                                            # the month after days in today's state, against the month after any day
+            f["si_state_up21"], f["si_all_up21"] = "%d%%" % st["after_21d"]["higher_pct"], "%d%%" % al["after_21d"]["higher_pct"]
+            f["si_state_vol"] = fmt(st["next_month_volatility_pct"], 0, lang) + "%"
+            f["si_all_vol"] = fmt(al["next_month_volatility_pct"], 0, lang) + "%"
+        f["si_spx_vs_avg_abs"] = fmt(abs(i["spx_vs_125d_avg_pct"]), 1, lang) + "%"
     if s:
         f["sent_bull1"], f["sent_bear1"] = (fmt(s[k], 1, lang) + "%" for k in ("bull", "bear"))
     if "BZ=F" in a:
         f["brent_w_abs0"] = fmt(abs(a["BZ=F"]["week_pct"]), 0, lang) + "%"
     if facts.get("spx_week_low"):
         f["spx_low_level"] = fmt(facts["spx_week_low"]["level"], 0, lang)
+    ss = numbers.get("santa_study")
+    if ss:                                                # the year-end window counted since 1950 (data/santa_study.json)
+        fy, wy = ss["after_a_failed_window"]["year"], ss["after_a_window_that_rose"]["year"]
+        f.update({"ss_n": str(ss["windows_counted"]), "ss_up": str(ss["ended_higher"]), "ss_down": str(ss["ended_lower"]),
+                  "ss_mean": fmt(ss["mean_pct"], 2, lang) + "%", "ss_any_up": "%d%%" % ss["any_7_sessions"]["higher_pct"],
+                  "ss_any_mean": fmt(ss["any_7_sessions"]["mean_pct"], 2, lang) + "%",
+                  "ss_fail_years": str(fy["cases"]), "ss_fail_up": str(fy["higher"]), "ss_fail_med": fmt(fy["median_pct"], 1, lang) + "%",
+                  "ss_fail_bad": str(fy["lower_by_10pct_or_more"]),
+                  "ss_fail_mean": fmt(fy["mean_pct"], 1, lang) + "%", "ss_ok_mean": fmt(wy["mean_pct"], 1, lang) + "%",
+                  "ss_ok_years": str(wy["cases"]), "ss_ok_up": str(wy["higher"]), "ss_ok_med": fmt(wy["median_pct"], 1, lang) + "%",
+                  "ss_ok_bad": str(wy["lower_by_10pct_or_more"]),
+                  "ss_fail_q_n": str(ss["after_a_failed_window"]["next_63_sessions"]["cases"]),
+                  "ss_fail_q_up": str(ss["after_a_failed_window"]["next_63_sessions"]["higher"]),
+                  "ss_ok_q_n": str(ss["after_a_window_that_rose"]["next_63_sessions"]["cases"]),
+                  "ss_ok_q_up": str(ss["after_a_window_that_rose"]["next_63_sessions"]["higher"]),
+                  "ss_run": str(ss["failures_in_a_row_now"]), "ss_10_mean": fmt(ss["last_10_windows"]["mean_pct"], 2, lang) + "%",
+                  "ss_10_up": str(ss["last_10_windows"]["ended_higher"])})
+        for w in ss["failed_windows"]:                    # the year after each failed window: {ss_y2008_abs}, {ss_y2024_abs}
+            if w.get("year_after_pct") is not None:
+                f["ss_y%d_abs" % (int(w["window"][:4]) + 1)] = fmt(abs(w["year_after_pct"]), 1, lang) + "%"
+        if ss.get("current"):
+            f["ss_base"] = fmt(ss["current"]["base_close"], 0, lang)
+            f["ss_so_far_abs"] = fmt(abs(ss["current"]["so_far_pct"]), 1, lang) + "%"
     rs = numbers.get("rally_study")
     if rs:                                                # what followed rallies this large (data/rally_study.json)
         f["rs_n"], f["rs_after_fall"] = str(rs["earlier_episodes"]), str(rs["after_a_fall_of_10pct_or_more"])
@@ -524,6 +555,8 @@ def build(edition_dir, lang):
     numbers["sentiment"] = json.load(open(sent_path)) if os.path.exists(sent_path) else None
     si_path = os.path.join(edition_dir, "data", "sentiment_index.json")
     numbers["sentiment_index"] = json.load(open(si_path)) if os.path.exists(si_path) else None
+    ss_path = os.path.join(edition_dir, "data", "santa_study.json")
+    numbers["santa_study"] = json.load(open(ss_path)) if os.path.exists(ss_path) else None
     rs_path = os.path.join(edition_dir, "data", "rally_study.json")
     numbers["rally_study"] = json.load(open(rs_path)) if os.path.exists(rs_path) else None
     raw = json.load(open(os.path.join(edition_dir, f"content.{lang}.json")))
