@@ -261,6 +261,7 @@ Pagina spune: „A scăzut din cauza dobânzilor. Marți, prețurile de producț
 |---|---|---|
 | „Fa market outlook pentru maine” | Ediția de luni, 28 dec., pe formatul aprobat (R1–R28), fără schimbări de format. | Ediție nouă în `editions/2026-12-28/`, RO și EN, câte o pagină. Tema: „Ce spune raliul de Moș Crăciun despre 2027?”, numărată de noi pe S&P 500 din 1950 (`scripts/santa_study.py`). Nicio regulă nouă de la editor. |
 | „cum arata istoric sentiment index de la econobeats”, apoi „Pune în repo” | Vrea să vadă istoricul indicelui, nu doar citirea săptămânii; pagina rămâne în repo ca unealtă. Nu a cerut-o în newsletter. | Pagină interactivă cu istoricul zilnic din dec. 2005 (`sentiment/econobeats-sentiment-index-istoric.html`, refăcută de `scripts/sentiment_history.py`). Ediția din 28 dec. nu a fost atinsă. |
+| „pune market outlook in platforma in romana si engleza” (27 dec.) | Ediția din 28 dec. în Insights, categoria Market Weekly, ca edițiile din 14 și 21 dec.; cererea e acordul pentru încărcarea pe live. | Probă fără scriere, apoi încărcare cu `scripts/outlook-upload.mjs` din repo-ul platformei: postarea publică `market-outlook-2026-12-28`, cu pagina în engleză și în română. Verificată pe site în ambele limbi. |
 
 ### Cititori
 
