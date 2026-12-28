@@ -315,3 +315,21 @@ Nimic încă.
 - „Credem că investitorii s-au temut pentru economie, nu de dobânzi” se sprijină pe o singură zi (randamente în scădere, energia și materialele cel mai jos). E o interpretare, marcată ca atare.
 - Cifra prețurilor de producție vine din două relatări, nu din comunicatul BLS.
 
+## Thematic Report (raportul tematic)
+
+### Editor (Robert), 28 dec. 2026
+
+- Cererea: „pornește o variantă de macro-tematic report, în același stil, dar să aibă 4–5 pagini și îmbogățește-l vizual integrând imagini. Un exemplu poate fi cuprul ca temă de investiții economică - macro. Vreau să dezvoltăm un tip de raport pentru tematice”.
+- Prima variantă (cupru, cinci pagini) i-a fost trimisă pe 28 dec. 2026. Răspuns: încă nu.
+
+### Evaluare proprie (nu e feedback extern)
+
+- Structura pe cinci pagini, alegerea fotografiilor, limita de 1.700 de cuvinte și secțiunea „Cum se vede tema pe piață” sunt alegerile noastre, neconfirmate.
+- Șase fapte vin din relatări, nu din sursa primară (lista e în `thematic/editions/copper-2026-12/sources.md`).
+- Poziția („Credem că 2027 nu aduce un nou record”) se sprijină pe nouă cazuri din 66 de ani: puține, și în prețuri nominale.
+- Ultima zi de preț de la Londra e 24 decembrie; raportul e datat 28.
+
+### De comparat
+
+- La 31 decembrie 2027: a închis prețul cash de la Londra peste USD 14.850 pe tonă?
+- În primăvara lui 2027: prognoza ICSG pentru 2027 (surplus de 368.000 t în octombrie 2026).

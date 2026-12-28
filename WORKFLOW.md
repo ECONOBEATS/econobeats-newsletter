@@ -202,3 +202,7 @@ Primul exemplu era scris pe evenimentul din 15 dec. 2026 (S&P 500 la cea mai joa
 ### Fondurile, în ziua dividendului
 
 Lecția exemplului din 22 dec. **[R35]**: luni, 21 dec. 2026, fondurile sectoriale SPDR arătau 5 sectoare din 11 în scădere (XLP −2,11%), iar două relatări spuneau că a scăzut unul singur (−0,85%). Diferența e, cel mai probabil, dividendul trimestrial: în ziua în care îl plătește, prețul unui fond scade cu suma plătită, fără ca sectorul să scadă. La sfârșit de martie, iunie, septembrie și decembrie, schimbarea pe o zi a unui fond (sectoarele, RSP, SMH) nu se scrie pe pagină fără o a doua sursă; pentru indici (^GSPC, ^VIX) problema nu există.
+
+## 11. Thematic Report: raportul tematic pe 4–5 pagini [R37]
+
+Are folderul lui, `thematic/`, cu propriul șablon și propriile scripturi; regulile sunt în [`thematic/SPEC.md`](thematic/SPEC.md). Din pașii de mai sus rămân valabile: româna întâi, o idee contestată verificată prin numărătoarea noastră, „Credem că…” cu „Ne înșelăm dacă…”, „Bulls vs Bears”, sursele mici sub grafice, cifrele calculate la construire. În plus: fotografii reale cu licență notată în `images.json`, o singură serie de preț numită în text, iar faptele luate din relatări sunt trecute separat în `sources.md`.

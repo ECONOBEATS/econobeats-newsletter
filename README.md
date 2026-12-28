@@ -4,6 +4,8 @@ Ediția de luni a newsletterului **EconoBeats — Market Outlook**: o pagină A4
 
 Al doilea produs: **Market Update**, raportul de urgență de la mijlocul săptămânii, scris doar când un eveniment semnificativ cere un răspuns înainte de luni (`WORKFLOW.md`, pasul 10; jurnalul deciziilor: [`updates/LOG.md`](updates/LOG.md)).
 
+Al treilea produs, în lucru: **Thematic Report**, un raport pe 4–5 pagini despre o temă macro de investiții, cu fotografii și grafice (regulile: [`thematic/SPEC.md`](thematic/SPEC.md); prima variantă, despre cupru: `thematic/editions/copper-2026-12/`).
+
 - Cum se lucrează, pas cu pas: [`WORKFLOW.md`](WORKFLOW.md)
 - Ce s-a schimbat în proces și de ce: [`CHANGELOG.md`](CHANGELOG.md)
 - Feedback primit, pe ediții: [`feedback.md`](feedback.md)

@@ -2,6 +2,14 @@
 
 Fiecare intrare: ce s-a schimbat, de ce, cum se vede că a funcționat și, la ediția următoare, dacă a funcționat.
 
+## 2026-12-28 (Thematic Report, prima variantă: cuprul)
+
+### R37. Un al treilea produs: raportul tematic pe 4–5 pagini, cu fotografii
+- **Motiv:** cererea editorului (Robert, 28 dec. 2026): „pornește o variantă de macro-tematic report, în același stil, dar să aibă 4–5 pagini și îmbogățește-l vizual integrând imagini. Un exemplu poate fi cuprul […] vreau să dezvoltăm un tip de raport pentru tematice”.
+- **Schimbare:** folderul `thematic/` (șablon, stiluri, `charts.py`, `build.py`, `render.mjs`, uneltele pentru fotografii `commons.py` și `nasa.py`), regulile în `thematic/SPEC.md`, pasul 11 în `WORKFLOW.md`. Prima temă: `thematic/editions/copper-2026-12/`, cinci pagini, în română și engleză.
+- **Criteriu de reușită:** editorul recunoaște stilul Market Outlook, iar paginile nu par „text cu poze”; fiecare fotografie are autor și licență în registru; fiecare cifră are sursa în `sources.md`.
+- **Verificare:** de făcut, după ce vede editorul prima variantă.
+
 ## 2026-12-27 (ediția din 28 decembrie)
 
 Nicio regulă nouă de la editor („Fa market outlook pentru maine”). Trei schimbări în unelte, toate ale noastre:

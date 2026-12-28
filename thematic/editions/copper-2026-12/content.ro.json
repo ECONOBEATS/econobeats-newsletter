@@ -1,0 +1,455 @@
+{
+ "topic": "Cupru",
+ "date_long": "28 decembrie 2026",
+ "kicker": "Thematic Report · 28 decembrie 2026",
+ "running": "Thematic Report · Cupru",
+ "pages": [
+  {
+   "cover": {
+    "photo": "hero",
+    "focus": "50% 40%",
+    "sec": "Cupru",
+    "title": "Cuprul lipsește din mine, <em>nu din depozite</em>",
+    "deck": "Minele scot mai puțin decât anul trecut, iar bursele de metale au cele mai mari stocuri din 2003. Ambele sunt adevărate. De aici pornește tot ce a făcut prețul în 2026 și ce credem că urmează.",
+    "cards": [
+     {
+      "v": "USD {rec}",
+      "p": "pe tonă: recordul de la Londra, atins pe {rec_day}"
+     },
+     {
+      "v": "−{fall}",
+      "p": "de la record până pe {now_day_short}. Prețul de acum: USD {now}"
+     },
+     {
+      "v": "{corr}",
+      "p": "corelația cuprului cu S&amp;P 500 în 2026 (1 = se mișcă la fel): cea mai mare din {corr_first} încoace"
+     }
+    ]
+   },
+   "blocks": [
+    {
+     "type": "cols",
+     "left": [
+      {
+       "type": "text",
+       "sec": "Pe scurt",
+       "p": [
+        "<b>Ce s-a întâmplat.</b> Cuprul a urcat cu {y2025} în 2025 și a ajuns la USD {rec} pe tonă în august 2026. De atunci a pierdut {fall} și încheie anul cu {y2026} sub nivelul de la care l-a început.",
+        "<b>De ce nu se contrazic lipsa și surplusul.</b> Lipsește minereul: producția minelor a scăzut în 2026, iar o mină nouă durează în jur de 17 ani. Metal rafinat, în schimb, este: consumul a crescut cu doar 1%, iar teama de un tarif american a adunat cuprul în depozitele din New York.",
+        "<b>Ce credem.</b> Lipsa e reală, dar ține de calendarul minelor și se va simți după 2030. Credem că 2027 nu aduce un nou record. Ne înșelăm dacă prețul de la Londra trece de USD {rec} până la sfârșitul lui 2027."
+       ]
+      }
+     ],
+     "right": [
+      {
+       "type": "fig",
+       "chart": "price",
+       "title": "Prețul cuprului la Londra",
+       "unit": "USD pe tonă, preț cash la London Metal Exchange, zilnic, ianuarie 2024 – {now_day}",
+       "conclusion": "După un an și jumătate de urcare, prețul a pierdut o cincime în patru luni.",
+       "source": "Sursa: London Metal Exchange, prin Westmetall."
+      }
+     ]
+    },
+    {
+     "type": "contents",
+     "entries": [
+      [
+       "2",
+       "Cererea"
+      ],
+      [
+       "3",
+       "Oferta"
+      ],
+      [
+       "4",
+       "Prețul"
+      ],
+      [
+       "5",
+       "Ce credem"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "band": {
+    "photo": "lights",
+    "focus": "60% 42%",
+    "sec": "Cererea",
+    "title": "Lumea are nevoie de mai mult cupru.<br>Doar că nu anul acesta."
+   },
+   "blocks": [
+    {
+     "type": "cols",
+     "left": [
+      {
+       "type": "text",
+       "p": [
+        "Cuprul duce curentul, așa că tot ce se electrifică cere mai mult. Partea mare nu sunt mașinile, ci rețelele: State Grid, operatorul rețelei electrice din China, a anunțat investiții de CNY 4.000 mld. pentru 2026–2030, cu 40% peste cei cinci ani dinainte.",
+        "China folosește 59% din cuprul rafinat al lumii, deci cererea globală se decide acolo. În primele zece luni din 2026 consumul a crescut cu 2% în China și a scăzut cu 0,5% în restul lumii. Pe total: plus 1%.",
+        "Pe termen lung, estimările merg în aceeași direcție și diferă doar ca viteză. Agenția Internațională a Energiei vede cererea cu un sfert mai mare în 2040. S&amp;P Global o vede cu 50% mai mare, la 42 de milioane de tone."
+       ]
+      }
+     ],
+     "right": [
+      {
+       "type": "fig",
+       "chart": "uses",
+       "title": "Unde ajunge cuprul",
+       "unit": "% din cuprul folosit în lume, 2025",
+       "conclusion": "Aproape jumătate merge în clădiri și în bunuri obișnuite, care țin de mersul economiei, nu de tranziția energetică.",
+       "source": "Sursa: IWCC, în ICSG World Copper Factbook 2026."
+      }
+     ]
+    },
+    {
+     "type": "trio",
+     "items": [
+      {
+       "v": "28,6 mil. t",
+       "p": "consumul mondial de cupru rafinat în 2026",
+       "s": "ICSG, prognoza din 14 octombrie 2026"
+      },
+      {
+       "v": "83 kg",
+       "p": "de cupru într-o mașină electrică, față de 23 kg într-una cu motor termic",
+       "s": "International Copper Association"
+      },
+      {
+       "v": "+2,5%",
+       "now": true,
+       "p": "creșterea consumului așteptată în 2027, după +1,5% în 2026",
+       "s": "ICSG, prognoza din 14 octombrie 2026"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "sec": "Inteligența artificială",
+     "h3": "Povestea e mai mare decât cantitatea",
+     "blocks": [
+      {
+       "type": "fig",
+       "chart": "ai_share",
+       "title": "Cât din cererea de cupru sunt centrele de date",
+       "unit": "% din cererea mondială de cupru rafinat; bara arată primele 10%",
+       "source": "Surse: Agenția Internațională a Energiei (2025); S&amp;P Global, citată de Reuters."
+      },
+      {
+       "type": "cols",
+       "left": [
+        {
+         "type": "text",
+         "p": [
+          "În 2026 cuprul a fost cumpărat și ca pariu pe centrele de date. Cantitățile sunt modeste: Agenția Internațională a Energiei estimează 250.000–550.000 de tone pe an în 2030, adică <b>1–2% din cerere</b>. S&amp;P Global ajunge la 1,1 milioane de tone încă din 2025, dar numără și rețeaua care le alimentează: în jur de 4%."
+         ]
+        }
+       ],
+       "right": [
+        {
+         "type": "text",
+         "p": [
+          "Tehnologia lucrează și ea împotriva cuprului: Nvidia spune că trecerea centrelor de date la 800 de volți cere cu 45% mai puțin cupru. Centrele de date contează pentru cupru mai mult prin rețeaua electrică pe care o cer decât prin ce au înăuntru."
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "band": {
+    "photo": "trucks",
+    "focus": "50% 52%",
+    "sec": "Oferta",
+    "title": "O mină nouă durează 17 ani"
+   },
+   "blocks": [
+    {
+     "type": "cols",
+     "cls": "wide-left",
+     "left": [
+      {
+       "type": "text",
+       "p": [
+        "De la descoperirea unui zăcământ până la primul cupru trec în jur de 17 ani, iar zăcăminte noi apar rar: din cele găsite în ultimii 35 de ani, doar 5% au fost descoperite în ultimul deceniu (Agenția Internațională a Energiei).",
+        "Minele vechi dau tot mai puțin. În Chile, cel mai mare producător, minereul prelucrat avea 1,29% cupru în 2000 și 0,58% în 2025: pentru aceeași tonă de metal se macină de 2,2 ori mai multă rocă.",
+        "Peste asta au venit accidentele. Grasberg, în Indonezia, lucra în octombrie la 67% din ritmul de dinaintea alunecării de noroi din septembrie 2025 și ajunge aproape de capacitate abia la sfârșitul lui 2027. În primele zece luni din 2026, producția minelor a scăzut cu 0,5% în lume și cu 8% în Chile."
+       ]
+      }
+     ],
+     "right": [
+      {
+       "type": "fig",
+       "chart": "grade",
+       "title": "Minereul din Chile e tot mai sărac",
+       "unit": "% cupru în minereul prelucrat",
+       "source": "Sursa: CESCO, pe datele Cochilco."
+      }
+     ]
+    },
+    {
+     "type": "cols",
+     "cls": "wide-left",
+     "left": [
+      {
+       "type": "text",
+       "p": [
+        "<b>Semnul că lipsește minereul.</b> Topitoriile primesc o taxă ca să transforme concentratul de la mină în metal. Când concentratul e puțin, taxa scade. Referința anuală a fost USD 80 pe tonă în 2024, USD 21,25 în 2025 și zero în 2026. Pe piața liberă e sub zero: minus USD 172 pe 18 decembrie. Topitoriile plătesc ca să primească minereu.",
+        "<b>Prețul nu e piedica.</b> Freeport-McMoRan spune că extinderea minei sale Bagdad, din Arizona, are nevoie de USD 8.800 pe tonă. Cuprul e cu peste o treime mai sus. Piedica e timpul: autorizații, apă, energie, acordul comunităților."
+       ]
+      }
+     ],
+     "right": [
+      {
+       "type": "fig",
+       "chart": "fee",
+       "title": "Taxa topitoriilor a ajuns la zero",
+       "unit": "USD pe tona de concentrat, referința anuală",
+       "source": "Sursa: Reuters."
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "sec": "Depozitele",
+     "h3": "Și totuși, metal este",
+     "blocks": [
+      {
+       "type": "cols",
+       "left": [
+        {
+         "type": "text",
+         "p": [
+          "La sfârșitul lui noiembrie, bursele de metale aveau <b>1,12 milioane de tone</b> de cupru, cel mai mult din aprilie 2003 și cu 51% peste sfârșitul lui 2025. Grupul Internațional de Studiu al Cuprului (ICSG) vede surplus de metal rafinat și în 2026 (104.000 de tone), și în 2027 (368.000)."
+         ]
+        }
+       ],
+       "right": [
+        {
+         "type": "fig",
+         "chart": "stock_where",
+         "title": "Unde stă cuprul din depozitele burselor",
+         "unit": "% din stocuri, 24 decembrie 2026",
+         "source": "Sursa: Cochilco."
+        },
+        {
+         "type": "text",
+         "p": [
+          "Două treimi stau la New York. Statele Unite au pus în 2025 un tarif de 50% pe produsele din cupru și discută unul de 15% pe metalul rafinat, din 2027. Cât timp decizia întârzie, cuprul adus în avans rămâne acolo."
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "band": {
+    "sec": "Prețul",
+    "title": "În 2026 cuprul s-a mișcat ca o acțiune"
+   },
+   "blocks": [
+    {
+     "type": "cols",
+     "left": [
+      {
+       "type": "fig",
+       "chart": "vs_spx",
+       "title": "Cuprul și S&amp;P 500 în 2026",
+       "unit": "sfârșitul lui 2025 = 100; cuprul la New York (COMEX), zilnic",
+       "key": [
+        [
+         "#1060D0",
+         "cuprul"
+        ],
+        [
+         "#16181C",
+         "S&amp;P 500"
+        ]
+       ],
+       "conclusion": "Au urcat împreună până în septembrie. Din toamnă, cuprul a căzut mult mai tare și nu și-a revenit odată cu bursa."
+      }
+     ],
+     "right": [
+      {
+       "type": "fig",
+       "chart": "corr",
+       "title": "Cât de strâns s-a mișcat cuprul cu bursa",
+       "unit": "corelația variațiilor săptămânale cu S&amp;P 500, pe ani (0 = fără legătură, 1 = la fel)",
+       "conclusion": "{corr} în 2026: cel mai mult din cei {corr_years} de ani numărați, peste {corr_prev} din {corr_prev_year}.",
+       "source": "Sursa: calcule EconoBeats pe date CME și S&amp;P, prin Yahoo Finance."
+      }
+     ]
+    },
+    {
+     "type": "dates",
+     "sec": "Ce a mișcat prețul în 2026",
+     "items": [
+      {
+       "d": "{rec_day_short}",
+       "p": "Recordul: USD {rec} pe tonă. Stocurile de la Londra scăzuseră cu o treime din iunie."
+      },
+      {
+       "d": "10 septembrie",
+       "p": "Reuters: tariful american pe cuprul rafinat rămâne nedecis. Minus {sep_days} între 8 și 14 septembrie."
+      },
+      {
+       "d": "noiembrie",
+       "p": "Minus {nov}, cea mai mare scădere lunară din {nov_since}. Acțiunile producătorilor de cipuri pierd 12,3%."
+      },
+      {
+       "d": "9 decembrie",
+       "p": "Fed urcă dobânda la 4,00–4,25%. Dolarul e cu 7,7% peste nivelul din 9 septembrie."
+      },
+      {
+       "d": "{low_day}",
+       "p": "Minimul de după record: USD {low} pe tonă."
+      }
+     ]
+    },
+    {
+     "type": "cols",
+     "cls": "wide-left",
+     "left": [
+      {
+       "type": "fig",
+       "chart": "ratio",
+       "title": "Cuprul față de aluminiu",
+       "unit": "de câte ori e mai scump cuprul decât aluminiul, lunar, din 1960; banda: 3,5–4",
+       "source": "Sursa: calcule EconoBeats pe datele Băncii Mondiale."
+      }
+     ],
+     "right": [
+      {
+       "type": "text",
+       "sec": "Înlocuirea",
+       "p": [
+        "În {ratio_rec_month}, cuprul a fost de {ratio_rec} ori mai scump decât aluminiul, cel mai mult din 1960. Media e {ratio_mean}; în noiembrie raportul era {ratio_now}.",
+        "Aluminiul conduce curentul mai slab (61% din cât conduce cuprul), dar producătorii de cabluri spun că de la un raport de 3,5–4 schimbarea devine rentabilă. Înlocuirea merge încet, în jur de 1% din cerere pe an, și rareori se întoarce."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "sec": "Bulls vs Bears",
+     "h3": "Lipsă sau surplus în 2027?",
+     "blocks": [
+      {
+       "type": "sides",
+       "bull_name": "Optimiștii: minele nu țin pasul.",
+       "bull": "BHP vorbește de un deficit de durată din jurul lui 2028, iar Goldman Sachs vede un preț mediu de USD 15.400 pe tonă în 2027. Taxele topitoriilor sunt deja sub zero, deci orice nou accident la o mină mare se vede imediat în preț.",
+       "bear_name": "Pesimiștii: metal este.",
+       "bear": "ICSG vede un surplus de 368.000 de tone în 2027, iar Macquarie de peste 700.000. Consumul din afara Chinei scade, Fed urcă dobânda, iar la un preț de patru ori peste aluminiu clienții caută înlocuitori."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "band": {
+    "photo": "orbit",
+    "focus": "50% 45%",
+    "sec": "Ce credem",
+    "title": "Deficitul vine în anii 2030.<br>Anul 2027 se joacă în depozite."
+   },
+   "blocks": [
+    {
+     "type": "cols",
+     "cls": "wide-left",
+     "left": [
+      {
+       "type": "fig",
+       "chart": "paths",
+       "title": "Ce a urmat după un record și o scădere de 15%",
+       "unit": "prețul lunar, recordul = 100, primele 60 de luni; gri: cele {ep_n} cazuri din 1960 încoace; portocaliu: acum",
+       "conclusion": "Până la următorul record au trecut, la mijloc, {ep_median} de luni; {ep_within_words} a venit în mai puțin de {ep_horizon} luni. În {ep_half} cazuri din {ep_n}, prețul a pierdut între timp peste jumătate.",
+       "source": "Sursa: calcule EconoBeats pe datele Băncii Mondiale; prețuri nominale."
+      }
+     ],
+     "right": [
+      {
+       "type": "view",
+       "sec": "Ce credem",
+       "pos": "Credem că 2027 nu aduce un nou record.",
+       "wrong_name": "Ne înșelăm dacă",
+       "wrong": "prețul de la Londra închide peste USD {rec} pe tonă până la 31 decembrie 2027. Ne-am schimba părerea mai devreme dacă stocurile burselor coboară sub 744.000 de tone, cât erau la sfârșitul lui 2025, sau dacă ICSG trece, în prognoza de primăvară, de la surplus la deficit.",
+       "p": [
+        "Credem că lipsa de cupru e reală, dar vine pe calendarul minelor, nu pe al bursei: se va simți după 2030, când cererea rețelelor se adună, iar minele de azi sunt și mai sărace.",
+        "Până atunci, prețul îl fac trei lucruri care nu țin de mine: decizia americană privind tariful, dobânzile și China."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "ways",
+     "sec": "Cum se vede tema pe piață",
+     "items": [
+      {
+       "n": "Metalul",
+       "p": "Contractele de la Londra și New York și fondurile care le urmăresc. În 2026 a contat și diferența dintre cele două burse, din cauza tarifului."
+      },
+      {
+       "n": "Minerii",
+       "p": "Acțiunile amplifică mișcarea metalului. De la vârful din {since_day}, cuprul a pierdut {metal_since} la New York, iar fondul Global X Copper Miners {copx}."
+      },
+      {
+       "n": "Indirect",
+       "p": "Producătorii de cabluri și de echipamente pentru rețele depind de volum, nu de preț. Pentru ei, cuprul scump e un cost."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "sec": "Ce urmărim",
+     "head": [
+      "",
+      "Acum",
+      "Ce ar schimba lectura"
+     ],
+     "rows": [
+      [
+       "Tariful american",
+       "nedecis; propunerea: 15% din 2027",
+       "orice decizie mută metalul din New York"
+      ],
+      [
+       "Stocurile burselor",
+       "1,12 milioane de tone (noiembrie)",
+       "sub 744.000 de tone, surplusul s-a topit"
+      ],
+      [
+       "Taxa topitoriilor",
+       "zero în 2026; 2027 se negociază",
+       "o taxă pozitivă: minele își revin"
+      ],
+      [
+       "Grasberg",
+       "67% din ritmul normal (octombrie)",
+       "ținta companiei: 80% la mijlocul lui 2027"
+      ],
+      [
+       "Cupru față de aluminiu",
+       "{ratio_now} ({ratio_now_month})",
+       "cât stă peste 3,5, înlocuirea continuă"
+      ]
+     ]
+    },
+    {
+     "type": "end",
+     "p": [
+      "<b>Surse.</b> London Metal Exchange (preț cash și stocuri, publicate de Westmetall); CME, prin Yahoo Finance; Banca Mondială (Commodity Price Data, 2 decembrie 2026); ICSG (comunicatele din 14 octombrie și 23 decembrie 2026, World Copper Factbook 2026); Agenția Internațională a Energiei (Global Critical Minerals Outlook 2025; ediția 2026, citată de Mining.com); CESCO și Cochilco; Freeport-McMoRan; International Copper Association; China Daily; Reuters, Bloomberg și Argus, prin Mining.com. Prețuri la {now_day} (Londra) și 28 decembrie 2026 (New York).",
+      "<b>Fotografii.</b> Paginile 1 și 3: Diego Delso, delso.photo, licență CC BY-SA 4.0, decupate și întunecate. Paginile 2 și 5: NASA (pagina 2: Kimiya Yui).",
+      "Material informativ și educațional. Nu este consultanță de investiții și nu recomandă cumpărarea sau vânzarea vreunui instrument financiar. Estimările citate aparțin instituțiilor numite."
+     ]
+    }
+   ]
+  }
+ ]
+}

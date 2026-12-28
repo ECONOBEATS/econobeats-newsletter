@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<title>EconoBeats Thematic Report: {{ c.topic }}, {{ c.date_long }}</title>
+<link rel="stylesheet" href="{{ css_href }}">
+</head>
+<body>
+{% macro fig(b) %}
+<figure class="fig">
+  <div class="ft">{{ b.title }}</div>
+  {% if b.unit %}<div class="fu">{{ b.unit }}</div>{% endif %}
+  {{ charts[b.chart] }}
+  {% if b.key %}<div class="key">{% for k in b.key %}<span style="--k: {{ k[0] }}">{{ k[1] }}</span>{% endfor %}</div>{% endif %}
+  {% if b.conclusion %}<p class="fc">{{ b.conclusion }}</p>{% endif %}
+  {% if b.source %}<div class="fs">{{ b.source }}</div>{% endif %}
+</figure>
+{% endmacro %}
+{% macro block(b) %}
+{% if b.type == "text" %}
+<div class="text">
+  {% if b.sec %}<div class="sec">{{ b.sec }}</div>{% endif %}
+  {% if b.h3 %}<h3>{{ b.h3 }}</h3>{% endif %}
+  {% if b.p %}<div class="text">{% for p in b.p %}<p>{{ p }}</p>{% endfor %}</div>{% endif %}
+</div>
+{% elif b.type == "fig" %}
+{{ fig(b) }}
+{% elif b.type == "trio" %}
+<div class="trio">
+  {% for i in b["items"] %}<div><div class="v{{ ' now' if i.now }}">{{ i.v }}</div><p>{{ i.p }}</p>{% if i.s %}<div class="s">{{ i.s }}</div>{% endif %}</div>{% endfor %}
+</div>
+{% elif b.type == "cols" %}
+<div class="cols {{ b.cls or '' }}">
+  <div class="stack">{% for x in b.left %}{{ block(x) }}{% endfor %}</div>
+  <div class="stack">{% for x in b.right %}{{ block(x) }}{% endfor %}</div>
+</div>
+{% elif b.type == "card" %}
+<section class="card">
+  {% if b.sec %}<div class="sec">{{ b.sec }}</div>{% endif %}
+  {% if b.h3 %}<h3>{{ b.h3 }}</h3>{% endif %}
+  <div class="stack" style="margin-top: 3mm">{% for x in b.blocks %}{{ block(x) }}{% endfor %}</div>
+</section>
+{% elif b.type == "sides" %}
+<div class="text sides">
+  <p class="bull"><b>{{ b.bull_name }}</b> {{ b.bull }}</p>
+  <p class="bear"><b>{{ b.bear_name }}</b> {{ b.bear }}</p>
+</div>
+{% elif b.type == "dates" %}
+<div>
+  {% if b.sec %}<div class="sec" style="margin-bottom: 3.2mm">{{ b.sec }}</div>{% endif %}
+  <div class="dates">{% for e in b["items"] %}<div class="ev"><div class="d">{{ e.d }}</div><p>{{ e.p }}</p></div>{% endfor %}</div>
+</div>
+{% elif b.type == "view" %}
+<div class="view">
+  {% if b.sec %}<div class="sec" style="margin-bottom: 3mm">{{ b.sec }}</div>{% endif %}
+  <div class="text">{% for p in b.p %}<p>{{ p }}</p>{% endfor %}</div>
+  <p class="pos">{{ b.pos }}</p>
+  <p class="wrong"><b>{{ b.wrong_name }}</b> {{ b.wrong }}</p>
+</div>
+{% elif b.type == "ways" %}
+<div>
+  {% if b.sec %}<div class="sec" style="margin-bottom: 3mm">{{ b.sec }}</div>{% endif %}
+  <div class="ways">{% for w in b["items"] %}<div><div class="n">{{ w.n }}</div><p>{{ w.p }}</p></div>{% endfor %}</div>
+</div>
+{% elif b.type == "table" %}
+<div>
+  {% if b.sec %}<div class="sec" style="margin-bottom: 2.4mm">{{ b.sec }}</div>{% endif %}
+  <table>
+    <tr>{% for h in b.head %}<th>{{ h }}</th>{% endfor %}</tr>
+    {% for r in b.rows %}<tr>{% for x in r %}<td>{{ x }}</td>{% endfor %}</tr>{% endfor %}
+  </table>
+</div>
+{% elif b.type == "contents" %}
+<div class="end contents">{% for x in b.entries %}<span><b>{{ x[0] }}</b>{{ x[1] }}</span>{% endfor %}</div>
+{% elif b.type == "end" %}
+<div class="end">{% for p in b.p %}<p>{{ p }}</p>{% endfor %}</div>
+{% endif %}
+{% endmacro %}
+
+{% for pg in c.pages %}
+<div class="page">
+  {% if pg.cover %}
+  <header class="band cover">
+    <div class="ph" style="background-image: url('{{ img[pg.cover.photo] }}'); background-position: {{ pg.cover.focus or 'center' }}"></div>
+    <div class="top"><img src="{{ logo_href }}" alt="EconoBeats"><div>{{ c.kicker }}</div></div>
+    <div class="sec kind">{{ pg.cover.sec }}</div>
+    <h1>{{ pg.cover.title }}</h1>
+    <p class="deck">{{ pg.cover.deck }}</p>
+    <div class="glass">
+      {% for g in pg.cover.cards %}<div class="gc"><div class="v">{{ g.v }}</div><p>{{ g.p }}</p></div>{% endfor %}
+    </div>
+  </header>
+  {% else %}
+  <header class="band open {{ 'photo' if pg.band.photo else 'plain' }}">
+    {% if pg.band.photo %}<div class="ph" style="background-image: url('{{ img[pg.band.photo] }}'); background-position: {{ pg.band.focus or 'center' }}"></div>{% endif %}
+    <div class="top"><img src="{{ logo_href }}" alt="EconoBeats"><div>{{ c.running }}</div></div>
+    <div class="sec">{{ pg.band.sec }}</div>
+    <h2>{{ pg.band.title }}</h2>
+    {% if pg.band.lead %}<p class="lead">{{ pg.band.lead }}</p>{% endif %}
+  </header>
+  {% endif %}
+  <main class="body">
+    {% for b in pg.blocks %}{{ block(b) }}{% endfor %}
+  </main>
+  <footer class="foot"><div>{{ pg.foot or '' }}</div><div class="n">{{ loop.index }} / {{ c.pages | length }}</div></footer>
+</div>
+{% endfor %}
+</body>
+</html>

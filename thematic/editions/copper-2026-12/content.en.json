@@ -1,0 +1,455 @@
+{
+ "topic": "Copper",
+ "date_long": "28 December 2026",
+ "kicker": "Thematic Report · 28 December 2026",
+ "running": "Thematic Report · Copper",
+ "pages": [
+  {
+   "cover": {
+    "photo": "hero",
+    "focus": "50% 40%",
+    "sec": "Copper",
+    "title": "Copper is short at the mine,<br><em>not in the warehouse</em>",
+    "deck": "Mines are producing less than a year ago, and metal exchanges hold their largest stocks since 2003. Both are true. Everything the price did in 2026, and what we think comes next, starts from there.",
+    "cards": [
+     {
+      "v": "USD {rec}",
+      "p": "a tonne: the London record, set on {rec_day}"
+     },
+     {
+      "v": "−{fall}",
+      "p": "from the record to {now_day_short}. The price now: USD {now}"
+     },
+     {
+      "v": "{corr}",
+      "p": "copper's correlation with the S&amp;P 500 in 2026 (1 = they move alike): the highest since {corr_first}"
+     }
+    ]
+   },
+   "blocks": [
+    {
+     "type": "cols",
+     "left": [
+      {
+       "type": "text",
+       "sec": "In brief",
+       "p": [
+        "<b>What happened.</b> Copper rose {y2025} in 2025 and reached USD {rec} a tonne in August 2026. It has lost {fall} since and ends the year {y2026} below where it started.",
+        "<b>Why shortage and surplus are both true.</b> Ore is short: mine output fell in 2026, and a new mine takes around 17 years. Refined metal is not: usage grew just 1%, and fear of a US tariff has piled copper into New York warehouses.",
+        "<b>What we think.</b> The shortage is real, but it runs on the mines' calendar and will be felt after 2030. We think 2027 does not bring a new record. We are wrong if the London price passes USD {rec} by the end of 2027."
+       ]
+      }
+     ],
+     "right": [
+      {
+       "type": "fig",
+       "chart": "price",
+       "title": "The copper price in London",
+       "unit": "USD a tonne, London Metal Exchange cash price, daily, January 2024 – {now_day}",
+       "conclusion": "After a year and a half of gains, the price lost a fifth in four months.",
+       "source": "Source: London Metal Exchange, via Westmetall."
+      }
+     ]
+    },
+    {
+     "type": "contents",
+     "entries": [
+      [
+       "2",
+       "Demand"
+      ],
+      [
+       "3",
+       "Supply"
+      ],
+      [
+       "4",
+       "The price"
+      ],
+      [
+       "5",
+       "Our view"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "band": {
+    "photo": "lights",
+    "focus": "60% 42%",
+    "sec": "Demand",
+    "title": "The world needs more copper.<br>Just not this year."
+   },
+   "blocks": [
+    {
+     "type": "cols",
+     "left": [
+      {
+       "type": "text",
+       "p": [
+        "Copper carries electricity, so everything that is electrified needs more of it. The bulk is not cars but grids: State Grid, China's power grid operator, has announced CNY 4 trillion of investment for 2026–2030, 40% more than in the previous five years.",
+        "China uses 59% of the world's refined copper, so global demand is decided there. In the first ten months of 2026, usage rose 2% in China and fell 0.5% in the rest of the world. In total: up 1%.",
+        "Long-term estimates point the same way and differ only in speed. The International Energy Agency sees demand a quarter higher in 2040. S&amp;P Global sees it 50% higher, at 42 million tonnes."
+       ]
+      }
+     ],
+     "right": [
+      {
+       "type": "fig",
+       "chart": "uses",
+       "title": "Where copper goes",
+       "unit": "% of the copper used worldwide, 2025",
+       "conclusion": "Almost half goes into buildings and everyday goods, which follow the economy, not the energy transition.",
+       "source": "Source: IWCC, in the ICSG World Copper Factbook 2026."
+      }
+     ]
+    },
+    {
+     "type": "trio",
+     "items": [
+      {
+       "v": "28.6m t",
+       "p": "world refined copper usage in 2026",
+       "s": "ICSG, forecast of 14 October 2026"
+      },
+      {
+       "v": "83 kg",
+       "p": "of copper in an electric car, against 23 kg in a combustion-engine car",
+       "s": "International Copper Association"
+      },
+      {
+       "v": "+2.5%",
+       "now": true,
+       "p": "usage growth expected in 2027, after +1.5% in 2026",
+       "s": "ICSG, forecast of 14 October 2026"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "sec": "Artificial intelligence",
+     "h3": "The story is bigger than the tonnage",
+     "blocks": [
+      {
+       "type": "fig",
+       "chart": "ai_share",
+       "title": "How much of copper demand is data centres",
+       "unit": "% of world refined copper demand; the bar shows the first 10%",
+       "source": "Sources: International Energy Agency (2025); S&amp;P Global, as cited by Reuters."
+      },
+      {
+       "type": "cols",
+       "left": [
+        {
+         "type": "text",
+         "p": [
+          "In 2026 copper was also bought as a bet on data centres. The quantities are modest: the International Energy Agency estimates 250,000–550,000 tonnes a year in 2030, or <b>1–2% of demand</b>. S&amp;P Global reaches 1.1 million tonnes as early as 2025, but it also counts the grid that feeds them: around 4%."
+         ]
+        }
+       ],
+       "right": [
+        {
+         "type": "text",
+         "p": [
+          "Technology also works against copper: Nvidia says moving data centres to 800 volts needs 45% less copper. Data centres matter for copper more through the power grid they require than through what is inside them."
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "band": {
+    "photo": "trucks",
+    "focus": "50% 52%",
+    "sec": "Supply",
+    "title": "A new mine takes 17 years"
+   },
+   "blocks": [
+    {
+     "type": "cols",
+     "cls": "wide-left",
+     "left": [
+      {
+       "type": "text",
+       "p": [
+        "From the discovery of a deposit to the first copper takes around 17 years, and new deposits are rare: of those found in the past 35 years, only 5% were discovered in the last decade (International Energy Agency).",
+        "Old mines yield less and less. In Chile, the largest producer, the ore processed held 1.29% copper in 2000 and 0.58% in 2025: the same tonne of metal now takes 2.2 times more rock.",
+        "Accidents came on top. Grasberg, in Indonesia, was running in October at 67% of its rate before the mud rush of September 2025 and gets close to capacity only at the end of 2027. In the first ten months of 2026, mine output fell 0.5% worldwide and 8% in Chile."
+       ]
+      }
+     ],
+     "right": [
+      {
+       "type": "fig",
+       "chart": "grade",
+       "title": "Chile's ore keeps getting poorer",
+       "unit": "% copper in the ore processed",
+       "source": "Source: CESCO, on Cochilco data."
+      }
+     ]
+    },
+    {
+     "type": "cols",
+     "cls": "wide-left",
+     "left": [
+      {
+       "type": "text",
+       "p": [
+        "<b>The sign that ore is short.</b> Smelters are paid a fee to turn a mine's concentrate into metal. When concentrate is scarce, the fee falls. The annual benchmark was USD 80 a tonne in 2024, USD 21.25 in 2025 and zero in 2026. On the spot market it is below zero: minus USD 172 on 18 December. Smelters are paying to get ore.",
+        "<b>Price is not the obstacle.</b> Freeport-McMoRan says the expansion of its Bagdad mine, in Arizona, needs USD 8,800 a tonne. Copper is more than a third above that. The obstacle is time: permits, water, power, community consent."
+       ]
+      }
+     ],
+     "right": [
+      {
+       "type": "fig",
+       "chart": "fee",
+       "title": "The smelters' fee has reached zero",
+       "unit": "USD per tonne of concentrate, annual benchmark",
+       "source": "Source: Reuters."
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "sec": "Warehouses",
+     "h3": "And yet there is metal",
+     "blocks": [
+      {
+       "type": "cols",
+       "left": [
+        {
+         "type": "text",
+         "p": [
+          "At the end of November, metal exchanges held <b>1.12 million tonnes</b> of copper, the most since April 2003 and 51% above the end of 2025. The International Copper Study Group (ICSG) sees a surplus of refined metal both in 2026 (104,000 tonnes) and in 2027 (368,000)."
+         ]
+        }
+       ],
+       "right": [
+        {
+         "type": "fig",
+         "chart": "stock_where",
+         "title": "Where the exchanges' copper sits",
+         "unit": "% of stocks, 24 December 2026",
+         "source": "Source: Cochilco."
+        },
+        {
+         "type": "text",
+         "p": [
+          "Two thirds sit in New York. The United States put a 50% tariff on copper products in 2025 and is discussing a 15% one on refined metal, from 2027. While the decision is pending, the copper shipped in early stays there."
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "band": {
+    "sec": "The price",
+    "title": "In 2026 copper traded like a stock"
+   },
+   "blocks": [
+    {
+     "type": "cols",
+     "left": [
+      {
+       "type": "fig",
+       "chart": "vs_spx",
+       "title": "Copper and the S&amp;P 500 in 2026",
+       "unit": "end of 2025 = 100; copper in New York (COMEX), daily",
+       "key": [
+        [
+         "#1060D0",
+         "copper"
+        ],
+        [
+         "#16181C",
+         "S&amp;P 500"
+        ]
+       ],
+       "conclusion": "They rose together until September. Since the autumn, copper has fallen much harder and has not recovered with the stock market."
+      }
+     ],
+     "right": [
+      {
+       "type": "fig",
+       "chart": "corr",
+       "title": "How closely copper moved with stocks",
+       "unit": "correlation of weekly changes with the S&amp;P 500, by year (0 = unrelated, 1 = alike)",
+       "conclusion": "{corr} in 2026: the highest of the {corr_years} years counted, above {corr_prev} in {corr_prev_year}.",
+       "source": "Source: EconoBeats calculations on CME and S&amp;P data, via Yahoo Finance."
+      }
+     ]
+    },
+    {
+     "type": "dates",
+     "sec": "What moved the price in 2026",
+     "items": [
+      {
+       "d": "{rec_day_short}",
+       "p": "The record: USD {rec} a tonne. London stocks had fallen by a third since June."
+      },
+      {
+       "d": "10 September",
+       "p": "Reuters: the US tariff on refined copper remains undecided. Down {sep_days} between 8 and 14 September."
+      },
+      {
+       "d": "November",
+       "p": "Down {nov}, the largest monthly fall since {nov_since}. Chipmakers' shares lose 12.3%."
+      },
+      {
+       "d": "9 December",
+       "p": "The Fed raises rates to 4.00–4.25%. The dollar is 7.7% above its level of 9 September."
+      },
+      {
+       "d": "{low_day}",
+       "p": "The low since the record: USD {low} a tonne."
+      }
+     ]
+    },
+    {
+     "type": "cols",
+     "cls": "wide-left",
+     "left": [
+      {
+       "type": "fig",
+       "chart": "ratio",
+       "title": "Copper against aluminium",
+       "unit": "how many times dearer copper is than aluminium, monthly, since 1960; band: 3.5–4",
+       "source": "Source: EconoBeats calculations on World Bank data."
+      }
+     ],
+     "right": [
+      {
+       "type": "text",
+       "sec": "Substitution",
+       "p": [
+        "In {ratio_rec_month}, copper was {ratio_rec} times dearer than aluminium, the most since 1960. The average is {ratio_mean}; in November the ratio was {ratio_now}.",
+        "Aluminium conducts electricity less well (61% of copper's conductivity), but cable makers say that from a ratio of 3.5–4 the switch pays. Substitution moves slowly, around 1% of demand a year, and rarely reverses."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "sec": "Bulls vs Bears",
+     "h3": "Shortage or surplus in 2027?",
+     "blocks": [
+      {
+       "type": "sides",
+       "bull_name": "Bulls: mines cannot keep up.",
+       "bull": "BHP speaks of a lasting deficit from around 2028, and Goldman Sachs sees an average price of USD 15,400 a tonne in 2027. Smelter fees are already below zero, so any new accident at a large mine shows up in the price at once.",
+       "bear_name": "Bears: there is metal.",
+       "bear": "ICSG sees a surplus of 368,000 tonnes in 2027, and Macquarie one of more than 700,000. Usage outside China is falling, the Fed is raising rates, and at more than four times the price of aluminium customers look for substitutes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "band": {
+    "photo": "orbit",
+    "focus": "50% 45%",
+    "sec": "Our view",
+    "title": "The deficit comes in the 2030s.<br>2027 is decided in the warehouses."
+   },
+   "blocks": [
+    {
+     "type": "cols",
+     "cls": "wide-left",
+     "left": [
+      {
+       "type": "fig",
+       "chart": "paths",
+       "title": "What followed a record and a 15% fall",
+       "unit": "monthly price, record = 100, first 60 months; grey: the {ep_n} cases since 1960; orange: now",
+       "conclusion": "The next record took a median of {ep_median} months; it came {ep_within_words} in under {ep_horizon} months. In {ep_half} cases out of {ep_n}, the price lost more than half along the way.",
+       "source": "Source: EconoBeats calculations on World Bank data; nominal prices."
+      }
+     ],
+     "right": [
+      {
+       "type": "view",
+       "sec": "Our view",
+       "pos": "We think 2027 does not bring a new record.",
+       "wrong_name": "We are wrong if",
+       "wrong": "the London price closes above USD {rec} a tonne by 31 December 2027. We would change our mind sooner if exchange stocks fall below 744,000 tonnes, their level at the end of 2025, or if ICSG's spring forecast moves to a deficit.",
+       "p": [
+        "We think the copper shortage is real, but it runs on the mines' calendar, not the market's: it will be felt after 2030, when grid demand adds up and today's mines are poorer still.",
+        "Until then, the price is set by three things that have nothing to do with mines: the US tariff decision, interest rates and China."
+       ]
+      }
+     ]
+    },
+    {
+     "type": "ways",
+     "sec": "How the theme shows up in markets",
+     "items": [
+      {
+       "n": "The metal",
+       "p": "The London and New York contracts and the funds that track them. In 2026 the tariff also opened a gap between the two exchanges."
+      },
+      {
+       "n": "The miners",
+       "p": "Shares amplify the metal's move. Since {since_day}, copper has lost {metal_since} in New York; the Global X Copper Miners fund, {copx}."
+      },
+      {
+       "n": "Indirectly",
+       "p": "Makers of cables and grid equipment depend on volume, not price. For them, dear copper is a cost."
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "sec": "What we watch",
+     "head": [
+      "",
+      "Now",
+      "What would change the reading"
+     ],
+     "rows": [
+      [
+       "The US tariff",
+       "undecided; proposed: 15% from 2027",
+       "any decision moves the metal out of New York"
+      ],
+      [
+       "Exchange stocks",
+       "1.12 million tonnes (November)",
+       "below 744,000 tonnes, the surplus is gone"
+      ],
+      [
+       "The smelters' fee",
+       "zero in 2026; 2027 under negotiation",
+       "a positive fee: mines are recovering"
+      ],
+      [
+       "Grasberg",
+       "67% of the normal rate (October)",
+       "the company's target: 80% by mid-2027"
+      ],
+      [
+       "Copper against aluminium",
+       "{ratio_now} ({ratio_now_month})",
+       "while it stays above 3.5, substitution goes on"
+      ]
+     ]
+    },
+    {
+     "type": "end",
+     "p": [
+      "<b>Sources.</b> London Metal Exchange (cash price and stocks, as published by Westmetall); CME, via Yahoo Finance; World Bank (Commodity Price Data, 2 December 2026); ICSG (releases of 14 October and 23 December 2026, World Copper Factbook 2026); International Energy Agency (Global Critical Minerals Outlook 2025; 2026 edition, as cited by Mining.com); CESCO and Cochilco; Freeport-McMoRan; International Copper Association; China Daily; Reuters, Bloomberg and Argus, via Mining.com. Prices as of {now_day} (London) and 28 December 2026 (New York).",
+      "<b>Photographs.</b> Pages 1 and 3: Diego Delso, delso.photo, licence CC BY-SA 4.0, cropped and darkened. Pages 2 and 5: NASA (page 2: Kimiya Yui).",
+      "For information and education. This is not investment advice and does not recommend buying or selling any financial instrument. The estimates quoted belong to the institutions named."
+     ]
+    }
+   ]
+  }
+ ]
+}

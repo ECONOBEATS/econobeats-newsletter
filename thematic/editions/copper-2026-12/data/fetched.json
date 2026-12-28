@@ -1,0 +1,87 @@
+{
+  "fetched_at_utc": "2026-12-28T22:37+00:00",
+  "series": {
+    "HG=F": {
+      "source": "Yahoo Finance, daily close",
+      "first": "2000-08-30",
+      "last": "2026-12-28",
+      "n": 6611
+    },
+    "^GSPC": {
+      "source": "Yahoo Finance, daily close",
+      "first": "1999-12-31",
+      "last": "2026-12-28",
+      "n": 6788
+    },
+    "^IXIC": {
+      "source": "Yahoo Finance, daily close",
+      "first": "1999-12-31",
+      "last": "2026-12-28",
+      "n": 6788
+    },
+    "SOXX": {
+      "source": "Yahoo Finance, daily close",
+      "first": "2001-07-13",
+      "last": "2026-12-28",
+      "n": 6402
+    },
+    "COPX": {
+      "source": "Yahoo Finance, daily close",
+      "first": "2010-04-20",
+      "last": "2026-12-28",
+      "n": 4199
+    },
+    "FCX": {
+      "source": "Yahoo Finance, daily close",
+      "first": "1999-12-31",
+      "last": "2026-12-28",
+      "n": 6788
+    },
+    "SCCO": {
+      "source": "Yahoo Finance, daily close",
+      "first": "1999-12-31",
+      "last": "2026-12-28",
+      "n": 6788
+    },
+    "GC=F": {
+      "source": "Yahoo Finance, daily close",
+      "first": "2000-08-30",
+      "last": "2026-12-28",
+      "n": 6607
+    },
+    "DX-Y.NYB": {
+      "source": "Yahoo Finance, daily close",
+      "first": "1999-12-31",
+      "last": "2026-12-28",
+      "n": 6817
+    },
+    "lme_daily": {
+      "source": "London Metal Exchange prices and stocks as published by Westmetall, www.westmetall.com (LME_Cu_cash)",
+      "first": "2008-01-02",
+      "last": "2026-12-24",
+      "n": 4802
+    },
+    "worldbank_monthly_nominal": {
+      "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+      "sheet": "Monthly Prices",
+      "updated": "Updated on December 02, 2026",
+      "last": "2026M11"
+    },
+    "worldbank_annual_nominal": {
+      "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Annual.xlsx",
+      "sheet": "Annual Prices (Nominal)",
+      "updated": "Updated on September 02, 2026",
+      "last": "2025"
+    },
+    "worldbank_annual_real_2010": {
+      "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Annual.xlsx",
+      "sheet": "Annual Prices (Real)",
+      "updated": "Updated on September 02, 2026",
+      "last": "2025"
+    }
+  },
+  "files": {
+    "usgs-mcs2026-copper.pdf": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+    "worldbank-cmo-2026-10-forecasts.pdf": "https://thedocs.worldbank.org/en/doc/2ac43f46629cf90c2ea5b8929a343593-0050012026/related/CMO-October-2026-Forecasts.pdf"
+  }
+}

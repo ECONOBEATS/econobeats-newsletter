@@ -4,3 +4,6 @@ updates/*/build/
 __pycache__/
 *.pyc
 node_modules/
+
+# thematic reports: previews
+thematic/editions/*/build/

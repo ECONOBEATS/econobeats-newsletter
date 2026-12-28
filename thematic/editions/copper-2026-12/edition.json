@@ -1,0 +1,43 @@
+{
+  "slug": "copper-2026-12",
+  "topic": {
+    "ro": "Cupru",
+    "en": "Copper"
+  },
+  "date": "2026-12-28",
+  "yahoo": [
+    "HG=F",
+    "^GSPC",
+    "^IXIC",
+    "SOXX",
+    "COPX",
+    "FCX",
+    "SCCO",
+    "GC=F",
+    "DX-Y.NYB"
+  ],
+  "worldbank_monthly": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+  "worldbank_annual": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Annual.xlsx",
+  "worldbank_series": [
+    "Copper",
+    "Aluminum",
+    "Gold"
+  ],
+  "files": {
+    "usgs-mcs2026-copper.pdf": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-copper.pdf",
+    "worldbank-cmo-2026-10-forecasts.pdf": "https://thedocs.worldbank.org/en/doc/2ac43f46629cf90c2ea5b8929a343593-0050012026/related/CMO-October-2026-Forecasts.pdf"
+  },
+  "lme_daily": {
+    "field": "LME_Cu_cash",
+    "first_year": 2008
+  },
+  "module": "copper_report",
+  "crop": {
+    "orbit": [
+      0.0,
+      0.0,
+      1.0,
+      0.955
+    ]
+  }
+}
