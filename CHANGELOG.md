@@ -19,6 +19,12 @@ Nicio regulă nouă de la editor („Fa market outlook pentru maine”). Trei sc
 ### Cifre noi pentru text în `build.py`
 - `{fed_hike_pct_prev}` (probabilitatea majorării cu o săptămână înainte), `{si_state_up21}`, `{si_all_up21}`, `{si_state_vol}`, `{si_all_vol}`, `{si_spx_vs_avg_abs}` (din analiza indicelui de sentiment). Edițiile vechi nu le folosesc; ediția din 21 dec. nu a fost reconstruită.
 
+### Pagina cu istoricul indicelui de sentiment
+- **Motiv:** Robert, 27 dec. 2026: „cum arata istoric sentiment index de la econobeats”, apoi, la întrebarea dacă graficul intră în repo: „Pune în repo”.
+- **Schimbare:** `scripts/sentiment_history.py` + `template/sentiment_history.html` → `sentiment/econobeats-sentiment-index-istoric.html`: indicele zilnic din 27 dec. 2005 (pe perioade lungi, media pe 3 luni peste valoarea zilnică), S&P 500 dedesubt pe scară logaritmică, butoane de perioadă, valoarea zilei la cursor, tabel pe ani, ce a urmat după fiecare stare și valorile tipărite în ediții (citite din fișierul fiecărei ediții). Un singur fișier, fără cereri în afară.
+- **Ce nu schimbă:** metoda indicelui și pagina newsletterului. În ediție nu apar valorile anterioare ale indicelui (cerința editorului din 13 dec.); pagina aceasta e o vedere de lucru și spune că istoricul e calculat acum, nu publicat atunci.
+- **Cum se vede că a funcționat:** pagina se deschide fără erori la 1200 px și la 390 px, fără derulare laterală; valorile edițiilor (33, 42, 67) coincid cu istoricul la aceleași date.
+
 ## 2026-12-22 (produs nou: Market Update)
 
 ### R36. Formatul Market Update, aprobat

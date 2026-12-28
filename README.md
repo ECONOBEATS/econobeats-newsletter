@@ -18,6 +18,7 @@ Al doilea produs: **Market Update**, raportul de urgență de la mijlocul săpt�
 | `editions/<data>/market-outlook-<data>-<limbă>.pdf` | documentul final |
 | `updates/<data trimiterii>/` | un Market Update: aceleași fișiere ca o ediție (`content.<limbă>.json`, `data/`, `sources.md`, `market-update-<data>-<limbă>.pdf`); `updates/2026-12-22/` e exemplul, netrimis |
 | `updates/LOG.md` | de fiecare dată când s-a deschis poarta A: ce a declanșat-o, cele trei răspunsuri ale porții B, decizia |
+| `sentiment/econobeats-sentiment-index-istoric.html` | istoricul zilnic al indicelui de sentiment din dec. 2005, cu S&P 500 dedesubt și tabele pe ani; pagină de lucru pentru editor, nu se publică; o reface `scripts/sentiment_history.py` |
 | `template/` | șabloanele paginilor (`edition.html.j2` pentru ediția de luni, `update.html.j2` pentru Market Update) și stilurile comune (`edition.css`) |
 | `brand/` | sigla și fontul Geist, copiate din repo-ul platformei |
 | `scripts/` | descărcarea datelor, calculele, construirea paginii |
@@ -40,6 +41,7 @@ python3 scripts/sentiment_data.py
 python3 scripts/sentiment_index.py editions/2026-12-21
 python3 scripts/rally_study.py editions/2026-12-21        # doar când tema ediției folosește numărătoarea (R26)
 python3 scripts/santa_study.py editions/2026-12-28        # la fel: fereastra de sfârșit de an, din 1950 (ediția din 28 dec.)
+python3 scripts/sentiment_history.py editions/2026-12-28  # opțional: reface pagina cu istoricul indicelui de sentiment (sentiment/)
 ```
 
 ```bash
